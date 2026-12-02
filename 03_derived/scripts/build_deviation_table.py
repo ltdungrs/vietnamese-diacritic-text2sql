@@ -24,10 +24,11 @@ T_AFTER_PILOT_SQL = "After pilot SQL; before the grid"
 T_GRID = "In the grid; before affected outputs"
 T_AFTER = "After grid outputs"
 T_AFTER_RULE_FIRST = "After grid outputs; counting rule before the test-suite run"
+T_BEFORE_LABEL = "After grid outputs; before any human label"
 
 # (display id, D-log ids checked, kind, change, timing, evidence list). Each evidence item is (where, string): "log" strings must occur
 # in the D-log entries or section headers of the listed ids (or of the extra ids given as ("log:Dxx", string)); "ms" strings in the
-# manuscript. Every dated D-log entry D1..D23 is covered by exactly one row (asserted below; D22/D23 added 2026-12-02).
+# manuscript. Every dated D-log entry D1..D24 is covered by at least one row (asserted below; D22/D23 added 2026-12-02, D24 2026-12-02 after Gate I-2 B1).
 T_PILOT_ONE_RESTORER = "After one restorer's pilot; before the other's and any SQL"
 ROWS = [
     ("D1", ["D1"], "Design", "Questions used without the planned literal repair (native-speaker check unavailable)", T_PILOT_RESTORE,
@@ -46,7 +47,7 @@ ROWS = [
      [("log", "BEFORE any P0b GPU call")]),
     ("D13, D13a", ["D13", "D13a"], "Runtime", "Flash attention forced on for every grid run", T_AFTER_PILOT_SQL,
      [("log", "BEFORE any further F16 GPU call")]),
-    ("D14", ["D14"], "Design", "Call-count grid G4' kept as the confirmatory grid; exact call counts and run manifest fixed by script",
+    ("D14", ["D14"], "Design", "Smallest candidate grid kept as the confirmatory grid; exact call counts and run manifest fixed by script",
      T_AFTER_PILOT_SQL, [("log", "before any GPU call"), ("log", "G4' stays the confirmatory grid")]),
     ("D15(1)", ["D15"], "Design", "Restorers run on the non-pilot questions with the pilot code paths", T_GRID,
      [("log", "BEFORE any output of the steps below exists")]),
@@ -58,24 +59,28 @@ ROWS = [
     ("D17", ["D17"], "Arm", "F1c question line labelled English instead of Vietnamese", T_GRID, [("log", "BEFORE any F1c SQL call")]),
     ("D18", ["D18"], "Arm added", "Same-model restoration (F1a) added on M1 only", T_GRID,
      [("log", "NO F1a CALL MAY RUN until the user's approval")]),
-    ("D19", ["D19"], "Arm dropped", "Second testbed with localised database values (T2) dropped", T_GRID,
+    ("D19", ["D19"], "Arm dropped", "Second testbed with localised database values dropped", T_GRID,
      [("log", "stated before any analysis of the 4-model grid")]),
     ("D20", ["D20"], "Incident", "Rows written during a server lock race quarantined and regenerated", T_GRID,
      [("log", "before the queue is restarted")]),
-    ("D21(a)", ["D21"], "Test", "Pre-registered mixed model for H4 not fitted; sign-flip test used instead", T_AFTER,
+    ("D21(a)", ["D21"], "Test", "Pre-specified mixed model for H4 not fitted; sign-flip test used instead", T_AFTER,
      [("log", "AFTER all grid outputs exist")]),
     ("D21(b)", ["D21"], "Analysis", "Word-drop sensitivity of the two restorers computed", T_AFTER,
      [("log", "AFTER all grid outputs exist"), ("log", "D10(iii) sensitivity computed")]),
     ("D22(a)", ["D22"], "Analysis", "H6 error-class rules and readings frozen as post-data choices, before any class or share was computed", T_AFTER,
      [("log", "POST-DATA READINGS, FROZEN"), ("log", "BEFORE any sqlglot class, H6 share or GLMM fit exists")]),
-    ("D22(b)", ["D22"], "Test", "Pre-registered mixed model for H4 fitted by Laplace maximum likelihood; sign-flip test kept as sensitivity", T_AFTER,
+    ("D22(b)", ["D22"], "Test", "Pre-specified mixed model for H4 fitted by Laplace maximum likelihood; sign-flip test kept as sensitivity", T_AFTER,
      [("log", "H4 = THE PRE-REGISTERED GLMM, sign-flip = SENSITIVITY"), ("log", "BEFORE any sqlglot class, H6 share or GLMM fit exists")]),
     ("D23", ["D23"], "Metric added", "Test-suite accuracy added as a secondary, descriptive metric; test databases on which the gold query "
      "fails are dropped per question and counted", T_AFTER_RULE_FIRST,
      [("log", "BEFORE the full re-scoring run started"), ("log", "paragraph (3) (observed counts) was written AFTER the run"),
       ("log", "secondary, descriptive metric"), ("log", "no confirmatory claim is moved to TS")]),
+    ("D24", ["D24"], "Validation", "Planned two-rater audit of the H6 classes replaced by a blind single-rater (native-speaker author) "
+     "validation of the automatic classifier against its hidden labels; no inter-rater reliability claimed",
+     T_BEFORE_LABEL, [("log", "BEFORE any human label exists"), ("log", "the user (first author, native Vietnamese speaker) is the SOLE human rater"),
+                      ("log", "NOT inter-rater reliability"), ("log", "the rater labels without seeing the automatic class")]),
     ("text only", [], "Analysis", "H2 linear-trend test; H5 test level, family and statistic", T_AFTER,
-     [("ms", "reported as a post-data analysis choice"), ("ms", "were chosen after the data and are post-data choices")]),
+     [("ms", "only the statistic of a post-data test for a decreasing trend"), ("ms", "were chosen after the data and are post-data choices")]),
 ]
 
 
@@ -121,7 +126,7 @@ for ref, ids, kind, change, timing, evs in ROWS:
             assert ev in src, (ref, ev)
     covered.update(i for i in ids if re.fullmatch(r"D\d+", i))
     rows.append("%s & %s & %s & %s\\\\" % (ref, kind, change, timing))
-assert covered == logged, ("uncovered D-log entries", sorted(logged - covered), sorted(covered - logged))
+assert covered == logged and {"D%d" % k for k in range(1, 25)} <= logged, ("uncovered D-log entries", sorted(logged - covered), sorted(covered - logged))
 
 C = Ctx({}, {}, set(), CAP, False)
 cap = CAP["tab:deviations"]
@@ -134,11 +139,11 @@ note = ("Every dated deviation entry of the version-controlled protocol file is 
         "entries D21(c)--(e) only add an integrity manifest, a log note and labels and change no analysis. \\emph{text only} marks a "
         "post-data choice that is labelled in the text but has no dated entry. Pilot outputs are from the pilot subset, which lies "
         "inside the confirmatory question set.")
-t = [r"\begin{table}[!tp]", r"\centering", r"\scriptsize\setlength{\tabcolsep}{2.5pt}",
+t = [r"\begin{table}[!tp]", r"\centering", r"\fontsize{7}{8}\selectfont\setlength{\tabcolsep}{2.5pt}"  # Gate I-2 B2: scriptsize (9pt in sn-jnl) overflowed the page into the folio,
      r"\caption{%s}\label{tab:deviations}" % capt,
-     r"\begin{tabular}{@{}l l >{\raggedright\arraybackslash}p{0.45\linewidth} >{\raggedright\arraybackslash}p{0.24\linewidth}@{}}", r"\toprule",
+     r"\begin{tabular}{@{}l l >{\raggedright\arraybackslash}p{0.50\linewidth} >{\raggedright\arraybackslash}p{0.22\linewidth}@{}}", r"\toprule",
      r"Entry & Kind & Change & Logged\\", r"\midrule"] + rows + [r"\bottomrule", r"\end{tabular}",
-     r"\par\smallskip\parbox{\linewidth}{\scriptsize %s}" % note, r"\end{table}"]
+     r"\par\smallskip\parbox{\linewidth}{\fontsize{7}{8}\selectfont %s}" % note, r"\end{table}"]
 p = os.path.join(D3, "tables", "tab_deviations.tex")
 open(p, "w", encoding="utf-8", newline="\n").write("\n".join(t) + "\n")
 print("wrote", os.path.relpath(p, R), "rows", len(rows))

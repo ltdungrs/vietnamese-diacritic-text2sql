@@ -78,7 +78,7 @@ def tab_ex_cells():
             first = False
         if m != MODELS[-1]:
             rows.append(r"\addlinespace")
-    notes = (r"EX over the $n=%s$ development questions (%s databases), run r0. "
+    notes = (r"EX over the $n=%s$ development questions (%s databases), primary generation run. "
              r"$^{\dagger}$Copy of the OFULL cell: the restorer output does not depend on the input orthography, so this cell is not generated and not tested. "
              r"-- = cell not in the design." % (v("n_t1"), v("n_t1_dbs")))
     return table("ex_cells", "llccccc", r"Model & Arm & O0 & OTONE & OMIX25 & OMIX50 & OFULL", rows, notes)
@@ -107,7 +107,7 @@ def tab_repair():
                                 v("rest_%s_f1b_recovery_pp" % m), v("rest_%s_f1b_harm_pp" % m) + " " + ci("rest_%s_f1b_harm_ci_lo" % m, "rest_%s_f1b_harm_ci_hi" % m),
                                 v("rest_%s_f1bp_recovery_pp" % m), v("rest_%s_f1bp_harm_pp" % m) + " " + ci("rest_%s_f1bp_harm_ci_lo" % m, "rest_%s_f1bp_harm_ci_hi" % m),
                                 v("h5a_%s_f1b_diff_pp" % m), v("h5a_%s_f1bp_diff_pp" % m)]) + r"\\")
-    rows += [r"\midrule", r"\multicolumn{9}{l}{\textit{(b) Hypothesis tests, OFULL ($^{\ast}$H4 sign-flip: sensitivity to the pre-registered GLMM)}}\\",
+    rows += [r"\midrule", r"\multicolumn{9}{l}{\textit{(b) Hypothesis tests, OFULL ($^{\ast}$H4 sign-flip: sensitivity to the pre-specified mixed model)}}\\",
              r"Test & \multicolumn{2}{l}{Contrast} & \multicolumn{2}{c}{$\Delta$ (pp) [%s\%% CI]} & \multicolumn{2}{c}{$p$} & \multicolumn{2}{c}{$p_{\mathrm{Holm}}$}\\" % v("ci_level"),
              r"\midrule"]
     pooled = ((r"H4$^{\ast}$", "DFL DiD", "h4_did_pp", "h4_ci_lo", "h4_ci_hi", "h4_p", None),
@@ -125,7 +125,7 @@ def tab_repair():
     notes = (r"Gain = EX(F2) $-$ EX(F0) at OFULL; DiD = Gain at OFULL $-$ Gain at O0. Recov. = EX(restorer) $-$ EX(F0) at OFULL. "
              r"Harm O0 = EX(restorer cell at O0) $-$ EX(F0 at O0), the harm of the strip-then-restore pipeline applied to intact input. "
              r"$^{\ast}$H4 sensitivity: DiD pooled over the four models, sign-flip permutation test over questions, chosen after the data; "
-             r"the confirmatory H4 test is the pre-registered GLMM (log-OR of the ortho$\times$fix term %s, %s\%% CI [%s, %s], $p$ = %s). "
+             r"the confirmatory H4 test is the pre-specified binomial mixed model (log odds ratio of the orthography-by-DFL interaction %s, %s\%% CI [%s, %s], $p$ = %s). "
              r"H4 is not in the H5 family and is not Holm-adjusted. "
              r"H5 family (five tests, Holm-adjusted within the family; level, family and test statistic chosen after the data): "
              r"H5a and H5b pooled over the four models, H5c on M1 only. All five use a two-sided sign-flip test over questions on the "

@@ -1,21 +1,21 @@
 {
  "mode": "final",
  "counts": {
-  "abstract_words": 226,
+  "abstract_words": 239,
   "keywords_items": 5,
   "keywords_words": 5,
-  "body_words_total": 5980,
-  "body_words_incl_meta_insertions": 6053,
+  "body_words_total": 5975,
+  "body_words_incl_meta_insertions": 6048,
   "per_section": {
    "01_introduction": 748,
    "02_related_work": 556,
    "03_testbeds": 374,
    "04_perturbation_and_dfl": 588,
    "05_setup": 649,
-   "06_results_rq1": 899,
+   "06_results_rq1": 898,
    "07_results_rq2": 897,
-   "08_discussion": 637,
-   "09_threats_to_validity": 448,
+   "08_discussion": 636,
+   "09_threats_to_validity": 445,
    "10_conclusion": 184
   },
   "pages": 21,
@@ -224,10 +224,6 @@
    "worddrop_f1bp"
   ]
  },
- "errors": [
-  "unresolved meta data_availability",
-  "unresolved meta code_availability",
-  "?? left in main.tex"
- ],
+ "errors": [],
  "pending": []
 }

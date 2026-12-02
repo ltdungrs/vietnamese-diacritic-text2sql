@@ -1,7 +1,10 @@
 {
  "missing": [],
  "pending_human": {
-  "h6_kappa": "PENDING-HUMAN: Cohen's kappa of the 200-error manual audit (two native-speaker co-authors label 03_derived/h6_kappa/annotation_template.csv; 03_derived/h6_kappa/kappa_compute.py computes it); no labels exist on 2026-12-02"
+  "h6_classifier_agreement_kappa": "PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels 03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02",
+  "h6_classifier_agreement_kappa_ci_hi": "PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels 03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02",
+  "h6_classifier_agreement_kappa_ci_lo": "PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels 03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02",
+  "h6_classifier_agreement_pct": "PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels 03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02"
  },
  "deferred": {},
  "notes": [

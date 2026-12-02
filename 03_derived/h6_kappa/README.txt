@@ -1,3 +1,16 @@
+UPDATE 2026-12-02 (PREREG D24, user decision option A) - supersedes the two-rater design described below.
+Only one human rater exists: the user (sole rater). The second rater is replaced by the automatic sqlglot class (D22(a)), so the statistic
+is a VALIDATION OF THE H6 AUTOMATIC CLASSIFIER, NOT inter-rater reliability. Metric ids: h6_classifier_agreement_kappa (+ _ci_lo/_ci_hi)
+and h6_classifier_agreement_pct (raw agreement %), PENDING-HUMAN until labelled.
+- make_annotation_file.py  builds private/annotation_user.csv (call_id, question as given to the model, predicted_sql, gold_sql,
+                           schema_excerpt, EMPTY user_class, EMPTY user_note; automatic class NOT included). private/ is gitignored
+                           (dataset text + model generations, licence unclear); only annotation_user.csv.sha256 (as generated) is committed.
+- private/HUONG_DAN_GAN_NHAN.md  labelling instructions in Vietnamese (class definitions, schema-first precedence, blinding) - committed.
+- kappa_compute.py         user_class vs hidden auto_class (03_derived/h6_manual_audit_sample.csv): Cohen's kappa + item-bootstrap 95% CI,
+                           raw agreement, 4x4 confusion matrix -> h6_classifier_agreement.json. Refuses while any user_class is empty/invalid.
+                           usage: D:16_toolsenv_prompts\Scripts\python.exe -I kappa_compute.py privatennotation_user.csv
+- annotation_template.csv  (rater1/rater2 columns) is OBSOLETE under D24; kept unchanged for history, not used.
+
 F16 H6 manual error audit - PREPARATION ONLY (annotation is human work, user-held; no label in this folder is machine-made)
 Pre-registration: admission round 1 §5.4 (200 random errors, two authors, Cohen's kappa), round 2 R.5; sampling = A-H6-5, frozen in PREREG D22(a).
 

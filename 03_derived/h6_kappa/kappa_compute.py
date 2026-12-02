@@ -1,10 +1,16 @@
 # -*- coding: utf-8 -*-
-# F16 H6 manual audit: unweighted Cohen's kappa between rater1_class and rater2_class (nominal classes, README.txt).
-# kappa = (p_o - p_e) / (1 - p_e); p_o = observed agreement; p_e = sum_k p1(k) * p2(k) (each rater's own marginals).
-# 95% CI: item bootstrap, B=10,000, numpy default_rng(20261128). Refuses to run on an incomplete or invalid file (no imputation).
-# usage: python -I kappa_compute.py --selftest           (SYNTHETIC fixtures only; no human label involved)
-#        python -I kappa_compute.py annotation_template.csv   (only after both raters have filled every row)
-import sys, csv, numpy as np
+# F16 H6 classifier validation (PREREG D24): agreement between the SOLE human rater (column user_class of
+# private/annotation_user.csv) and the HIDDEN automatic sqlglot class (03_derived/h6_manual_audit_sample.csv, column auto_class).
+# This is a VALIDATION OF THE H6 AUTOMATIC CLASSIFIER, NOT inter-rater reliability.
+# kappa = (p_o - p_e) / (1 - p_e) (unweighted Cohen); p_o = raw agreement; p_e = sum_k p_user(k) * p_auto(k).
+# 95% CI: item bootstrap, B=10,000, numpy default_rng(20261128). Also prints the 4x4 confusion matrix (rows user, cols auto).
+# Refuses to run while any user_class is empty or invalid (no imputation). Writes h6_classifier_agreement.json next to this script.
+# usage: python -I kappa_compute.py --selftest                        (SYNTHETIC fixtures only; no human label involved)
+#        python -I kappa_compute.py private/annotation_user.csv       (only after every row is labelled)
+import os, sys, csv, json, numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+AUTO = os.path.join(HERE, "..", "h6_manual_audit_sample.csv")
 
 CLASSES = ("schema", "value", "structure", "unparsable")
 B, SEED = 10000, 20261128
@@ -47,17 +53,33 @@ def selftest():
 
 
 def main(path):
-    rows = list(csv.DictReader(open(path, encoding="utf-8")))
-    bad = [r["call_id"] for r in rows if r["rater1_class"].strip() not in CLASSES or r["rater2_class"].strip() not in CLASSES]
+    rows = list(csv.DictReader(open(path, encoding="utf-8-sig")))
+    bad = [r["call_id"] for r in rows if (r.get("user_class") or "").strip() not in CLASSES]
     if bad:
-        sys.exit(f"REFUSED: {len(bad)} of {len(rows)} rows lack a valid label from both raters (allowed {CLASSES}); first: {bad[:3]}")
-    r1 = [r["rater1_class"].strip() for r in rows]
-    r2 = [r["rater2_class"].strip() for r in rows]
-    k, po, pe = kappa(r1, r2)
-    lo, hi, nb = boot_ci(r1, r2)
-    print(f"n={len(rows)} cohen_kappa={k:.4f} p_o={po:.4f} p_e={pe:.4f} item-boot95%CI[{lo:.4f},{hi:.4f}] (B={B}, valid {nb})")
-    for c in CLASSES:
-        print(f"  {c}: rater1={r1.count(c)} rater2={r2.count(c)}")
+        sys.exit(f"REFUSED: {len(bad)} of {len(rows)} rows lack a valid user_class (allowed {CLASSES}); first: {bad[:3]}")
+    ids = [x for x in open(os.path.join(HERE, "sample_200_call_ids.txt"), encoding="utf-8").read().splitlines() if x]
+    if [r["call_id"] for r in rows] != ids:
+        sys.exit("REFUSED: call_ids differ from sample_200_call_ids.txt (rows edited, reordered or removed)")
+    auto = {r["call_id"]: r["auto_class"].strip() for r in csv.DictReader(open(AUTO, encoding="utf-8"))}
+    assert set(auto) == set(ids) and all(v in CLASSES for v in auto.values())
+    u = [r["user_class"].strip() for r in rows]
+    a = [auto[c] for c in ids]
+    k, po, pe = kappa(u, a)
+    lo, hi, nb = boot_ci(u, a)
+    print("H6 CLASSIFIER VALIDATION (single human rater vs automatic sqlglot class; NOT inter-rater reliability)")
+    print(f"n={len(rows)} cohen_kappa={k:.4f} raw_agreement={100 * po:.1f}% p_e={pe:.4f} item-boot95%CI[{lo:.4f},{hi:.4f}] (B={B}, valid {nb})")
+    cm = {cu: {ca: sum(1 for x, y in zip(u, a) if x == cu and y == ca) for ca in CLASSES} for cu in CLASSES}
+    print("confusion matrix (rows = user_class, cols = auto_class):")
+    print("  " + " " * 12 + "".join(f"{c:>12}" for c in CLASSES) + f"{'total':>8}")
+    for cu in CLASSES:
+        print(f"  {cu:<12}" + "".join(f"{cm[cu][ca]:>12}" for ca in CLASSES) + f"{sum(cm[cu].values()):>8}")
+    print(f"  {'total':<12}" + "".join(f"{a.count(ca):>12}" for ca in CLASSES) + f"{len(a):>8}")
+    out = {"h6_classifier_agreement_kappa": k, "h6_classifier_agreement_kappa_ci_lo": lo, "h6_classifier_agreement_kappa_ci_hi": hi,
+           "h6_classifier_agreement_pct": 100 * po, "n": len(rows), "p_e": pe, "bootstrap_B": B, "bootstrap_valid": nb, "seed": SEED,
+           "confusion_rows_user_cols_auto": cm, "source_labels": os.path.relpath(path, HERE).replace("\\", "/"),
+           "note": "validation of the H6 automatic classifier against one human rater (PREREG D24); not inter-rater reliability"}
+    with open(os.path.join(HERE, "h6_classifier_agreement.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(out, f, indent=1)
 
 
 if __name__ == "__main__":
@@ -66,4 +88,4 @@ if __name__ == "__main__":
     elif len(sys.argv) == 2:
         main(sys.argv[1])
     else:
-        sys.exit(__doc__ or "usage: kappa_compute.py --selftest | <annotation csv>")
+        sys.exit("usage: kappa_compute.py --selftest | private/annotation_user.csv")

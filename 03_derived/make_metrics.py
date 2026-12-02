@@ -4,7 +4,7 @@
 # Nobody types a value: every id is parsed or computed here. Full provenance (raw value, formula, numerator, denominator, source_file, ddof)
 # goes to metrics_provenance.json next to metrics.json. Planned ids that cannot be resolved are listed in metrics_missing.json;
 # without --partial the script exits 1 if any non-deferred id is missing (no substitution, e.g. no Bonferroni bound for a Holm id).
-# Only ids in PENDING_HUMAN (human-labelled, e.g. h6_kappa) may stay missing in FINAL mode; they are reported, never filled.
+# Only ids in PENDING_HUMAN (human-labelled, e.g. h6_classifier_agreement_kappa) may stay missing in FINAL mode; they are reported, never filled.
 # usage: python -I make_metrics.py [--analyze PATH] [--extra PATH] [--out PATH] [--partial]
 import os, re, sys, csv, json, glob, argparse
 
@@ -19,8 +19,11 @@ NUM, PROV, NOTES = {}, {}, []
 # PENDING_HUMAN: planned ids whose value can only come from a human step. They are NEVER written to metrics.json (no placeholder, no fake
 # value); FINAL mode tolerates exactly these ids as missing and lists them under "pending_human" in metrics_missing.json. Any other missing
 # planned id still fails FINAL. When the step is done, the id is produced by its script and drops out of this list automatically.
-PENDING_HUMAN = {"h6_kappa": "PENDING-HUMAN: Cohen's kappa of the 200-error manual audit (two native-speaker co-authors label "
-                             "03_derived/h6_kappa/annotation_template.csv; 03_derived/h6_kappa/kappa_compute.py computes it); no labels exist on 2026-12-02"}
+_PH_NOTE = ("PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels "
+            "03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py "
+            "computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02")
+PENDING_HUMAN = {i: _PH_NOTE for i in ("h6_classifier_agreement_kappa", "h6_classifier_agreement_kappa_ci_lo", "h6_classifier_agreement_kappa_ci_hi",
+                                       "h6_classifier_agreement_pct")}
 DEFERRED = {}  # ts_* left this list on 2026-12-02: produced from 03_derived/testsuite (PREREG D23)
 
 

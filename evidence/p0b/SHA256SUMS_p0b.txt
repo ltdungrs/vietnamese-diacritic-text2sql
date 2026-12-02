@@ -1,13 +1,15 @@
 # F16 P0b pilot 2026-11-29; raw-byte sha256; gen_text/ is gitignored (not committed)
+# Regenerated 2026-12-02 (investor Gate I-2 MINOR): tracked entries = sha256 of the git blob at HEAD (LF bytes, as in a clean checkout with core.autocrlf=false and in the public release); untracked/gitignored entries keep their raw-byte hash.
+# NOTE p0b_run_stdout.txt: the old raw-byte hash matched neither the LF blob nor its CRLF form (working copy had mixed line endings: 30 CRLF, 1 bare LF); the LF blob hash is used.
 6df31eedb81f0368496a2fc8f162c136fb46736c6caa631893cd05acab37cf57 *P0B_RESULT_2026-11-29.md
 25f4838c88831400d4fc19722bdc4706120558124fa50245b86f8b6b9b516743 *p0b_analyze.py
-a610d1f7c59b1e05ea3c22d6bc3685e0a52281755a49c1cbb6bb78ca036ebead *p0b_analyze_stdout.txt
+83e980a7027078888aedbee551d272624ce3532b413cb4c84ceca89beefbd58e *p0b_analyze_stdout.txt
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 *p0b_analyze_stderr.txt
-74b958ce7f8a6cd70bc0546419427d5a161f11982aa9ef5fc351bbc46afa3311 *p0b_calls.csv
-9f805eacb9c82f55dd2febae38a4b06e53ccff1241a472671c4217ba5f161162 *p0b_item_flags.csv
+03b95f4dd95160a5a40a10d6d67461f347d3427c27936c51e551390cbfce9ddc *p0b_calls.csv
+d192867c7f1b8f908e525486441b8b5c358e860c3d961d3ff42bbc7085e769c3 *p0b_item_flags.csv
 cf60b2dd7f0cc9b20b441fbafaa96f06ce295e5c10c99da10ae1b5dadc36375a *p0b_run.py
-8c50ceec876d678e07630edb727b95f2511af665e502956c78d06cdfa73a810a *p0b_run_stdout.txt
+46d42cf858b0bdcc5f4433167a1e36fc4451c286e7ecb82376a422661ba102dc *p0b_run_stdout.txt
 bf5f80bae8c456d55ba83cc3d71cb9d7c7c182117d66faae4827f3c021177184 *p0b_common.py
 cf35c015e8a6a45eed607092c44a944b76174eb60d116f89971ddeb4946ca247 *p0b_exec_eval.py
-74508d813a2d58a2e5754b281c3b41e0d3daacbd9b8c30f3c62e54874707220b *p0b_preflight_flags.csv
+43bde2c755c4d7865be7a2951cbfd0cbcf3d6809fb15dc5ed24519fe11ee6c0a *p0b_preflight_flags.csv
 19fd698e7522b2605989052271da62456ffef5a7a5d0b5d55429e0bd96297efb *gen_text/gen.jsonl

@@ -13,8 +13,8 @@ restoration, machine translation to English, and diacritic-folded schema hints.
 
 ## Repository layout
 
-- `PREREG_P0a_N3.md`: the pre-registration and its dated deviation log (D1-D23), verbatim.
-- `PREREG_HISTORY.md`: commit history of that file (hashes, dates, diffs) and the D1-D23 timeline.
+- `PREREG_P0a_N3.md`: the pre-specified protocol and its dated deviation log (D1-D24), verbatim.
+- `PREREG_HISTORY.md`: commit history of that file (hashes, dates, diffs) and the D1-D24 timeline.
 - `evidence/p0a/`, `evidence/p0a_c6/`, `evidence/p0a_c7/`: restorer/MT pilot (P0a) scripts, logs and text-free per-item flags.
 - `evidence/p0b/`: generation pilot (P0b): run driver, EX evaluator, self-tests, per-call CSV, per-item flags.
 - `evidence/timeline/`: GPU-time ladder computations used to fix the grid size before the grid ran.
@@ -44,9 +44,9 @@ restoration, machine translation to English, and diacritic-folded schema hints.
    CSV files alone and must reproduce `03_derived/metrics.json`.
 5. Integrity: `sha256sum -c SHA256SUMS` (LF line endings are preserved by `.gitattributes`).
 
-## Pre-registration and deviations
+## Protocol and deviations
 
-The protocol was committed before any SQL was generated; every later change is a dated entry D1-D23 in
+The protocol was committed before any SQL was generated; every later change is a dated entry D1-D24 in
 `PREREG_P0a_N3.md`, each committed before the outputs it governs unless its text says otherwise. `PREREG_HISTORY.md`
 lists the commit that introduced each entry. The protocol is a repository file, not an entry in a public registry.
 
@@ -60,12 +60,20 @@ terms are unclear. Model weights and databases are not included. Details and the
 
 ```
 Dung Le Trung, Dat Lam Quoc, Truong Nguyen Xuan, Quang Le Nhut Thanh, Trung Lam Van, Loi Truong Nguyen Thang. Diacritic Omission in Vietnamese Text-to-SQL: An Experiment with Pre-specified Hypotheses on Small Local Language Models and Input Repair Routes. Manuscript under review, 2026.
-Code and data: https://github.com/ltdungrs/vietnamese-diacritic-text2sql (release v1.0.0).
+Code and data: https://github.com/ltdungrs/vietnamese-diacritic-text2sql (release v1.0.1).
 ```
+
+## Changes since v1.0.0
+
+- `PREREG_P0a_N3.md`: deviation D24 (logged 2026-12-02, before any human label): the planned two-rater audit of the automatic
+  H6 error classes is replaced by a blind single-rater validation of the classifier; no inter-rater reliability is claimed.
+- `evidence/p0b/SHA256SUMS_p0b.txt`: re-hashed on the LF bytes that git stores (the v1.0.0 copy hashed CRLF working-copy
+  bytes and failed on a clean checkout). The top-level `SHA256SUMS` was already LF-correct in v1.0.0.
+- `03_derived/`: deviation table with the D24 row; table notes and build scripts reworded (no number changed).
 
 ## Licence
 
 Code and the authors' own result files: MIT (see `LICENSE`). Third-party data, models and tools keep their own
 licences (see `THIRD_PARTY_NOTICES.md`).
 
-This repository contains 203 files listed in `SHA256SUMS`.
+This repository contains 207 files listed in `SHA256SUMS`.
