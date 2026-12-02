@@ -1,0 +1,36 @@
+F16 INSTALL LOG - H6 (sqlglot) + H4 GLMM (statsmodels); approved by user 2026-12-02 (FULL route, relayed by main session)
+Target: D:\f16_tools\venv_prompts (portable venv, Python 3.11); system Python untouched; no PATH/registry change
+Source: PyPI (https://pypi.org/simple) via 'pip download --only-binary=:all: -d D:\f16_tools\wheels_h6 sqlglot statsmodels',
+        then offline 'pip install --no-index --find-links D:\f16_tools\wheels_h6 sqlglot statsmodels'
+Install date: 2026-12-02 ~07:05-07:07 +0700; wall-clock (date +%s.%N around each command): download 19.41 s, install 78.74 s
+Remove: D:\f16_tools\venv_prompts\Scripts\python.exe -m pip uninstall sqlglot statsmodels scipy pandas patsy formulaic narwhals interface-meta python-dateutil tzdata wrapt; delete D:\f16_tools\wheels_h6
+pymer4: NOT installed - R/Rscript absent on this host (command -v R Rscript empty; no C:\Program Files\R), branch stopped per instruction
+
+Installed versions (importlib.metadata) and license metadata (first 40 chars):
+  sqlglot==30.36.0  license=MIT
+  statsmodels==0.15.0  license=BSD-3-Clause
+  scipy==1.17.1  license=Copyright (c) 2001-2002 Enthought, Inc. 
+  pandas==3.1.2  license=BSD-3-Clause
+  patsy==1.0.3  license=2-clause BSD
+  formulaic==1.2.2  license=MIT
+  narwhals==2.30.0  license=MIT
+  interface-meta==2.0.1  license=MIT
+  python-dateutil==4.0.0  license=BSD-3-Clause
+  tzdata==2026.6  license=Apache-2.0
+  wrapt==2.5.2  license=BSD-2-Clause
+
+Wheel files (sha256 of each downloaded file in D:\f16_tools\wheels_h6; numpy/packaging/typing_extensions were already installed at these versions, pip did not reinstall them):
+  0f84ff49e3fc9dc0e68ab08a0a9427874021aa6c558e66b44dc634a35739b09b  formulaic-1.2.2-py3-none-any.whl
+  f38016bef9a4429b6d0792d809be7b65e9781820c674bf7f463999086b6e6323  interface_meta-2.0.1-py3-none-any.whl
+  b46b33de7b34d75af41bfcb1e1c4cebf9f0426e2c5d1a72a88e57adae9ffefba  narwhals-2.30.0-py3-none-any.whl
+  1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147  numpy-2.4.6-cp311-cp311-win_amd64.whl
+  81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2  packaging-26.4-py3-none-any.whl
+  8d05bf79cd3527d60b2d43f64f3463ed959697e5eada0e26dcfb742d49058441  pandas-3.1.2-cp311-cp311-win_amd64.whl
+  d3dbebe8fd5f46e29912d030b63c6268647b59bf788a99e2af28a30234cf357c  patsy-1.0.3-py2.py3-none-any.whl
+  a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c  python_dateutil-4.0.0-py3-none-any.whl
+  d30e57c72013c2a4fe441c2fcb8e77b14e152ad48b5464858e07e2ad9fbfceff  scipy-1.17.1-cp311-cp311-win_amd64.whl
+  836e1eb03e3f5f1d6eaf58e0e24707a6043b28206452d73b10b823bb5bd595c4  sqlglot-30.36.0-py3-none-any.whl
+  5e1214312d6362cebe0b5c53b4f478d9072559709000369dfc528211cb993e8a  statsmodels-0.15.0-cp311-cp311-win_amd64.whl
+  481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8  typing_extensions-4.16.0-py3-none-any.whl
+  0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec  tzdata-2026.6-py2.py3-none-any.whl
+  04703a2a4eea122c3a6b3af89e72bbbaa20779e5c7199c3d06e3fcb6601bc7d4  wrapt-2.5.2-cp311-cp311-win_amd64.whl

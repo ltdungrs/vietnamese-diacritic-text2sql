@@ -1,0 +1,8 @@
+ROUND-3 / D11 COUNTS REPRODUCED: {'G4': 60980, 'G3': 76388, 'G2+': 101416, 'G1+': 123244} {'G4+D10 no reuse': 71252}
+cap 160.0 GPU-h; s/call: pooled 1.325, conservative 1.499, T2-schema 3x conservative 4.497
+grid        calls  break-even s/call  GPU-h pooled  GPU-h cons.  GPU-h 3x   round-3 count
+G4'         60980               9.45          22.4         25.4      76.2   60980 (delta +0)
+G3'         76388               7.54          28.1         31.8      95.4   76388 (delta +0)
+G2+'        98848               5.83          36.4         41.2     123.5   101416 (delta -2568)
+G1+'       114256               5.04          42.1         47.6     142.7   123244 (delta -8988)
+NOTES: G1+'/G2+' fall below the round-3 counts because each F1b cell collapses to one generation per model (-2 resp. -1 per item-model) and F1b' (all models, one generation) replaces the M1-only F1b' x 3/2 levels; F1a restore calls stay (F1a is not a D7 restorer). The D11 ladder thresholds 4.67/5.68 were kept as conservative; the exact break-evens above are 5.04 / 5.83 s/call.

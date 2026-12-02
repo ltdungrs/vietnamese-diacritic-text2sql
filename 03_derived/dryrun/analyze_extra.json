@@ -1,0 +1,573 @@
+{
+ "_ambiguities": {
+  "A-FRAG-1": "'fragmentation ratio vs O0' is not defined as a ratio of totals or a mean of per-item ratios. Reading T (used): sum_items tok(level) / sum_items tok(O0). Reading I: mean over items of tok(level)/tok(O0). Both printed; tokens per whitespace word also printed.",
+  "A-FRAG-2": "Unit = the question string alone (round 1: 'tokens per question'), no chat template, no BOS (--no-bos / add_special_tokens=False). Level texts = s2_levels.json (D15(2) generator; O0 = NFC whitespace-collapsed question).",
+  "A-FRAG-3": "Pre-registered engine = llama.cpp llama-tokenize on the GGUF vocab (~1 s per call incl. vocab load, 20,680 calls for 4x5x1034). HF tokenizer.json of the D3 files is an alternative already on disk; it is used only if per-item token-id agreement with llama-tokenize is 100% on the checked items, and the agreement count is reported. Final numbers must come from the llama engine or carry that agreement as a declared deviation.",
+  "A-H5-1": "Round 3 says H5a/H5b are 'pooled over 4 models at O0/OFULL'. It is not fixed whether this is one test per hypothesis at OFULL (F1b/F1b' at O0 are D11 copies of OFULL, so F2@O0 vs restorer@O0 compares an O0 linking arm with an OFULL-input restorer) or one test per level. Reading R1 (used): OFULL only, family = {H5a-F1b, H5a-F1bp, H5b, H5c-F1b, H5c-F1bp} = 5 tests. Reading R2: O0 and OFULL, family = 10 tests. Both printed.",
+  "A-H5-2": "The pooled test statistic is not named for H5 (H1 names exact McNemar; H4 names a GLMM, implemented in g4p_analyze.py as a sign-flip test on the per-item model-mean difference). Reading P1 (used, mirrors the H4 implementation): per-item mean over the 4 models of EX(a)-EX(b), two-sided sign-flip permutation, B=10000, seed 20261128. Reading P2: exact McNemar on discordant pairs summed over the 4 models (treats model-item pairs as independent). Both printed; no GLMM is fitted for H5 (none named).",
+  "A-H5-3": "H5c 'F1b vs F1a' level not stated; F1a has its own O0 and OFULL cells while F1b@O0 is a copy. Reading R1 uses OFULL; R2 adds O0.",
+  "A-H5-4": "Direction: all hypotheses are pre-registered two-sided (R.6); differences are reported as EX(first-named arm) - EX(second-named arm).",
+  "A-H6-1": "'Omission-induced error' is not operationalised. Reading E1 (used): F0 items with EX=1 at O0 and EX=0 at OFULL (the H1 O0-only discordant items), class taken from the OFULL prediction. Reading E2: all OFULL errors vs all O0 errors (class-share shift). Both printed.",
+  "A-H6-2": "R.6 contrasts 'schema-class' with 'value/comprehension-class', but the round 1 §5.4 classes are schema / value / structure; 'comprehension' has no sqlglot class. Reported: shares of all three classes plus 'unparsable'; no class is relabelled as comprehension.",
+  "A-H6-3": "No null value or threshold is pre-registered for 'concentrated'. Reported: share of schema-class among omission-induced errors with item-bootstrap 95% CI (B=10000), per model and pooled; no verdict is printed.",
+  "A-H6-4": "Class rules need details not fixed: table set = lower-cased sqlglot Table names; column set = lower-cased unqualified Column names (aliases not resolved); literal multiset = sqlglot Literal values as text (strings case-sensitive, numbers as written); a prediction that sqlglot (read='sqlite') cannot parse, or an empty prediction, is class 'unparsable' (not one of the three).",
+  "A-H6-5": "The 200-error manual audit (two native-speaker co-authors, Cohen's kappa) is user-held. Sampling pool not fixed; this script writes a text-free list of 200 call_ids drawn with seed 20261128 from pooled E1 errors (or all if fewer)."
+ },
+ "_h5_reading_used": {
+  "ddof": null,
+  "denominator": null,
+  "formula": "see AMBIGUITY A-H5-1..4",
+  "numerator": null,
+  "source_file": null,
+  "value": "family R1_OFULL_5, statistic P1 (sign-flip) for pooled tests, exact McNemar for H5c"
+ },
+ "_status": "PARTIAL (dry-run on an incomplete grid; NOT citable)",
+ "frag_engine_agree_m1": {
+  "ddof": null,
+  "denominator": 50,
+  "formula": "identical token-id sequences llama-tokenize vs HF / checked",
+  "numerator": 50,
+  "source_file": "llama-tokenize b12843 + D:/f16_models/tok",
+  "value": 1.0
+ },
+ "frag_engine_agree_m2": {
+  "ddof": null,
+  "denominator": 50,
+  "formula": "identical token-id sequences llama-tokenize vs HF / checked",
+  "numerator": 50,
+  "source_file": "llama-tokenize b12843 + D:/f16_models/tok",
+  "value": 1.0
+ },
+ "frag_engine_agree_m3": {
+  "ddof": null,
+  "denominator": 50,
+  "formula": "identical token-id sequences llama-tokenize vs HF / checked",
+  "numerator": 50,
+  "source_file": "llama-tokenize b12843 + D:/f16_models/tok",
+  "value": 1.0
+ },
+ "frag_engine_agree_m4": {
+  "ddof": null,
+  "denominator": 50,
+  "formula": "identical token-id sequences llama-tokenize vs HF / checked",
+  "numerator": 50,
+  "source_file": "llama-tokenize b12843 + D:/f16_models/tok",
+  "value": 1.0
+ },
+ "frag_m1_o0": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(O0) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 21121,
+  "ratio_I": 1.0,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.1326754973990454,
+  "value": 1.0
+ },
+ "frag_m1_ofull": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OFULL) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 26585,
+  "ratio_I": 1.2581558837663307,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.425698503780769,
+  "value": 1.2586998721651437
+ },
+ "frag_m1_omix25": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OMIX25) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 22503,
+  "ratio_I": 1.0652559244512685,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.2067892958652866,
+  "value": 1.0654325079304958
+ },
+ "frag_m1_omix50": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OMIX50) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 23861,
+  "ratio_I": 1.1299052921949677,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.2796160240253125,
+  "value": 1.1297287060271768
+ },
+ "frag_m1_otone": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OTONE) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 27404,
+  "ratio_I": 1.2898210203857667,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.4696197779803721,
+  "value": 1.29747644524407
+ },
+ "frag_m2_o0": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(O0) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 21121,
+  "ratio_I": 1.0,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.1326754973990454,
+  "value": 1.0
+ },
+ "frag_m2_ofull": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OFULL) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 26585,
+  "ratio_I": 1.2581558837663307,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.425698503780769,
+  "value": 1.2586998721651437
+ },
+ "frag_m2_omix25": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OMIX25) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 22503,
+  "ratio_I": 1.0652559244512685,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.2067892958652866,
+  "value": 1.0654325079304958
+ },
+ "frag_m2_omix50": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OMIX50) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 23861,
+  "ratio_I": 1.1299052921949677,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.2796160240253125,
+  "value": 1.1297287060271768
+ },
+ "frag_m2_otone": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OTONE) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 27404,
+  "ratio_I": 1.2898210203857667,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.4696197779803721,
+  "value": 1.29747644524407
+ },
+ "frag_m3_o0": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(O0) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 21121,
+  "ratio_I": 1.0,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.1326754973990454,
+  "value": 1.0
+ },
+ "frag_m3_ofull": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OFULL) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 26585,
+  "ratio_I": 1.2581558837663307,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.425698503780769,
+  "value": 1.2586998721651437
+ },
+ "frag_m3_omix25": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OMIX25) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 22503,
+  "ratio_I": 1.0652559244512685,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.2067892958652866,
+  "value": 1.0654325079304958
+ },
+ "frag_m3_omix50": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OMIX50) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 23861,
+  "ratio_I": 1.1299052921949677,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.2796160240253125,
+  "value": 1.1297287060271768
+ },
+ "frag_m3_otone": {
+  "ddof": null,
+  "denominator": 21121,
+  "formula": "sum tok(OTONE) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 27404,
+  "ratio_I": 1.2898210203857667,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.4696197779803721,
+  "value": 1.29747644524407
+ },
+ "frag_m4_o0": {
+  "ddof": null,
+  "denominator": 21114,
+  "formula": "sum tok(O0) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 21114,
+  "ratio_I": 1.0,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.1323001018930658,
+  "value": 1.0
+ },
+ "frag_m4_ofull": {
+  "ddof": null,
+  "denominator": 21114,
+  "formula": "sum tok(OFULL) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 23470,
+  "ratio_I": 1.1140653981999533,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.2586475036198852,
+  "value": 1.1115847305105617
+ },
+ "frag_m4_omix25": {
+  "ddof": null,
+  "denominator": 21114,
+  "formula": "sum tok(OMIX25) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 21672,
+  "ratio_I": 1.0273697777911392,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.1622244865125757,
+  "value": 1.0264279624893435
+ },
+ "frag_m4_omix50": {
+  "ddof": null,
+  "denominator": 21114,
+  "formula": "sum tok(OMIX50) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 22241,
+  "ratio_I": 1.0553065294570427,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.1927387783557677,
+  "value": 1.053376906318083
+ },
+ "frag_m4_otone": {
+  "ddof": null,
+  "denominator": 21114,
+  "formula": "sum tok(OTONE) / sum tok(O0), question only, engine hf",
+  "n_items": 1034,
+  "numerator": 26139,
+  "ratio_I": 1.2372504939344997,
+  "source_file": "evidence/p0a/items_text/s2_levels.json (gitignored) + tokenizer",
+  "tok_per_word": 1.4017804472569315,
+  "value": 1.2379937482239272
+ },
+ "h5a_f1b_o0": {
+  "ci_hi": 0.07930367504835589,
+  "ci_lo": 0.05029013539651837,
+  "cidb_hi": 0.08486989682407253,
+  "cidb_lo": 0.047670031724420595,
+  "ddof": null,
+  "denominator": 4136,
+  "formula": "EX(F2@O0) - EX(F1b@OFULL), mean over T1 items and over 4 models",
+  "models": [
+   "M1",
+   "M2",
+   "M3",
+   "M4"
+  ],
+  "n01": 206,
+  "n10": 475,
+  "n_items": 1034,
+  "numerator": 269,
+  "p_P1_signflip": 9.999000099990002e-05,
+  "p_P2_mcnemar_summed": 2.255315808644448e-25,
+  "per_model": {
+   "M1": {
+    "diff": 0.048355899419729204,
+    "p_mcnemar": 3.865427244352971e-06
+   },
+   "M2": {
+    "diff": 0.06866537717601548,
+    "p_mcnemar": 1.8997705363072203e-07
+   },
+   "M3": {
+    "diff": 0.06382978723404255,
+    "p_mcnemar": 8.371682287746368e-07
+   },
+   "M4": {
+    "diff": 0.07930367504835589,
+    "p_mcnemar": 7.566445097166745e-09
+   }
+  },
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.06503868471953578
+ },
+ "h5a_f1b_ofull": {
+  "ci_hi": -0.09501934235976789,
+  "ci_lo": -0.12911025145067698,
+  "cidb_hi": -0.09194854960665803,
+  "cidb_lo": -0.13187116573972926,
+  "ddof": null,
+  "denominator": 4136,
+  "formula": "EX(F2@OFULL) - EX(F1b@OFULL), mean over T1 items and over 4 models",
+  "models": [
+   "M1",
+   "M2",
+   "M3",
+   "M4"
+  ],
+  "n01": 749,
+  "n10": 285,
+  "n_items": 1034,
+  "numerator": -464,
+  "p_P1_signflip": 9.999000099990002e-05,
+  "p_P2_mcnemar_summed": 1.2099862386951936e-48,
+  "per_model": {
+   "M1": {
+    "diff": -0.048355899419729204,
+    "p_mcnemar": 0.0003789054762399938
+   },
+   "M2": {
+    "diff": -0.05705996131528046,
+    "p_mcnemar": 0.0002967699926247042
+   },
+   "M3": {
+    "diff": -0.047388781431334626,
+    "p_mcnemar": 0.0016064369503148552
+   },
+   "M4": {
+    "diff": -0.29593810444874274,
+    "p_mcnemar": 3.949315348222795e-71
+   }
+  },
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": -0.11218568665377177
+ },
+ "h5a_f1bp_o0": {
+  "ci_hi": 0.06963249516441006,
+  "ci_lo": 0.039651837524177946,
+  "cidb_hi": 0.06736248279278101,
+  "cidb_lo": 0.04374379343997519,
+  "ddof": null,
+  "denominator": 4136,
+  "formula": "EX(F2@O0) - EX(F1bp@OFULL), mean over T1 items and over 4 models",
+  "models": [
+   "M1",
+   "M2",
+   "M3",
+   "M4"
+  ],
+  "n01": 220,
+  "n10": 445,
+  "n_items": 1034,
+  "numerator": 225,
+  "p_P1_signflip": 9.999000099990002e-05,
+  "p_P2_mcnemar_summed": 1.7723437827615263e-18,
+  "per_model": {
+   "M1": {
+    "diff": 0.0425531914893617,
+    "p_mcnemar": 2.760786996624519e-05
+   },
+   "M2": {
+    "diff": 0.06576402321083172,
+    "p_mcnemar": 1.037012286969109e-06
+   },
+   "M3": {
+    "diff": 0.05705996131528046,
+    "p_mcnemar": 1.3777507151024977e-05
+   },
+   "M4": {
+    "diff": 0.05222437137330754,
+    "p_mcnemar": 8.380650820779783e-05
+   }
+  },
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.05440038684719536
+ },
+ "h5a_f1bp_ofull": {
+  "ci_hi": -0.10493230174081238,
+  "ci_lo": -0.140715667311412,
+  "cidb_hi": -0.10154854226724082,
+  "cidb_lo": -0.1490492619998434,
+  "ddof": null,
+  "denominator": 4136,
+  "formula": "EX(F2@OFULL) - EX(F1bp@OFULL), mean over T1 items and over 4 models",
+  "models": [
+   "M1",
+   "M2",
+   "M3",
+   "M4"
+  ],
+  "n01": 789,
+  "n10": 281,
+  "n_items": 1034,
+  "numerator": -508,
+  "p_P1_signflip": 9.999000099990002e-05,
+  "p_P2_mcnemar_summed": 2.467134450136832e-56,
+  "per_model": {
+   "M1": {
+    "diff": -0.05415860735009671,
+    "p_mcnemar": 5.892957532849527e-05
+   },
+   "M2": {
+    "diff": -0.059961315280464215,
+    "p_mcnemar": 0.00018301091175180648
+   },
+   "M3": {
+    "diff": -0.05415860735009671,
+    "p_mcnemar": 0.0003049636642348137
+   },
+   "M4": {
+    "diff": -0.3230174081237911,
+    "p_mcnemar": 8.36944005883208e-79
+   }
+  },
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": -0.12282398452611218
+ },
+ "noise_m1_o0": {
+  "ddof": null,
+  "denominator": 200,
+  "dex_max": 0.005,
+  "formula": "items whose EX is not constant over r0-r2 / noise items",
+  "numerator": 1,
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.005
+ },
+ "noise_m1_ofull": {
+  "ddof": null,
+  "denominator": 200,
+  "dex_max": 0.0,
+  "formula": "items whose EX is not constant over r0-r2 / noise items",
+  "numerator": 0,
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.0
+ },
+ "noise_m2_o0": {
+  "ddof": null,
+  "denominator": 200,
+  "dex_max": 0.0,
+  "formula": "items whose EX is not constant over r0-r2 / noise items",
+  "numerator": 0,
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.0
+ },
+ "noise_m2_ofull": {
+  "ddof": null,
+  "denominator": 200,
+  "dex_max": 0.005,
+  "formula": "items whose EX is not constant over r0-r2 / noise items",
+  "numerator": 1,
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.005
+ },
+ "noise_m3_o0": {
+  "ddof": null,
+  "denominator": 200,
+  "dex_max": 0.0,
+  "formula": "items whose EX is not constant over r0-r2 / noise items",
+  "numerator": 2,
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.01
+ },
+ "noise_m3_ofull": {
+  "ddof": null,
+  "denominator": 200,
+  "dex_max": 0.0,
+  "formula": "items whose EX is not constant over r0-r2 / noise items",
+  "numerator": 0,
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.0
+ },
+ "noise_m4_o0": {
+  "ddof": null,
+  "denominator": 200,
+  "dex_max": 0.005,
+  "formula": "items whose EX is not constant over r0-r2 / noise items",
+  "numerator": 1,
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.005
+ },
+ "noise_m4_ofull": {
+  "ddof": null,
+  "denominator": 200,
+  "dex_max": 0.0,
+  "formula": "items whose EX is not constant over r0-r2 / noise items",
+  "numerator": 0,
+  "source_file": [
+   "evidence\\grid\\g4p_flags_M1.csv",
+   "evidence\\grid\\g4p_flags_M2.csv",
+   "evidence\\grid\\g4p_flags_M3.csv",
+   "evidence\\grid\\g4p_flags_M4.csv"
+  ],
+  "value": 0.0
+ }
+}

@@ -1,0 +1,1 @@
+GO_D11 written by orchestrator 2026-11-29T04:23:22Z: investor D11 OK-with-changes (9e601c34); D11a committed 33f4e9d7. Apply D11a items 3-4 in the pilot. GPU gates (a),(b) still apply.

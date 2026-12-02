@@ -1,0 +1,62 @@
+RUN_UTC 2026-11-29T02:33:25.664049+00:00
+TEMPLATE_SHA256 59b9c55539e2b8a5cdfdbb9ed87e91d3525d4550da2c78db153add483627222f (same SYSTEM+TEMPLATE as p0a_prompt_tokens.py)
+T1_200 idx_sha256 19cf5a058eb7006cbfaefdf7ece24fca0e0e499ef7b1d3efda25d9cd1d46243f
+TOKENIZER M1 tokenizer.json sha256 c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+TOKENIZER M2 tokenizer.json sha256 c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+TOKENIZER M3 tokenizer.json sha256 aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4
+TOKENIZER M4 tokenizer.json sha256 382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea
+T1_200 M1 O0 F0 n=200 mean=868.2 p95=1962.0 max=1981 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M1 O0 F2pad8 n=200 mean=960.9 p95=2057.1 max=2075 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M1 OFULL F0 n=200 mean=873.6 p95=1967.0 max=1988 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M1 OFULL F2pad8 n=200 mean=966.3 p95=2061.1 max=2082 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M2 O0 F0 n=200 mean=868.2 p95=1962.0 max=1981 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M2 O0 F2pad8 n=200 mean=960.9 p95=2057.1 max=2075 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M2 OFULL F0 n=200 mean=873.6 p95=1967.0 max=1988 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M2 OFULL F2pad8 n=200 mean=966.3 p95=2061.1 max=2082 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M3 O0 F0 n=200 mean=872.2 p95=1966.0 max=1985 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M3 O0 F2pad8 n=200 mean=964.9 p95=2061.1 max=2079 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M3 OFULL F0 n=200 mean=877.6 p95=1971.0 max=1992 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M3 OFULL F2pad8 n=200 mean=970.3 p95=2065.1 max=2086 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M4 O0 F0 n=200 mean=794.9 p95=1837.0 max=1855 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M4 O0 F2pad8 n=200 mean=890.0 p95=1933.0 max=1951 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M4 OFULL F0 n=200 mean=797.0 p95=1840.0 max=1857 over_3584=0 K3=PASS dbs_over=[]
+T1_200 M4 OFULL F2pad8 n=200 mean=892.1 p95=1936.0 max=1953 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M1 O0 F0 n=1034 mean=866.9 p95=1963.0 max=1981 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M1 O0 F2pad8 n=1034 mean=959.6 p95=2057.0 max=2075 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M1 OFULL F0 n=1034 mean=872.6 p95=1967.0 max=1989 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M1 OFULL F2pad8 n=1034 mean=965.2 p95=2062.0 max=2083 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M2 O0 F0 n=1034 mean=866.9 p95=1963.0 max=1981 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M2 O0 F2pad8 n=1034 mean=959.6 p95=2057.0 max=2075 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M2 OFULL F0 n=1034 mean=872.6 p95=1967.0 max=1989 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M2 OFULL F2pad8 n=1034 mean=965.2 p95=2062.0 max=2083 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M3 O0 F0 n=1034 mean=870.9 p95=1967.0 max=1985 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M3 O0 F2pad8 n=1034 mean=963.6 p95=2061.0 max=2079 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M3 OFULL F0 n=1034 mean=876.6 p95=1971.0 max=1993 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M3 OFULL F2pad8 n=1034 mean=969.2 p95=2066.0 max=2087 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M4 O0 F0 n=1034 mean=794.0 p95=1838.0 max=1855 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M4 O0 F2pad8 n=1034 mean=889.0 p95=1934.0 max=1951 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M4 OFULL F0 n=1034 mean=796.2 p95=1839.0 max=1857 over_3584=0 K3=PASS dbs_over=[]
+T1_all1034 M4 OFULL F2pad8 n=1034 mean=891.2 p95=1935.0 max=1953 over_3584=0 K3=PASS dbs_over=[]
+DB_SHA256 battle_death 12569f4493a9655639c4ea86ba4bd8a4ea6411e1b8ae0e1fdf3d6a995344265d
+DB_SHA256 car_1 9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709
+DB_SHA256 concert_singer 4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d
+DB_SHA256 course_teach da45fcdde64ac2b9330146506b7653ad4417489d8e496e509045e1b02245d793
+DB_SHA256 cre_Doc_Template_Mgt 9c3fdd03d8795ecde60aae782ce50c4fb1d6c03de1401fcdd6dc177342a53df5
+DB_SHA256 dog_kennels ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486
+DB_SHA256 employee_hire_evaluation 760fec5cc872ef0cdf99242614f05c93dbd00d422ac9da87ea64fcf555be7373
+DB_SHA256 flight_2 db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af
+DB_SHA256 museum_visit 3217aee38d8e3661d374bf025591b7164a1179c568ef5d20f3c338035fc6e1dd
+DB_SHA256 network_1 bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca
+DB_SHA256 orchestra 13b64af1cf6fcbd34953a44f951b2bf79bedc000b344549212dac1a9345e2f86
+DB_SHA256 pets_1 8ffe0ea9b3b034ca8860a2f18300a98c7583ce2522ea195726a04803f675e5bb
+DB_SHA256 poker_player 63fffd7b68524f07a742a74b74b95a4ba178e6419f3574b9ee78b8dda1df46ba
+DB_SHA256 real_estate_properties 5d0bd83afa93a843e68f892d8430fe625d7ed2508aae00a341926b0b5b478a29
+DB_SHA256 singer 5c1b72755d148c294b26d7b479307e8799b93485ac918720f953e2ab84d59a0a
+DB_SHA256 student_transcripts_tracking 5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56
+DB_SHA256 tvshow 1212c2e75cf1dcf3aeb4055331a85298b073d8a613ead77975b13bd3346b9fc4
+DB_SHA256 voter_1 815bf1611b8a32f649d292a6138562f1761a0c10cb256e20f6561199cff31531
+DB_SHA256 world_1 17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65
+DB_SHA256 wta_1 8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c
+C6_RESULT T1_200 worst_p95_over_4_tokenizers=2065.1 worst_max=2086 worst_items_over_limit=0 limit=3584 -> PASS (WITH 3 sample rows per table, D9)
+C6_RESULT T1_all1034 worst_p95_over_4_tokenizers=2066.0 worst_max=2087 worst_items_over_limit=0 limit=3584 -> PASS (WITH 3 sample rows per table, D9)
+DONE

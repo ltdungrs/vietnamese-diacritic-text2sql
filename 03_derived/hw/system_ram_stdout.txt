@@ -1,0 +1,6 @@
+﻿# captured 2026-12-02T03:51:25+07:00 on host LAPTOP-28NKGOC3 by read-only queries (research-worker, F16 hw_ram_gb)
+# cmd: Get-CimInstance Win32_PhysicalMemory | Select BankLabel,DeviceLocator,Capacity ; Get-CimInstance Win32_ComputerSystem | Select Model,TotalPhysicalMemory ; Get-CimInstance Win32_Processor | Select Name
+DIMM BANK 0 ChannelA-DIMM0 Capacity=17179869184
+DIMM BANK 2 ChannelB-DIMM0 Capacity=17179869184
+ComputerSystem Model=81Q6 TotalPhysicalMemory=34265485312
+Processor Name=Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz

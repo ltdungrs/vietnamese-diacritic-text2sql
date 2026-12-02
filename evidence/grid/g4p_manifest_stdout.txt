@@ -1,0 +1,21 @@
+G4' calls: 60980 {'M1': 20060, 'M2': 13640, 'M3': 13640, 'M4': 13640}
+ready_now: 21344 blocked: 39636
+by requirement (first blocking tag set):
+   21344  -
+    8272  MT_F1c_outputs
+    4136  level_generator_OMIX50
+    4136  level_generator_OTONE
+    4136  F1a_prompt_spec_and_two_step_runner
+    4000  T2_items
+    3336  restorer_F1b_outputs_outside_pilot200
+    3336  restorer_F1bp_outputs_outside_pilot200
+    2000  T2_items+MT_F1c_outputs
+    1034  level_generator_OMIX25
+    1000  T2_items+level_generator_OMIX50
+    1000  T2_items+level_generator_OTONE
+    1000  T2_items+restorer_F1b_outputs_outside_pilot200
+    1000  T2_items+restorer_F1bp_outputs_outside_pilot200
+    1000  T2_items+F1a_prompt_spec_and_two_step_runner
+     250  T2_items+level_generator_OMIX25
+ready_now by model: {'M1': 5336, 'M2': 5336, 'M3': 5336, 'M4': 5336}
+WROTE g4p_manifest.csv sha256 0a1d78b06de1f4cff1a6b9e24004000af4f3f8ba959d19133d544d1a669a97e2

@@ -1,0 +1,299 @@
+{
+ "h4_glmm_ci_hi": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "logOR + 1.959964*se",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": 0.1689561769988894
+ },
+ "h4_glmm_ci_lo": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "logOR - 1.959964*se",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": -0.21073948915884014
+ },
+ "h4_glmm_converged": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "scipy L-BFGS-B success flag",
+  "laplace_deviance": 13669.91883135901,
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": true
+ },
+ "h4_glmm_crosscheck_vb_logor": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "statsmodels BinomialBayesMixedGLM.fit_vb posterior mean, fe_p=10, vcp_p=2 (cross-check only)",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "sd": 0.04804480634314833,
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": -0.022358770814107892
+ },
+ "h4_glmm_logor": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "ortho:fix coefficient, EX ~ ortho*fix*model(sum) + (1|question) + (1|db), binomial logit",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": -0.02089165607997536
+ },
+ "h4_glmm_m1_logor_desc": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "ortho:fix + model-specific ortho:fix:model sum contrast (descriptive)",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "p": 0.743919806062125,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "se": 0.19278038234873723,
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": 0.06297497799794674
+ },
+ "h4_glmm_m2_logor_desc": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "ortho:fix + model-specific ortho:fix:model sum contrast (descriptive)",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "p": 0.6290440784489344,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "se": 0.1858940803556289,
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": -0.08980036548766979
+ },
+ "h4_glmm_m3_logor_desc": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "ortho:fix + model-specific ortho:fix:model sum contrast (descriptive)",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "p": 0.7312196992963254,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "se": 0.18159201810462447,
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": -0.06237749594521174
+ },
+ "h4_glmm_m4_logor_desc": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "ortho:fix + model-specific ortho:fix:model sum contrast (descriptive)",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "p": 0.9789017082485055,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "se": 0.2131243627867998,
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": 0.005636259115033321
+ },
+ "h4_glmm_or": {
+  "ci_hi": 1.1840682483628147,
+  "ci_lo": 0.8099850492849975,
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "exp(logOR)",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": 0.9793250627380855
+ },
+ "h4_glmm_p": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "2*(1-Phi(|z|)), two-sided Wald",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": 0.829235086146246
+ },
+ "h4_glmm_se": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "sqrt(diag(inv(Hessian(laplace_deviance)/2)))[ortho:fix]",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": 0.09686291920482226
+ },
+ "h4_glmm_sigma_db": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "SD of (1|db) intercepts",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": 1.0564087296637739
+ },
+ "h4_glmm_sigma_question": {
+  "ddof": null,
+  "denominator": null,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "SD of (1|question) intercepts",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": null,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": 2.602344102567593
+ },
+ "h4_glmm_z": {
+  "ddof": null,
+  "denominator": 0.09686291920482226,
+  "estimator": "Laplace ML (glmer nAGQ=1 criterion), Wald z from numerical Hessian over (beta, theta)",
+  "formula": "logOR / se",
+  "n_db": 20,
+  "n_items": 1034,
+  "n_rows": 16544,
+  "numerator": -0.02089165607997536,
+  "prereg": "PREREG_P0a_N3.md D22(b); round 2 O-08 / R.6",
+  "script": "03_derived/scripts/h4_glmm.py",
+  "source_file": [
+   "evidence/grid/g4p_flags_M1.csv",
+   "evidence/grid/g4p_flags_M2.csv",
+   "evidence/grid/g4p_flags_M3.csv",
+   "evidence/grid/g4p_flags_M4.csv"
+  ],
+  "value": -0.21568270140401966
+ }
+}

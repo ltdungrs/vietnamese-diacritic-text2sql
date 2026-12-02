@@ -1,0 +1,2 @@
+pool E1 errors=845 drawn=200 seed=20261128; matches 03_derived/h6_manual_audit_sample.csv: True
+per-model drawn: {'M1': 41, 'M2': 29, 'M3': 40, 'M4': 90}

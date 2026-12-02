@@ -1,0 +1,34 @@
+\begin{table}[!tp]
+\centering
+\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{All dated deviations from the version-controlled protocol and the post-data analysis choices, with when each was logged relative to the outputs.}\label{tab:deviations}
+\begin{tabular}{@{}l l >{\raggedright\arraybackslash}p{0.45\linewidth} >{\raggedright\arraybackslash}p{0.24\linewidth}@{}}
+\toprule
+Entry & Kind & Change & Logged\\
+\midrule
+D1 & Design & Questions used without the planned literal repair (native-speaker check unavailable) & After pilot restorations; before any SQL\\
+D2--D6 & Pilot & Pilot implementation details: sampling rule, tokenizer sources, prompt without sample rows, a post-hoc sensitivity, translation decoding & After pilot restorations; before any SQL\\
+D7 & Design & Restorer procedure fixed (strip, lower-case, restore, recompose, re-case), so the O0 restorer input equals OFULL & After one restorer's pilot; before the other's and any SQL\\
+D8, D10 & Design & Both dedicated restorers made confirmatory; single-restorer promotion rule retired; families enlarged & After pilot restorations; before any SQL\\
+D9 & Design & Format of the sample rows in the prompt fixed & Before any SQL\\
+D11, D11a & Design & Restorer cells at O0 defined as copies of OFULL; harm defined for the strip-then-restore pipeline & Before any SQL\\
+D12 & Design & Linking rules, prompt template and server settings fixed & Before any SQL\\
+D13, D13a & Runtime & Flash attention forced on for every grid run & After pilot SQL; before the grid\\
+D14 & Design & Call-count grid G4' kept as the confirmatory grid; exact call counts and run manifest fixed by script & After pilot SQL; before the grid\\
+D15(1) & Design & Restorers run on the non-pilot questions with the pilot code paths & In the grid; before affected outputs\\
+D15(2) & Design & Generator of the OTONE and OMIX levels specified, after the M1 and M4 outputs at O0 and OFULL existed and M1 had been scored, and before any OTONE or OMIX output & In the grid; before affected outputs\\
+D16 & Runtime & Model files of M2 and M3 pinned by hash & In the grid; before affected outputs\\
+D17 & Arm & F1c question line labelled English instead of Vietnamese & In the grid; before affected outputs\\
+D18 & Arm added & Same-model restoration (F1a) added on M1 only & In the grid; before affected outputs\\
+D19 & Arm dropped & Second testbed with localised database values (T2) dropped & In the grid; before affected outputs\\
+D20 & Incident & Rows written during a server lock race quarantined and regenerated & In the grid; before affected outputs\\
+D21(a) & Test & Pre-registered mixed model for H4 not fitted; sign-flip test used instead & After grid outputs\\
+D21(b) & Analysis & Word-drop sensitivity of the two restorers computed & After grid outputs\\
+D22(a) & Analysis & H6 error-class rules and readings frozen as post-data choices, before any class or share was computed & After grid outputs\\
+D22(b) & Test & Pre-registered mixed model for H4 fitted by Laplace maximum likelihood; sign-flip test kept as sensitivity & After grid outputs\\
+D23 & Metric added & Test-suite accuracy added as a secondary, descriptive metric; test databases on which the gold query fails are dropped per question and counted & After grid outputs; counting rule before the test-suite run\\
+text only & Analysis & H2 linear-trend test; H5 test level, family and statistic & After grid outputs\\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\scriptsize Every dated deviation entry of the version-controlled protocol file is listed, summarised, with the pilot details grouped; entries D21(c)--(e) only add an integrity manifest, a log note and labels and change no analysis. \emph{text only} marks a post-data choice that is labelled in the text but has no dated entry. Pilot outputs are from the pilot subset, which lies inside the confirmatory question set.}
+\end{table}

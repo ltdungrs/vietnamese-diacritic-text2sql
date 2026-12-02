@@ -1,0 +1,6 @@
+F16 03_derived notes for producer S2 round-1 fixes (2026-12-02). Authority: PREREG_P0a_N3.md D21.
+1. evidence/grid/g4p_analyze_stdout.txt, line "H5c 2-test Holm here is DESCRIPTIVE ONLY (superseded)": not a confirmatory value. Use analyze_extra.json (H5 family, 5 tests, D10 per-restorer rule) for every H5 Holm value.
+2. F1b / F1b' at O0 are copies of the OFULL generation (D7 identity, D11a(2)): never tested, never in a Holm family; claim (iv) = EX(restorer cell) - EX(F0@O0).
+3. H4: the sign-flip permutation p and bootstrap CIs are a POST-DATA SUBSTITUTE for the pre-registered GLMM (D21(a)); label accordingly.
+4. D10(iii) word-drop sensitivity: evidence/grid/s2_worddrop_sensitivity_stdout.txt (not yet mapped to metric ids by make_metrics.py).
+5. metrics.json still lacks h6_pooled_schema_share (sqlglot not installed; user decision pending).

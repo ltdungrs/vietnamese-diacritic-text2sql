@@ -1,0 +1,79 @@
+others [] compute_procs [] cpu_load [21.0, 30.0, 20.0]
+LOCK_ACQUIRED 2026-11-30 19:48:28+0700
+RUN_UTC 2026-11-30T12:48:28.813389+00:00 M4 ready 5336 done 0 todo 5336 chunk 500
+GGUF M4 Phi-4-mini-instruct-Q4_K_M.gguf 88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:\f16_tools\llama-b12843-cuda12.4\llama-server.exe -m D:\f16_models\gguf\M4\Phi-4-mini-instruct-Q4_K_M.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M4 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M4-000 n=500 mean_s_per_call=0.739 wall_s=370.5 utc=2026-11-30T12:55:03.385270+00:00
+CHUNK_DONE M4-001 n=500 mean_s_per_call=0.741 wall_s=372.9 utc=2026-11-30T13:01:16.297724+00:00
+CHUNK_DONE M4-002 n=34 mean_s_per_call=0.698 wall_s=23.7 utc=2026-11-30T13:01:40.041935+00:00
+CHUNK_DONE M4-007 n=148 mean_s_per_call=1.082 wall_s=160.3 utc=2026-11-30T13:04:20.325222+00:00
+CHUNK_DONE M4-008 n=500 mean_s_per_call=0.906 wall_s=456.7 utc=2026-11-30T13:11:57.044932+00:00
+CHUNK_DONE M4-009 n=386 mean_s_per_call=0.877 wall_s=338.9 utc=2026-11-30T13:17:35.963837+00:00
+CHUNK_DONE M4-010 n=364 mean_s_per_call=0.908 wall_s=333.2 utc=2026-11-30T13:23:09.159668+00:00
+CHUNK_DONE M4-011 n=500 mean_s_per_call=0.803 wall_s=402.7 utc=2026-11-30T13:29:51.838710+00:00
+CHUNK_DONE M4-012 n=250 mean_s_per_call=0.957 wall_s=241.3 utc=2026-11-30T13:33:53.161054+00:00
+CHUNK_DONE M4-013 n=500 mean_s_per_call=1.028 wall_s=517.1 utc=2026-11-30T13:42:30.270919+00:00
+CHUNK_DONE M4-014 n=454 mean_s_per_call=0.959 wall_s=437.4 utc=2026-11-30T13:49:47.708884+00:00
+CHUNK_DONE M4-015 n=58 mean_s_per_call=1.003 wall_s=58.4 utc=2026-11-30T13:50:46.107277+00:00
+CHUNK_DONE M4-016 n=98 mean_s_per_call=0.899 wall_s=88.6 utc=2026-11-30T13:52:14.668232+00:00
+CHUNK_DONE M4-017 n=47 mean_s_per_call=0.890 wall_s=41.9 utc=2026-11-30T13:52:56.551237+00:00
+CHUNK_DONE M4-018 n=96 mean_s_per_call=0.822 wall_s=79.3 utc=2026-11-30T13:54:15.889402+00:00
+CHUNK_DONE M4-019 n=97 mean_s_per_call=0.974 wall_s=94.5 utc=2026-11-30T13:55:50.409099+00:00
+CHUNK_DONE M4-020 n=4 mean_s_per_call=0.634 wall_s=2.5 utc=2026-11-30T13:55:52.948388+00:00
+CHUNK_DONE M4-025 n=160 mean_s_per_call=0.892 wall_s=142.8 utc=2026-11-30T13:58:15.751722+00:00
+CHUNK_DONE M4-026 n=500 mean_s_per_call=0.999 wall_s=500.8 utc=2026-11-30T14:06:36.500589+00:00
+CHUNK_DONE M4-027 n=140 mean_s_per_call=1.070 wall_s=149.9 utc=2026-11-30T14:09:06.402335+00:00
+RUN_END 2026-11-30T14:09:06.402335+00:00 calls this run 5336
+LOCK_RELEASED 2026-11-30 21:09:07+0700
+others [] compute_procs [] cpu_load [13.0, 14.0, 17.0]
+LOCK_ACQUIRED 2026-12-01 09:33:05+0700
+RUN_UTC 2026-12-01T02:33:06.094477+00:00 M4 ready 9072 done 5336 todo 3736 chunk 500
+GGUF M4 Phi-4-mini-instruct-Q4_K_M.gguf 88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M4\Phi-4-mini-instruct-Q4_K_M.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M4 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M4-002 n=216 mean_s_per_call=0.992 wall_s=214.7 utc=2026-12-01T02:37:03.182766+00:00
+CHUNK_DONE M4-003 n=500 mean_s_per_call=0.812 wall_s=406.4 utc=2026-12-01T02:43:49.539039+00:00
+CHUNK_DONE M4-004 n=318 mean_s_per_call=0.887 wall_s=282.7 utc=2026-12-01T02:48:32.215920+00:00
+CHUNK_DONE M4-005 n=432 mean_s_per_call=0.906 wall_s=391.6 utc=2026-12-01T02:55:03.857231+00:00
+CHUNK_DONE M4-006 n=500 mean_s_per_call=0.908 wall_s=455.3 utc=2026-12-01T03:02:39.159495+00:00
+CHUNK_DONE M4-007 n=102 mean_s_per_call=0.742 wall_s=76.0 utc=2026-12-01T03:03:55.169505+00:00
+CHUNK_DONE M4-015 n=238 mean_s_per_call=0.864 wall_s=206.6 utc=2026-12-01T03:07:21.792097+00:00
+CHUNK_DONE M4-016 n=402 mean_s_per_call=0.735 wall_s=296.8 utc=2026-12-01T03:12:18.550619+00:00
+CHUNK_DONE M4-017 n=203 mean_s_per_call=0.735 wall_s=151.1 utc=2026-12-01T03:14:49.660873+00:00
+CHUNK_DONE M4-018 n=404 mean_s_per_call=0.769 wall_s=314.9 utc=2026-12-01T03:20:04.541130+00:00
+CHUNK_DONE M4-019 n=403 mean_s_per_call=0.749 wall_s=303.9 utc=2026-12-01T03:25:08.440463+00:00
+CHUNK_DONE M4-020 n=18 mean_s_per_call=0.673 wall_s=12.1 utc=2026-12-01T03:25:20.549998+00:00
+RUN_END 2026-12-01T03:25:20.549998+00:00 calls this run 3736
+LOCK_RELEASED 2026-12-01 10:25:21+0700
+others [] compute_procs [] cpu_load [14.0, 10.0, 14.0]
+LOCK_ACQUIRED 2026-12-01 10:56:41+0700
+RUN_UTC 2026-12-01T03:56:42.327167+00:00 M4 ready 9072 done 9072 todo 0 chunk 500
+GGUF M4 Phi-4-mini-instruct-Q4_K_M.gguf 88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+NOTHING_TO_DO
+LOCK_RELEASED 2026-12-01 10:56:51+0700
+others [] compute_procs [] cpu_load [11.0, 27.0, 10.0]
+LOCK_ACQUIRED 2026-12-01 14:00:06+0700
+RUN_UTC 2026-12-01T07:00:07.494164+00:00 M4 ready 11140 done 9072 todo 2068 chunk 500
+GGUF M4 Phi-4-mini-instruct-Q4_K_M.gguf 88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M4\Phi-4-mini-instruct-Q4_K_M.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M4 ngl 99 FA/offload lines in log: 0
+others [] compute_procs [] cpu_load [10.0, 13.0, 25.0]
+LOCK_ACQUIRED 2026-12-01 23:34:34+0700
+RUN_UTC 2026-12-01T16:34:35.498582+00:00 M4 ready 11140 done 9072 todo 2068 chunk 500
+GGUF M4 Phi-4-mini-instruct-Q4_K_M.gguf 88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M4\Phi-4-mini-instruct-Q4_K_M.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M4 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M4-020 n=228 mean_s_per_call=0.725 wall_s=167.0 utc=2026-12-01T16:37:49.078201+00:00
+CHUNK_DONE M4-021 n=500 mean_s_per_call=0.659 wall_s=333.9 utc=2026-12-01T16:43:22.981350+00:00
+CHUNK_DONE M4-022 n=306 mean_s_per_call=0.694 wall_s=215.4 utc=2026-12-01T16:46:58.375938+00:00
+CHUNK_DONE M4-023 n=444 mean_s_per_call=0.697 wall_s=311.6 utc=2026-12-01T16:52:09.992941+00:00
+CHUNK_DONE M4-024 n=500 mean_s_per_call=0.669 wall_s=337.5 utc=2026-12-01T16:57:47.507602+00:00
+CHUNK_DONE M4-025 n=90 mean_s_per_call=0.590 wall_s=53.7 utc=2026-12-01T16:58:41.252546+00:00
+RUN_END 2026-12-01T16:58:41.252546+00:00 calls this run 2068
+LOCK_RELEASED 2026-12-01 23:58:41+0700

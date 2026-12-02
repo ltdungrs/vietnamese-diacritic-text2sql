@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Execution accuracy (percent) per model, repair arm and orthography level on the full development set. Restorer cells at the intact level are copies of the stripped-level generation by construction and are not tested.}\label{tab:ex_cells}
+\begin{tabular}{llccccc}
+\toprule
+Model & Arm & O0 & OTONE & OMIX25 & OMIX50 & OFULL\\
+\midrule
+M1 & F0 (no repair) & 72.5 & 47.8 & 66.4 & 65.1 & 62.2\\
+ & F2 (DFL) & 72.3 & -- & -- & -- & 62.7\\
+ & F1b (restorer) & 67.5$^{\dagger}$ & -- & -- & -- & 67.5\\
+ & F1b$'$ (restorer) & 68.1$^{\dagger}$ & -- & -- & -- & 68.1\\
+ & F1c (MT) & 60.1 & -- & -- & -- & 6.5\\
+ & F1a (self-restore) & 71.0 & -- & -- & -- & 63.7\\
+\addlinespace
+M2 & F0 (no repair) & 65.9 & 47.2 & -- & 59.3 & 54.1\\
+ & F2 (DFL) & 68.4 & -- & -- & -- & 55.8\\
+ & F1b (restorer) & 61.5$^{\dagger}$ & -- & -- & -- & 61.5\\
+ & F1b$'$ (restorer) & 61.8$^{\dagger}$ & -- & -- & -- & 61.8\\
+ & F1c (MT) & 50.7 & -- & -- & -- & 5.3\\
+\addlinespace
+M3 & F0 (no repair) & 59.4 & 41.7 & -- & 53.1 & 48.9\\
+ & F2 (DFL) & 60.9 & -- & -- & -- & 49.8\\
+ & F1b (restorer) & 54.5$^{\dagger}$ & -- & -- & -- & 54.5\\
+ & F1b$'$ (restorer) & 55.2$^{\dagger}$ & -- & -- & -- & 55.2\\
+ & F1c (MT) & 47.4 & -- & -- & -- & 4.8\\
+\addlinespace
+M4 & F0 (no repair) & 50.3 & 13.9 & -- & 25.6 & 13.2\\
+ & F2 (DFL) & 51.5 & -- & -- & -- & 13.9\\
+ & F1b (restorer) & 43.5$^{\dagger}$ & -- & -- & -- & 43.5\\
+ & F1b$'$ (restorer) & 46.2$^{\dagger}$ & -- & -- & -- & 46.2\\
+ & F1c (MT) & 44.3 & -- & -- & -- & 4.4\\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\scriptsize EX over the $n=1034$ development questions (20 databases), run r0. $^{\dagger}$Copy of the OFULL cell: the restorer output does not depend on the input orthography, so this cell is not generated and not tested. -- = cell not in the design.}
+\end{table}

@@ -1,0 +1,42 @@
+RUN_UTC 2026-11-29T01:07:51.555974+00:00
+DISK D: free_GB=592.3 need>=10.0
+F1b peterhung/vietnamese-accent-marker-xlm-roberta rev=3c8f1900acd785594ba5ffbbf8079424a6a7503d licence=['license:apache-2.0'] gated=False
+   files=12 bytes=2251943636
+F1c Helsinki-NLP/opus-mt-vi-en rev=c8d2853e77f5fae31124d993e0b35176b1c8914e licence=['license:apache-2.0'] gated=False
+   files=9 bytes=291740921
+M1 Qwen/Qwen2.5-Coder-7B-Instruct rev=c03e6d358207e414f1eca0bb1891e29f1db0e242 licence=['license:apache-2.0'] gated=False (tokenizer files only)
+M2 Qwen/Qwen2.5-7B-Instruct rev=a09a35458c702b33eeacc393d103063234e8bc28 licence=['license:apache-2.0'] gated=False (tokenizer files only)
+M3 Qwen/Qwen3-4B rev=1cfa9a7208912126459214e8b04321603b3df60c licence=['license:apache-2.0'] gated=False (tokenizer files only)
+M4 microsoft/Phi-4-mini-instruct rev=cfbefacb99257ffa30c83adab238a50856ac3083 licence=['license:mit'] gated=False (tokenizer files only)
+   F1b README.md size=7603 sha256=9e08fbc933ff45b6568dad756a9552f61fa31b565e0b602d794d39d40fd43d64 
+   F1b config.json size=24643 sha256=9684eac34a928743df72628d54c7dad2b2ffc98c8bfb3b620a16c9c07b34e8ea 
+   F1b pytorch_model.bin size=2237691505 sha256=fdb398edb23ad185a8d90e67476161390d821a2d4cc4f287752cc1b71d18600c LFS_MATCH
+   F1b rng_state.pth size=14503 sha256=fa57864989b01227919481799e1ebbe166a3c52c3ec4a978460be4864de8919d LFS_MATCH
+   F1b scheduler.pt size=623 sha256=1294345235533773b79b8b4324a9734175859bf687a87857f18124b75bc5b8f5 LFS_MATCH
+   F1b selected_tags_names.txt size=4210 sha256=20d5619b26539ec9a4bf20ab8c3dbb28326844a54d68a4b805fcb6868581e0ce 
+   F1b sentencepiece.bpe.model size=5069051 sha256=cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865 LFS_MATCH
+   F1b special_tokens_map.json size=239 sha256=378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d 
+   F1b tokenizer.json size=9081402 sha256=f9f761e0e122116627dac81039f134bed26d85535a2903d7ff05a1f8f3926ad5 
+   F1b tokenizer_config.json size=425 sha256=7ef0dd4430e566402e50a9099fdc88c21aa35fed6266121ee68200d3902104c4 
+   F1b trainer_state.json size=46697 sha256=25f88bce038393f076933c64ad93350858649a58ab5ce330fae41c6aa8e8eb70 
+   F1b training_args.bin size=2735 sha256=39afdeaad163b6a2f18456d478687d7b94d0c9ff6ebc7dc70fb295d374a22f6d LFS_MATCH
+   F1c README.md size=2084 sha256=a01298b73b38800792c820bd3a649a7f8d6580f6a3cd1c95c4f1743acbc0da5e 
+   F1c config.json size=1394 sha256=190952e8f4572e178fcadb653ed67d6fbd5a576e411b1e69b5628f3a287d40e4 
+   F1c generation_config.json size=293 sha256=bdf35ed0c2adac39290be99dc3111f704270425875f4a15b21403f15c2429161 
+   F1c metadata.json size=1103 sha256=51dc15dc3132ee3915962469e23bc5ee38c37c631911cc1058677ebf60711e10 
+   F1c pytorch_model.bin size=288977385 sha256=b824e712e1668a5387d897cdd55f58ef45431bd61b14298d0426650cda4de58d LFS_MATCH
+   F1c source.spm size=756168 sha256=9deb4f9e7bebd3876f4bf238a9eb52f2f95a1fba2210a4a8239167c55c15e67d 
+   F1c target.spm size=808853 sha256=629182070d11db929990c603779345a11743b749f6586f224829303fa979c138 
+   F1c tokenizer_config.json size=44 sha256=8209e0a7ea4e8b8da5172e4c260320ab0bfd485d5735c722a084148e6e60274f 
+   F1c vocab.json size=1193597 sha256=07a5fc1c8250a0e3c503933c7e9145a9b5eee83afde59408deb640d85d79dd35 
+   M1 tokenizer.json size=7031645 sha256=c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+   M1 tokenizer_config.json size=7305 sha256=959e7f1d9a1b7641a6d6ce05ca97b75c7894fcb66cbe5a040406458fb1128ee4
+   M2 tokenizer.json size=7031645 sha256=c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+   M2 tokenizer_config.json size=7305 sha256=5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583
+   M3 tokenizer.json size=11422654 sha256=aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4
+   M3 tokenizer_config.json size=9732 sha256=d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101
+   M4 tokenizer.json size=15524095 sha256=382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea
+   M4 tokenizer_config.json size=2932 sha256=9c9b6bc0c94d95f69f826c41069a3e8b387ac3ced89601d201886e99240ac9db
+C3_CHECK F1b pytorch_model.bin expected_full=fdb398edb23ad185a8d90e67476161390d821a2d4cc4f287752cc1b71d18600c got=fdb398edb23ad185a8d90e67476161390d821a2d4cc4f287752cc1b71d18600c PASS
+C3_CHECK F1c pytorch_model.bin expected=b824e712...e58d got=b824e712e1668a5387d897cdd55f58ef45431bd61b14298d0426650cda4de58d PASS
+DONE

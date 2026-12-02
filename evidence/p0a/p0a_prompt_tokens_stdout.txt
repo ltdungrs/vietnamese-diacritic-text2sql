@@ -1,0 +1,40 @@
+RUN_UTC 2026-11-29T01:09:38.469168+00:00
+TEMPLATE_SHA256 59b9c55539e2b8a5cdfdbb9ed87e91d3525d4550da2c78db153add483627222f
+TOKENIZER M1 tokenizer.json sha256 c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539 has_chat_template True
+TOKENIZER M2 tokenizer.json sha256 c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539 has_chat_template True
+TOKENIZER M3 tokenizer.json sha256 aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4 has_chat_template True
+TOKENIZER M4 tokenizer.json sha256 382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea has_chat_template True
+T1_200 M1 O0 F0 n=200 mean=458.8 p95=1056.0 max=1075 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.6 min=76.0
+T1_200 M1 O0 F2pad8 n=200 mean=551.5 p95=1150.0 max=1169 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.8 min=73.2
+T1_200 M1 OFULL F0 n=200 mean=464.3 p95=1060.0 max=1082 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.5 min=75.8
+T1_200 M1 OFULL F2pad8 n=200 mean=557.0 p95=1154.0 max=1176 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.6 min=73.0
+T1_200 M2 O0 F0 n=200 mean=458.8 p95=1056.0 max=1075 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.6 min=76.0
+T1_200 M2 O0 F2pad8 n=200 mean=551.5 p95=1150.0 max=1169 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.8 min=73.2
+T1_200 M2 OFULL F0 n=200 mean=464.3 p95=1060.0 max=1082 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.5 min=75.8
+T1_200 M2 OFULL F2pad8 n=200 mean=557.0 p95=1154.0 max=1176 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.6 min=73.0
+T1_200 M3 O0 F0 n=200 mean=462.8 p95=1060.0 max=1079 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.5 min=75.9
+T1_200 M3 O0 F2pad8 n=200 mean=555.5 p95=1154.0 max=1173 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.6 min=73.1
+T1_200 M3 OFULL F0 n=200 mean=468.3 p95=1064.0 max=1086 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.4 min=75.7
+T1_200 M3 OFULL F2pad8 n=200 mean=561.0 p95=1158.0 max=1180 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.5 min=72.8
+T1_200 M4 O0 F0 n=200 mean=458.1 p95=1065.0 max=1083 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.3 min=75.8
+T1_200 M4 O0 F2pad8 n=200 mean=553.2 p95=1161.0 max=1179 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.4 min=72.9
+T1_200 M4 OFULL F0 n=200 mean=460.2 p95=1068.0 max=1085 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.2 min=75.7
+T1_200 M4 OFULL F2pad8 n=200 mean=555.3 p95=1164.0 max=1181 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.3 min=72.8
+T1_all1034 M1 O0 F0 n=1034 mean=458.5 p95=1057.0 max=1075 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.6 min=76.0
+T1_all1034 M1 O0 F2pad8 n=1034 mean=551.1 p95=1151.0 max=1169 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.7 min=73.2
+T1_all1034 M1 OFULL F0 n=1034 mean=464.1 p95=1060.3 max=1083 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.5 min=75.8
+T1_all1034 M1 OFULL F2pad8 n=1034 mean=556.7 p95=1154.3 max=1177 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.6 min=72.9
+T1_all1034 M2 O0 F0 n=1034 mean=458.5 p95=1057.0 max=1075 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.6 min=76.0
+T1_all1034 M2 O0 F2pad8 n=1034 mean=551.1 p95=1151.0 max=1169 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.7 min=73.2
+T1_all1034 M2 OFULL F0 n=1034 mean=464.1 p95=1060.3 max=1083 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.5 min=75.8
+T1_all1034 M2 OFULL F2pad8 n=1034 mean=556.7 p95=1154.3 max=1177 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.6 min=72.9
+T1_all1034 M3 O0 F0 n=1034 mean=462.5 p95=1061.0 max=1079 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.5 min=75.9
+T1_all1034 M3 O0 F2pad8 n=1034 mean=555.1 p95=1155.0 max=1173 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.6 min=73.1
+T1_all1034 M3 OFULL F0 n=1034 mean=468.1 p95=1064.3 max=1087 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.4 min=75.7
+T1_all1034 M3 OFULL F2pad8 n=1034 mean=560.7 p95=1158.3 max=1181 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.5 min=72.8
+T1_all1034 M4 O0 F0 n=1034 mean=457.8 p95=1066.0 max=1083 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.3 min=75.8
+T1_all1034 M4 O0 F2pad8 n=1034 mean=552.8 p95=1162.0 max=1179 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.4 min=72.9
+T1_all1034 M4 OFULL F0 n=1034 mean=460.1 p95=1067.0 max=1085 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=76.3 min=75.7
+T1_all1034 M4 OFULL F2pad8 n=1034 mean=555.1 p95=1163.0 max=1181 over_3584=0 K3=PASS row_budget_tok_per_sample_row_p5=73.4 min=72.8
+C2_RESULT T1_200 worst_p95_over_4_tokenizers=1164.0 limit=3584 -> PASS (without the 3 sample rows per table; see SAMPLE_ROWS)
+DONE

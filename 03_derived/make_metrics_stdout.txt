@@ -1,0 +1,4 @@
+STATUS FINAL | ids written 788 | planned ids missing 0 | pending_human ['h6_kappa']
+NOTE p0a_f1bp_*: C7 row F1bp_D7_OFULL predates the D10(ii) re-split; the re-split variant is in c7_posthoc_resplit_stdout.txt (P-Writer must say which one the prose means)
+MISSING []
+DONE

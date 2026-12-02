@@ -1,0 +1,237 @@
+others [] compute_procs [] cpu_load [24.0, 17.0, 26.0]
+LOCK_ACQUIRED 2026-11-30 17:56:41+0700
+RUN_UTC 2026-11-30T10:56:42.287836+00:00 M1 ready 5336 done 0 todo 5336 chunk 500
+GGUF M1 qwen2.5-coder-7b-instruct-q4_k_m.gguf 509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:\f16_tools\llama-b12843-cuda12.4\llama-server.exe -m D:\f16_models\gguf\M1\qwen2.5-coder-7b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M1 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M1-000 n=500 mean_s_per_call=1.090 wall_s=547.0 utc=2026-11-30T11:06:42.802713+00:00
+CHUNK_DONE M1-001 n=500 mean_s_per_call=1.080 wall_s=545.9 utc=2026-11-30T11:15:49.067132+00:00
+CHUNK_DONE M1-002 n=34 mean_s_per_call=1.129 wall_s=38.4 utc=2026-11-30T11:16:27.453745+00:00
+CHUNK_DONE M1-007 n=148 mean_s_per_call=1.235 wall_s=183.0 utc=2026-11-30T11:19:30.461696+00:00
+CHUNK_DONE M1-008 n=500 mean_s_per_call=1.102 wall_s=552.4 utc=2026-11-30T11:28:42.814329+00:00
+CHUNK_DONE M1-009 n=386 mean_s_per_call=1.170 wall_s=452.8 utc=2026-11-30T11:36:15.607588+00:00
+CHUNK_DONE M1-010 n=364 mean_s_per_call=1.268 wall_s=462.3 utc=2026-11-30T11:43:57.920826+00:00
+CHUNK_DONE M1-011 n=500 mean_s_per_call=1.160 wall_s=582.5 utc=2026-11-30T11:53:40.440992+00:00
+CHUNK_DONE M1-012 n=250 mean_s_per_call=1.311 wall_s=328.7 utc=2026-11-30T11:59:09.175789+00:00
+CHUNK_DONE M1-013 n=500 mean_s_per_call=1.225 wall_s=613.2 utc=2026-11-30T12:09:22.345923+00:00
+CHUNK_DONE M1-014 n=454 mean_s_per_call=1.289 wall_s=586.8 utc=2026-11-30T12:19:09.094745+00:00
+CHUNK_DONE M1-015 n=58 mean_s_per_call=1.544 wall_s=89.6 utc=2026-11-30T12:20:38.661966+00:00
+CHUNK_DONE M1-016 n=98 mean_s_per_call=1.452 wall_s=142.4 utc=2026-11-30T12:23:01.082473+00:00
+CHUNK_DONE M1-017 n=47 mean_s_per_call=1.416 wall_s=66.6 utc=2026-11-30T12:24:07.654810+00:00
+CHUNK_DONE M1-018 n=96 mean_s_per_call=1.340 wall_s=128.7 utc=2026-11-30T12:26:16.314753+00:00
+CHUNK_DONE M1-019 n=97 mean_s_per_call=1.541 wall_s=149.9 utc=2026-11-30T12:28:46.217272+00:00
+CHUNK_DONE M1-020 n=4 mean_s_per_call=0.901 wall_s=3.9 utc=2026-11-30T12:28:50.084536+00:00
+CHUNK_DONE M1-038 n=240 mean_s_per_call=1.447 wall_s=347.6 utc=2026-11-30T12:34:37.684930+00:00
+CHUNK_DONE M1-039 n=500 mean_s_per_call=1.471 wall_s=736.8 utc=2026-11-30T12:46:54.455617+00:00
+CHUNK_DONE M1-040 n=60 mean_s_per_call=1.427 wall_s=85.6 utc=2026-11-30T12:48:20.110235+00:00
+RUN_END 2026-11-30T12:48:20.110235+00:00 calls this run 5336
+LOCK_RELEASED 2026-11-30 19:48:21+0700
+others [] compute_procs [] cpu_load [7.0, 10.0, 9.0]
+LOCK_ACQUIRED 2026-12-01 08:32:14+0700
+RUN_UTC 2026-12-01T01:32:14.261939+00:00 M1 ready 8438 done 5336 todo 3102 chunk 500
+GGUF M1 qwen2.5-coder-7b-instruct-q4_k_m.gguf 509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M1\qwen2.5-coder-7b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M1 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M1-002 n=216 mean_s_per_call=1.123 wall_s=242.8 utc=2026-12-01T01:37:08.240554+00:00
+CHUNK_DONE M1-003 n=500 mean_s_per_call=1.094 wall_s=549.6 utc=2026-12-01T01:46:17.857478+00:00
+CHUNK_DONE M1-004 n=318 mean_s_per_call=1.139 wall_s=362.5 utc=2026-12-01T01:52:20.336239+00:00
+CHUNK_DONE M1-005 n=432 mean_s_per_call=1.407 wall_s=609.1 utc=2026-12-01T02:02:29.484393+00:00
+CHUNK_DONE M1-006 n=500 mean_s_per_call=1.159 wall_s=580.6 utc=2026-12-01T02:12:10.041318+00:00
+CHUNK_DONE M1-007 n=102 mean_s_per_call=1.148 wall_s=117.3 utc=2026-12-01T02:14:07.362821+00:00
+CHUNK_DONE M1-025 n=160 mean_s_per_call=1.210 wall_s=194.5 utc=2026-12-01T02:17:21.827338+00:00
+CHUNK_DONE M1-026 n=500 mean_s_per_call=1.043 wall_s=523.0 utc=2026-12-01T02:26:04.800124+00:00
+CHUNK_DONE M1-027 n=374 mean_s_per_call=1.104 wall_s=414.1 utc=2026-12-01T02:32:58.899896+00:00
+RUN_END 2026-12-01T02:32:58.899896+00:00 calls this run 3102
+LOCK_RELEASED 2026-12-01 09:32:59+0700
+   N/A      |'] cpu_load [57.0, 54.0, 65.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [59.0, 53.0, 48.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [64.0, 66.0, 63.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [73.0, 76.0, 77.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [71.0, 67.0, 74.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [65.0, 70.0, 68.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [57.0, 77.0, 55.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [38.0, 39.0, 32.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [53.0, 51.0, 42.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [47.0, 45.0, 48.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [42.0, 30.0, 32.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [33.0, 32.0, 6.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [30.0, 34.0, 30.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [40.0, 40.0, 59.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [26.0, 54.0, 37.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           30896      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [54.0, 40.0, 45.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [45.0, 40.0, 51.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [45.0, 53.0, 34.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [40.0, 4.0, 1.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [42.0, 47.0, 57.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [53.0, 43.0, 56.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [42.0, 40.0, 29.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [50.0, 37.0, 39.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [34.0, 42.0, 53.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [51.0, 48.0, 49.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [37.0, 45.0, 50.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [55.0, 44.0, 53.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [54.0, 45.0, 51.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [53.0, 35.0, 48.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [43.0, 37.0, 43.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [48.0, 40.0, 40.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [50.0, 40.0, 46.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [7.0, 36.0, 34.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [51.0, 25.0, 55.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [8.0, 40.0, 36.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [44.0, 40.0, 54.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [48.0, 44.0, 51.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [54.0, 43.0, 51.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [44.0, 43.0, 57.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [56.0, 62.0, 51.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           16572      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [48.0, 54.0, 57.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs [] cpu_load [8.0, 12.0, 5.0]
+LOCK_ACQUIRED 2026-12-01 10:25:50+0700
+RUN_UTC 2026-12-01T03:25:50.676216+00:00 M1 ready 10106 done 8438 todo 1668 chunk 500
+GGUF M1 qwen2.5-coder-7b-instruct-q4_k_m.gguf 509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M1\qwen2.5-coder-7b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M1 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M1-015 n=238 mean_s_per_call=1.203 wall_s=286.4 utc=2026-12-01T03:30:55.202778+00:00
+CHUNK_DONE M1-016 n=402 mean_s_per_call=1.055 wall_s=426.8 utc=2026-12-01T03:38:01.997306+00:00
+CHUNK_DONE M1-017 n=203 mean_s_per_call=1.065 wall_s=218.2 utc=2026-12-01T03:41:40.235674+00:00
+CHUNK_DONE M1-018 n=404 mean_s_per_call=1.083 wall_s=439.5 utc=2026-12-01T03:48:59.773291+00:00
+CHUNK_DONE M1-019 n=403 mean_s_per_call=1.085 wall_s=438.3 utc=2026-12-01T03:56:18.113752+00:00
+CHUNK_DONE M1-020 n=18 mean_s_per_call=0.953 wall_s=17.2 utc=2026-12-01T03:56:35.274463+00:00
+RUN_END 2026-12-01T03:56:35.274463+00:00 calls this run 1668
+LOCK_RELEASED 2026-12-01 10:56:36+0700
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [52.0, 32.0, 51.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [34.0, 49.0, 40.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [34.0, 29.0, 34.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [51.0, 37.0, 56.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [49.0, 59.0, 36.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [51.0, 25.0, 5.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [56.0, 73.0, 41.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [23.0, 25.0, 40.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [51.0, 34.0, 28.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [24.0, 28.0, 28.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [35.0, 43.0, 31.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [39.0, 51.0, 43.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [36.0, 20.0, 29.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [3.0, 32.0, 32.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [42.0, 25.0, 25.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [51.0, 60.0, 62.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [57.0, 26.0, 42.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [37.0, 47.0, 41.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [18.0, 28.0, 18.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [49.0, 6.0, 1.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [47.0, 39.0, 40.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [37.0, 31.0, 37.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [46.0, 45.0, 54.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [53.0, 41.0, 48.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [45.0, 40.0, 40.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [35.0, 37.0, 37.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [26.0, 52.0, 29.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [26.0, 31.0, 30.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [52.0, 33.0, 32.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [31.0, 27.0, 35.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [68.0, 46.0, 34.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [46.0, 39.0, 30.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [54.0, 47.0, 44.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [9.0, 4.0, 15.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [35.0, 27.0, 39.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [53.0, 32.0, 37.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [41.0, 37.0, 54.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [63.0, 45.0, 57.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs ['|    0   N/A  N/A           23504      C   ...843-cuda12.4\\llama-server.exe      N/A      |'] cpu_load [31.0, 40.0, 20.0]
+LOCK_NOT_ACQUIRED
+others [] compute_procs [] cpu_load [5.0, 11.0, 37.0]
+LOCK_ACQUIRED 2026-12-01 22:59:13+0700
+RUN_UTC 2026-12-01T15:59:14.426503+00:00 M1 ready 12174 done 10106 todo 2068 chunk 500
+GGUF M1 qwen2.5-coder-7b-instruct-q4_k_m.gguf 509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M1\qwen2.5-coder-7b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M1 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M1-020 n=228 mean_s_per_call=0.943 wall_s=217.0 utc=2026-12-01T16:03:46.284710+00:00
+CHUNK_DONE M1-021 n=500 mean_s_per_call=0.959 wall_s=482.7 utc=2026-12-01T16:11:48.955365+00:00
+CHUNK_DONE M1-022 n=306 mean_s_per_call=0.942 wall_s=292.0 utc=2026-12-01T16:16:40.950036+00:00
+CHUNK_DONE M1-023 n=444 mean_s_per_call=0.993 wall_s=443.3 utc=2026-12-01T16:24:04.291470+00:00
+CHUNK_DONE M1-024 n=500 mean_s_per_call=1.053 wall_s=530.0 utc=2026-12-01T16:32:54.338957+00:00
+CHUNK_DONE M1-025 n=90 mean_s_per_call=1.025 wall_s=92.8 utc=2026-12-01T16:34:27.125040+00:00
+RUN_END 2026-12-01T16:34:27.125040+00:00 calls this run 2068
+LOCK_RELEASED 2026-12-01 23:34:28+0700

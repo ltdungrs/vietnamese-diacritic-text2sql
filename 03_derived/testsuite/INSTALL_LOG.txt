@@ -1,0 +1,23 @@
+F16 test-suite databases - install log (research-worker, 2026-12-02 local, UTC+7)
+
+Source (official, quoted from the README of github.com/taoyds/test-suite-sql-eval, master = commit e97acc546ecbee8fa27fa8dbf025ef61493a876c, fetched 2026-12-02 via the GitHub web page and raw.githubusercontent.com; line 10):
+  "To run the test suite (execution) evaluation, first download the test suites (databases) for the 11 text-to-SQL tasks from [here](https://drive.google.com/file/d/1mkCx2GOFIqNesD4y8TDAO1yX1QZORP5w/view?usp=sharing), and put them in `database/` directory."
+Drive page title: "testsuitedatabases.zip - Google Drive". No login. Drive showed its standard notice "testsuitedatabases.zip (1.2G) is too large for Google to scan for viruses. Would you still like to download this file?"; the download used that page's own "Download anyway" form (GET https://drive.usercontent.google.com/download with id=1mkCx2GOFIqNesD4y8TDAO1yX1QZORP5w, export=download, confirm=t, uuid=<value from the form>).
+HEAD before download: HTTP 200, content-disposition filename="testsuitedatabases.zip", content-length 1269456098 (below the 3 GB stop limit).
+
+Archive:
+  filename   testsuitedatabases.zip
+  path       D:\f16_tools\testsuite_db\testsuitedatabases.zip   (outside the repo)
+  size       1269456098 bytes
+  sha256     9ec24ea8debc6bd04abfe137b5f1a739b5a8836f32c0464e4dfc94eb7f41da96
+  download   curl, HTTP 200, 1269456098 bytes, 180.8 s (2026-12-02 07:03:29 -> 07:06:30 +07:00)
+Extraction:
+  path       D:\f16_tools\testsuite_db\extracted\database\   (Python zipfile, -I; entries checked for absolute paths, '..' and ':' - none; __MACOSX/ entries skipped)
+  entries    3242 extracted of 3999; 29 db_id folders, 3194 .sqlite files, 5155301802 bytes; 91 s
+  F16 scope  20 Spider dev db_ids, 695 .sqlite files (per-db_id counts in testsuite_stdout.txt); for each of the 20, database/<db_id>/<db_id>.sqlite is byte-identical (sha256) to the D9 copy in D:\f16_data\spider\spider_data\database (asserted and printed by testsuite_rescore.py)
+
+Evaluator code: already on disk from the same official repo, source files only, pinned commit e97acc546ecbee8fa27fa8dbf025ef61493a876c (= current master):
+  D:\f16_tools\dl_tseval\test-suite-sql-eval-e97acc546ecbee8fa27fa8dbf025ef61493a876c\exec_eval.py  sha256 29d034db28904490c28037537a14fbb0150b6e86cef0049076c0511d6b6b77f7 (the same file and hash as D12(6))
+  Loaded by AST through evidence/p0b/p0b_exec_eval.py (hash asserted there); no pip install, no venv change.
+
+Removal: delete D:\f16_tools\testsuite_db\ (archive + extraction). Nothing was installed system-wide, nothing sits under the repo.

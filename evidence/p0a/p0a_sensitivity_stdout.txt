@@ -1,0 +1,16 @@
+RUN_UTC 2026-11-29T01:16:21.112391+00:00 cuda False threads 4
+RUN_UTC 2026-11-29T01:16:22.981616+00:00
+python 3.11.9 torch 2.5.1+cpu torch.version.cuda None cuda_available False num_threads 4 OMP 4 MKL 4 CUDA_VISIBLE_DEVICES ''
+DATA_SHA256 with_original_value_dev_vi.json 91b0e02836c8c30726ebb7b6b61be46cba66a48fbf229625b84f9d4a7990633c
+DATA_SHA256 with_english_value_dev_en.json e0362e61db13bbd35297b8791f3db5a15535ef3fa2f24ffa17ad01261a9583e1
+DATA_SHA256 with_original_value_tables_vi.json 17593bba861ecc1286ab87a7090214b56d6c0f0126e4215b19f31ff092011e68
+T1_SAMPLE n 200 seed 20261128 dbs 20 quota {"battle_death": 3, "car_1": 18, "concert_singer": 9, "course_teach": 6, "cre_Doc_Template_Mgt": 16, "dog_kennels": 16, "employee_hire_evaluation": 7, "flight_2": 15, "museum_visit": 3, "network_1": 11, "orchestra": 8, "pets_1": 8, "poker_player": 8, "real_estate_properties": 1, "singer": 6, "student_transcripts_tracking": 15, "tvshow": 12, "voter_1": 3, "world_1": 23, "wta_1": 12}
+T1_SAMPLE idx_sha256 19cf5a058eb7006cbfaefdf7ece24fca0e0e499ef7b1d3efda25d9cd1d46243f
+F1b param_device cpu
+ITEMS_LOG sha256 683952dc18d21c44305cd0461c1135c73f3a0ffafb497029ffb230aaba753d92
+SENS PRIMARY(card procedure, exact): Q_rel=0.3400 (68/200) R_rel=0.9219 C1_threshold(>=10 items) MET
+SENS S1 tone-placement equiv: Q_rel=0.2950 (59/200) R_rel=0.9332 C1_threshold(>=10 items) MET
+SENS S2 lowercase input: Q_rel=0.3000 (60/200) R_rel=0.9358 C1_threshold(>=10 items) MET
+SENS S1+S2: Q_rel=0.2500 (50/200) R_rel=0.9470 C1_threshold(>=10 items) MET
+case_restore_len_mismatch 0
+DONE

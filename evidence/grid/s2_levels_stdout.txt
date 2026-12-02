@@ -1,0 +1,3 @@
+ITEMS 1034 eligible words 14119 stripped OMIX25 3536 (0.2504) OMIX50 7077 (0.5012) items with OTONE != O0 1034
+items with n_eligible = 0: 0
+LEVELS_JSON sha256 be844c21b47e555d58069ae9e3b7ca60a70fa49e87173c93d17014cd2686364a

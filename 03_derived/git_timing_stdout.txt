@@ -1,0 +1,4 @@
+$ git log --reverse --format="%h %ad %s" --date=iso-strict -S "- D15" -- PREREG_P0a_N3.md
+a15df815 2026-12-01T08:29:15+07:00 specs_learning/f16: PREREG D15 - unblock restorer outputs (834 items) and OTONE/OMIX level generator, driver overlay; F1a/F1c/T2 left for decision; logged before any output
+$ git log --reverse --diff-filter=A --format="%h %ad" --date=iso-strict -- evidence/grid/g4p_analyze.py
+12661e75 2026-12-01T08:33:27+07:00

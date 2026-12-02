@@ -1,0 +1,13 @@
+pilot cross-check vs p0b_preflight_flags.csv: 200/200 identical
+WORD_DROP flags, all 1034 T1 items: {'F1b': 1, 'F1bp': 97} | pilot 200: {'F1b': 0, 'F1bp': 22}
+
+model arm  level  EX_all(n=1034)  EX_excl_flagged(n)  F0@O0_same_items  F0@OFULL_same_items  [D10(iii) sensitivity; confirmatory = all items]
+M1 F1b  OFULL  0.6750          0.6747 (1033)   0.7251            0.6215
+M1 F1bp OFULL  0.6809          0.6905 (937)   0.7193            0.6105
+M2 F1b  OFULL  0.6151          0.6147 (1033)   0.6583            0.5402
+M2 F1bp OFULL  0.6180          0.6265 (937)   0.6499            0.5304
+M3 F1b  OFULL  0.5455          0.5450 (1033)   0.5934            0.4889
+M3 F1bp OFULL  0.5522          0.5614 (937)   0.5859            0.4792
+M4 F1b  OFULL  0.4352          0.4356 (1033)   0.5024            0.1317
+M4 F1bp OFULL  0.4623          0.4578 (937)   0.4952            0.1249
+DONE

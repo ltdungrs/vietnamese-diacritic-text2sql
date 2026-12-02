@@ -1,0 +1,5 @@
+wrote 03_derived/tables/tab_ex_cells.tex
+wrote 03_derived/tables/tab_h1.tex
+wrote 03_derived/tables/tab_repair.tex
+placed tables ['deviations', 'ex_cells', 'h1', 'repair'] | metrics ids used 174
+DONE

@@ -1,0 +1,5 @@
+h5c_f1b_ofull: n_items=1034 n10=94 n01=55 | exact sign-flip (enumerated) p=0.001756558946 | exact McNemar p=0.001756558946 | metrics.json source (analyze_extra p_P1_signflip slot) p=0.001756558946 | Monte Carlo sign-flip B=10000 p=0.0019
+h5c_f1bp_ofull: n_items=1034 n10=95 n01=50 | exact sign-flip (enumerated) p=0.0002324656828 | exact McNemar p=0.0002324656828 | metrics.json source (analyze_extra p_P1_signflip slot) p=0.0002324656828 | Monte Carlo sign-flip B=10000 p=0.0004
+H5a/H5b: pooled two-sided sign-flip over questions on the 4-model mean difference, Monte Carlo B=10000 (analyze_extra.py signflip()).
+H5c: the value used is the exact McNemar p, which equals the exactly enumerated sign-flip p (asserted above).
+DONE

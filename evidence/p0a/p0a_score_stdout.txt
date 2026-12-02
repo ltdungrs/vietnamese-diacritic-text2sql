@@ -1,0 +1,15 @@
+RUN_UTC 2026-11-29T01:15:18.522827+00:00
+ITEMS_LOG sha256 683952dc18d21c44305cd0461c1135c73f3a0ffafb497029ffb230aaba753d92 n 200
+F1b input=O0 vs O0: R_sent=0.7350 (147/200) R_rel=0.9774 (1126/1152) R_rel_casefold=0.9774 Q_rel=0.1050 (21/200) Q_rel_casefold=0.1050 (21/200) misaligned=0 wrong_by_source={'quote': 0, 'literal': 0, 'gloss': 26}
+F1b input=OFULL vs O0: R_sent=0.3350 (67/200) R_rel=0.9219 (1062/1152) R_rel_casefold=0.9219 Q_rel=0.3400 (68/200) Q_rel_casefold=0.3400 (68/200) misaligned=0 wrong_by_source={'quote': 13, 'literal': 0, 'gloss': 77}
+N3_BRANCH_OFULL R_HIGH_on_OFULL=False (OMIX50 not run: R-HIGH cannot be confirmed, only excluded)
+N3_BRANCH_OFULL_ONLY R-LOW
+C1_RESULT Q_rel=0.3400 (68/200) threshold>=0.05 (>=10 items) AND not R-HIGH(OFULL) -> PASS
+C1_SENSITIVITY casefold Q_rel=0.3400 (68/200) -> PASS
+TIME F1b O0 wall_ms mean=171.5 median=169.2 p95=232.3 process_cpu_ms mean=670.5
+TIME F1b OFULL wall_ms mean=188.4 median=184.2 p95=257.2 process_cpu_ms mean=737.7
+TIME F1c O0 wall_ms mean=520.0 median=499.1 p95=786.3 process_cpu_ms mean=2015.1
+TIME F1c OFULL wall_ms mean=769.8 median=553.0 p95=1662.0 process_cpu_ms mean=3019.2
+K4 chrF(MT(O0),EN)=49.51 chrF(MT(OFULL),EN)=14.84 diff=-34.67 -> MT sensitive to omission (K4 does not hold); reported, non-gating
+ITEM_FLAGS (text-free) D:\CODE\odoo-ltdungrs\specs_learning\f16_text_to_sql_q2\evidence\p0a\p0a_item_flags.csv sha256 5dd110c8d2719e47123fe132e5f9cc0014a17298364a4acc5f4446e86c552278
+DONE

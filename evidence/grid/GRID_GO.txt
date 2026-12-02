@@ -1,0 +1,6 @@
+GRID_GO written by coordinator 2026-11-30. Source: explicit user order 2026-11-30 "CHAY F16 DI" (go for G4' grid, M1 + M4 ready_now calls only, 10672 calls).
+C8_SCORED=39/50 = 0.780 strict item-level precision, Wilson95 [0.648,0.872] (evidence/adm_q2_c8/c8_score_stdout_2026-11-30.txt; K2 PASS)
+GO_GRID=G4p
+SCOPE: M1 and M4 ready_now only; M2/M3 not pinned, blocked inputs (T2, OMIX/OTONE, MT F1c, F1a, restorers) not built.
+GO_S2 2026-12-01 research-orchestrator under user order "THUC NGHIEM CHO XONG F16 DI": D15 overlay g4p_unblock_s2.csv (OTONE/OMIX levels; F1b/F1bp non-pilot once built). Models with a verified pin only (M1, M4 now).
+GO_M2M3 2026-12-01 12:30 user downloaded M2/M3 GGUF (approval relayed by coordinator: "Model M2/M3 can ban duyet rieng => DONG Y"); PREREG D16; scope ready_now + D15 overlay, F1a/F1c/T2 still blocked.

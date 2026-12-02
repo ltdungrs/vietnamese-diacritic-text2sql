@@ -1,0 +1,44 @@
+others [] compute_procs [] cpu_load [15.0, 21.0, 10.0]
+LOCK_ACQUIRED 2026-12-01 14:00:06+0700
+RUN_UTC 2026-12-01T07:00:07.428178+00:00 M3 ready 11140 done 0 todo 11140 chunk 500
+GGUF M3 Qwen3-4B-Q4_K_M.gguf 7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5 OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M3\Qwen3-4B-Q4_K_M.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M3 ngl 99 FA/offload lines in log: 0
+others [] compute_procs [] cpu_load [8.0, 10.0, 7.0]
+LOCK_ACQUIRED 2026-12-01 20:32:38+0700
+RUN_UTC 2026-12-01T13:32:39.839430+00:00 M3 ready 11140 done 0 todo 11140 chunk 500
+GGUF M3 Qwen3-4B-Q4_K_M.gguf 7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5 OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M3\Qwen3-4B-Q4_K_M.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M3 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M3-000 n=500 mean_s_per_call=0.710 wall_s=358.5 utc=2026-12-01T13:42:18.934117+00:00
+CHUNK_DONE M3-001 n=500 mean_s_per_call=0.732 wall_s=409.9 utc=2026-12-01T13:49:08.804334+00:00
+CHUNK_DONE M3-002 n=250 mean_s_per_call=0.772 wall_s=197.2 utc=2026-12-01T13:52:26.045668+00:00
+CHUNK_DONE M3-003 n=500 mean_s_per_call=0.699 wall_s=356.9 utc=2026-12-01T13:58:22.959192+00:00
+CHUNK_DONE M3-004 n=318 mean_s_per_call=0.752 wall_s=242.0 utc=2026-12-01T14:02:24.928567+00:00
+CHUNK_DONE M3-005 n=432 mean_s_per_call=0.778 wall_s=340.8 utc=2026-12-01T14:08:05.747206+00:00
+CHUNK_DONE M3-006 n=500 mean_s_per_call=0.770 wall_s=390.8 utc=2026-12-01T14:14:36.529629+00:00
+CHUNK_DONE M3-007 n=250 mean_s_per_call=0.828 wall_s=208.8 utc=2026-12-01T14:18:05.376844+00:00
+CHUNK_DONE M3-008 n=500 mean_s_per_call=0.758 wall_s=381.0 utc=2026-12-01T14:24:26.341323+00:00
+CHUNK_DONE M3-009 n=386 mean_s_per_call=0.747 wall_s=289.0 utc=2026-12-01T14:29:15.359534+00:00
+CHUNK_DONE M3-010 n=364 mean_s_per_call=0.891 wall_s=326.2 utc=2026-12-01T14:34:41.580728+00:00
+CHUNK_DONE M3-011 n=500 mean_s_per_call=0.825 wall_s=415.2 utc=2026-12-01T14:41:36.769441+00:00
+CHUNK_DONE M3-012 n=250 mean_s_per_call=0.863 wall_s=217.9 utc=2026-12-01T14:45:14.711877+00:00
+CHUNK_DONE M3-013 n=500 mean_s_per_call=0.850 wall_s=426.4 utc=2026-12-01T14:52:21.073952+00:00
+CHUNK_DONE M3-014 n=454 mean_s_per_call=0.831 wall_s=378.6 utc=2026-12-01T14:58:39.712576+00:00
+CHUNK_DONE M3-015 n=296 mean_s_per_call=0.881 wall_s=263.4 utc=2026-12-01T15:03:03.146682+00:00
+CHUNK_DONE M3-016 n=500 mean_s_per_call=0.659 wall_s=332.6 utc=2026-12-01T15:08:35.794858+00:00
+CHUNK_DONE M3-017 n=250 mean_s_per_call=0.661 wall_s=167.3 utc=2026-12-01T15:11:23.110311+00:00
+CHUNK_DONE M3-018 n=500 mean_s_per_call=0.736 wall_s=372.1 utc=2026-12-01T15:17:35.245758+00:00
+CHUNK_DONE M3-019 n=500 mean_s_per_call=0.690 wall_s=345.8 utc=2026-12-01T15:23:21.055878+00:00
+CHUNK_DONE M3-020 n=250 mean_s_per_call=0.810 wall_s=203.5 utc=2026-12-01T15:26:44.547542+00:00
+CHUNK_DONE M3-021 n=500 mean_s_per_call=0.674 wall_s=340.5 utc=2026-12-01T15:32:25.013377+00:00
+CHUNK_DONE M3-022 n=306 mean_s_per_call=0.650 wall_s=200.8 utc=2026-12-01T15:35:45.764423+00:00
+CHUNK_DONE M3-023 n=444 mean_s_per_call=0.623 wall_s=278.7 utc=2026-12-01T15:40:24.455357+00:00
+CHUNK_DONE M3-024 n=500 mean_s_per_call=0.655 wall_s=331.8 utc=2026-12-01T15:45:56.296680+00:00
+CHUNK_DONE M3-025 n=250 mean_s_per_call=0.799 wall_s=201.2 utc=2026-12-01T15:49:17.520750+00:00
+CHUNK_DONE M3-026 n=500 mean_s_per_call=0.918 wall_s=462.1 utc=2026-12-01T15:56:59.589295+00:00
+CHUNK_DONE M3-027 n=140 mean_s_per_call=0.899 wall_s=126.2 utc=2026-12-01T15:59:05.809510+00:00
+RUN_END 2026-12-01T15:59:05.809510+00:00 calls this run 11140
+LOCK_RELEASED 2026-12-01 22:59:07+0700

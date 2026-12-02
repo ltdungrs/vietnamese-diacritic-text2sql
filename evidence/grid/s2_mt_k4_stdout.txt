@@ -1,0 +1,4 @@
+K4_ALL1034 chrF(MT(O0),EN)=49.32 chrF(MT(OFULL),EN)=15.29 diff=-34.03 -> MT sensitive to omission (K4 does not hold); non-gating
+MT TIME O0 wall_ms mean=543.9 median=519.4 p95=850.5 total_min=9.4
+MT TIME OFULL wall_ms mean=786.8 median=590.6 p95=1451.3 total_min=13.6
+sacrebleu 2.4.3

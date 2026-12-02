@@ -1,0 +1,31 @@
+RUN_UTC 2026-11-29T03:01:59.163206+00:00
+ITEMS_LOG_C7 sha256 ccc416381354a9295fbbdfbf3484182d2ddd7279c50ed040a0a73b9687c0a21d n 200
+F1b_OFULL              F1b  card procedure, input OFULL (P0a-core stored)
+   R_sent=0.3350 (67/200) R_rel=0.9219 (1062/1152) Q_rel=0.3400 (68/200) word-count-mismatch items=0 wrong_by_source={'quote': 13, 'literal': 0, 'gloss': 77}
+F1b_card_OFULL_rerun   F1b  card procedure, input OFULL (re-run today)
+   R_sent=0.3350 (67/200) R_rel=0.9219 (1062/1152) Q_rel=0.3400 (68/200) word-count-mismatch items=0 wrong_by_source={'quote': 13, 'literal': 0, 'gloss': 77}
+F1b_D7_OFULL           F1b  D7 strip-lower-restore-recase, OFULL
+   R_sent=0.4900 (98/200) R_rel=0.9358 (1078/1152) Q_rel=0.3000 (60/200) word-count-mismatch items=0 wrong_by_source={'quote': 4, 'literal': 0, 'gloss': 70}
+F1bp_card_O0           F1b' card procedure, input O0 (original, sensitivity)
+   R_sent=0.0450 (9/200) R_rel=0.7031 (810/1152) Q_rel=0.6400 (128/200) word-count-mismatch items=190 wrong_by_source={'quote': 115, 'literal': 52, 'gloss': 208}
+F1bp_card_OFULL        F1b' card procedure, input OFULL (stripped, sensitivity)
+   R_sent=0.0400 (8/200) R_rel=0.6536 (753/1152) Q_rel=0.6800 (136/200) word-count-mismatch items=191 wrong_by_source={'quote': 115, 'literal': 54, 'gloss': 263}
+F1bp_D7_OFULL          F1b' D7 strip-lower-restore-recase, OFULL
+   R_sent=0.0400 (8/200) R_rel=0.6137 (707/1152) Q_rel=0.7600 (152/200) word-count-mismatch items=191 wrong_by_source={'quote': 115, 'literal': 61, 'gloss': 302}
+F1bp_D7_O0             F1b' D7 on O0 input (= strip-then-restore; input identical to OFULL)
+   R_sent=0.0400 (8/200) R_rel=0.6137 (707/1152) Q_rel=0.7600 (152/200) word-count-mismatch items=191 wrong_by_source={'quote': 115, 'literal': 61, 'gloss': 302}
+RECASE F1b_D7_OFULL {'char': 200}
+RECASE F1bp_D7_OFULL {'none': 191, 'char': 9}
+RECASE F1bp_D7_O0 {'none': 191, 'char': 9}
+D8_PROMOTION (D7 procedure, OFULL): F1b R_rel=0.9358 R_sent=0.4900 vs F1b' R_rel=0.6137 R_sent=0.0400 -> confirmatory restorer = F1b
+C7_RESULT promoted=F1b Q_rel=0.3000 (60/200) threshold>=10 AND not R-HIGH(OFULL)[R_HIGH=False, band R-LOW] -> PASS
+--- POST-HOC sensitivities (not pre-registered; do not replace C7) ---
+SENS F1b_D7_OFULL: tone-equiv Q_rel=50/200 R_rel=0.9470 | difflib-realign Q_rel=60/200 R_rel=0.9358 | both Q_rel=50/200 R_rel=0.9470
+SENS F1bp_D7_OFULL: tone-equiv Q_rel=152/200 R_rel=0.6137 | difflib-realign Q_rel=147/200 R_rel=0.7613 | both Q_rel=147/200 R_rel=0.7613
+SENS F1bp_card_OFULL: tone-equiv Q_rel=136/200 R_rel=0.6536 | difflib-realign Q_rel=128/200 R_rel=0.8160 | both Q_rel=128/200 R_rel=0.8160
+SENS oracle-of-two (an SQL-relevant token wrong under BOTH restorers, D7): 34/200
+TIME F1bp_card_OFULL wall_ms mean=1370.2 median=1314.9 p95=2139.2 process_cpu_ms mean=5259.7
+TIME F1bp_D7_OFULL wall_ms mean=1335.6 median=1271.2 p95=2154.0 process_cpu_ms mean=5144.5
+TIME F1b_D7_OFULL wall_ms mean=894.2 median=222.8 p95=687.5 process_cpu_ms mean=1121.8
+ITEM_FLAGS (text-free) D:\CODE\odoo-ltdungrs\specs_learning\f16_text_to_sql_q2\evidence\p0a_c7\c7_item_flags.csv sha256 d978d5c23c703c612dde57205df9b6cad6321f40790198ba8dd64d4f2a6b0dfc
+DONE

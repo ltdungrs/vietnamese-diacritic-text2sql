@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\scriptsize\setlength{\tabcolsep}{2pt}
+\caption{Repair routes under full stripping: difference-in-differences for diacritic-folded linking, recovery and intact-input harm of the strip-then-restore pipelines, and the pre-registered pairwise comparisons.}\label{tab:repair}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{F2 (DFL)} & \multicolumn{2}{c}{F1b} & \multicolumn{2}{c}{F1b$'$} & \multicolumn{2}{c}{F2 $-$ rest.}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}Model & Gain & DiD & Recov. & Harm O0 [CI] & Recov. & Harm O0 [CI] & F1b & F1b$'$\\
+\midrule
+\multicolumn{9}{l}{\textit{(a) Per model, OFULL; pp}}\\
+M1 & +0.5 & +0.7 & +5.3 & $-$5.0 [$-$6.6, $-$3.5] & +5.9 & $-$4.4 [$-$6.0, $-$2.9] & $-$4.8 & $-$5.4\\
+M2 & +1.7 & $-$0.8 & +7.4 & $-$4.4 [$-$6.2, $-$2.6] & +7.7 & $-$4.1 [$-$5.6, $-$2.5] & $-$5.7 & $-$6.0\\
+M3 & +0.9 & $-$0.7 & +5.6 & $-$4.8 [$-$6.7, $-$3.1] & +6.3 & $-$4.2 [$-$5.8, $-$2.6] & $-$4.7 & $-$5.4\\
+M4 & +0.7 & $-$0.5 & +30.3 & $-$6.8 [$-$8.8, $-$4.7] & +33.0 & $-$4.1 [$-$5.6, $-$2.6] & $-$29.6 & $-$32.3\\
+\midrule
+\multicolumn{9}{l}{\textit{(b) Hypothesis tests, OFULL ($^{\ast}$H4 sign-flip: sensitivity to the pre-registered GLMM)}}\\
+Test & \multicolumn{2}{l}{Contrast} & \multicolumn{2}{c}{$\Delta$ (pp) [95\% CI]} & \multicolumn{2}{c}{$p$} & \multicolumn{2}{c}{$p_{\mathrm{Holm}}$}\\
+\midrule
+H4$^{\ast}$ & \multicolumn{2}{l}{DFL DiD} & \multicolumn{2}{c}{$-$0.3 [$-$1.6, +1.0]} & \multicolumn{2}{c}{0.671} & \multicolumn{2}{c}{--}\\
+H5a & \multicolumn{2}{l}{F2 $-$ F1b} & \multicolumn{2}{c}{$-$11.2 [$-$12.9, $-$9.5]} & \multicolumn{2}{c}{$<$0.001} & \multicolumn{2}{c}{$<$0.001}\\
+H5a & \multicolumn{2}{l}{F2 $-$ F1b$'$} & \multicolumn{2}{c}{$-$12.3 [$-$14.1, $-$10.5]} & \multicolumn{2}{c}{$<$0.001} & \multicolumn{2}{c}{$<$0.001}\\
+H5b & \multicolumn{2}{l}{F2 $-$ F1c} & \multicolumn{2}{c}{+40.3 [+38.3, +42.2]} & \multicolumn{2}{c}{$<$0.001} & \multicolumn{2}{c}{$<$0.001}\\
+H5c & \multicolumn{2}{l}{F1b $-$ F1a, M1} & \multicolumn{2}{c}{+3.8 [+1.5, +6.1]} & \multicolumn{2}{c}{0.00176} & \multicolumn{2}{c}{0.00176}\\
+H5c & \multicolumn{2}{l}{F1b$'$ $-$ F1a, M1} & \multicolumn{2}{c}{+4.4 [+2.1, +6.7]} & \multicolumn{2}{c}{$<$0.001} & \multicolumn{2}{c}{$<$0.001}\\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\scriptsize Gain = EX(F2) $-$ EX(F0) at OFULL; DiD = Gain at OFULL $-$ Gain at O0. Recov. = EX(restorer) $-$ EX(F0) at OFULL. Harm O0 = EX(restorer cell at O0) $-$ EX(F0 at O0), the harm of the strip-then-restore pipeline applied to intact input. $^{\ast}$H4 sensitivity: DiD pooled over the four models, sign-flip permutation test over questions, chosen after the data; the confirmatory H4 test is the pre-registered GLMM (log-OR of the ortho$\times$fix term $-$0.021, 95\% CI [$-$0.211, +0.169], $p$ = 0.829). H4 is not in the H5 family and is not Holm-adjusted. H5 family (five tests, Holm-adjusted within the family; level, family and test statistic chosen after the data): H5a and H5b pooled over the four models, H5c on M1 only. All five use a two-sided sign-flip test over questions on the per-question EX difference, with 10,000 random sign flips for H5a and H5b and exact enumeration for H5c, where it equals the exact McNemar test.}
+\end{table}

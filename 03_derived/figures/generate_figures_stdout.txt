@@ -1,0 +1,5 @@
+wrote 03_derived/figures/fig_ex_by_level.png
+wrote 03_derived/figures/fig_ex_by_arm.png
+wrote 03_derived/figures/fig_pipeline.png
+cells plotted 43 | all asserted equal to metrics.json exk_* / n_t1 = 1034
+DONE

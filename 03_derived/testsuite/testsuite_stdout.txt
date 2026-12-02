@@ -1,0 +1,123 @@
+START 2026-12-02T07:08:53 tsdb D:\f16_tools\testsuite_db\extracted\database
+LOADED M1 12174
+LOADED M2 11140
+LOADED M3 11140
+LOADED M4 11140
+LOADED M1f1a 2068
+
+== test-suite DB inventory (db_ids used by the grid) ==
+battle_death                 files= 28 original_in_suite=True identical_to_D9_copy=True
+car_1                        files= 60 original_in_suite=True identical_to_D9_copy=True
+concert_singer               files= 32 original_in_suite=True identical_to_D9_copy=True
+course_teach                 files= 25 original_in_suite=True identical_to_D9_copy=True
+cre_Doc_Template_Mgt         files= 25 original_in_suite=True identical_to_D9_copy=True
+dog_kennels                  files= 48 original_in_suite=True identical_to_D9_copy=True
+employee_hire_evaluation     files= 27 original_in_suite=True identical_to_D9_copy=True
+flight_2                     files= 56 original_in_suite=True identical_to_D9_copy=True
+museum_visit                 files= 35 original_in_suite=True identical_to_D9_copy=True
+network_1                    files= 29 original_in_suite=True identical_to_D9_copy=True
+orchestra                    files= 28 original_in_suite=True identical_to_D9_copy=True
+pets_1                       files= 27 original_in_suite=True identical_to_D9_copy=True
+poker_player                 files= 31 original_in_suite=True identical_to_D9_copy=True
+real_estate_properties       files= 32 original_in_suite=True identical_to_D9_copy=True
+singer                       files= 26 original_in_suite=True identical_to_D9_copy=True
+student_transcripts_tracking files= 55 original_in_suite=True identical_to_D9_copy=True
+tvshow                       files= 25 original_in_suite=True identical_to_D9_copy=True
+voter_1                      files= 27 original_in_suite=True identical_to_D9_copy=True
+world_1                      files= 46 original_in_suite=True identical_to_D9_copy=True
+wta_1                        files= 33 original_in_suite=True identical_to_D9_copy=True
+db_ids 20 sqlite files 695
+items 1034 unique (item, sql) pairs 21343 calls 47662
+  progress 0 1.9 s
+  progress 100 8.7 s
+  progress 200 12.8 s
+  progress 300 17.1 s
+  progress 400 20.7 s
+  progress 500 145.0 s
+  progress 600 155.3 s
+  progress 700 160.7 s
+  progress 800 170.8 s
+  progress 900 175.2 s
+  progress 1000 183.8 s
+
+== gold execution on test-suite DBs (per item, T1 items used by the grid) ==
+items 1034 items with >=1 dropped test DB (gold error/timeout) 0 dropped DB instances: gold_error 0 gold_timeout 0 items gold_unscorable (no usable DB) 0
+test DBs per item: min 25 max 60 total item-DB pairs 40167
+
+== TS status over all calls == {'exec_error': 3790, 'exec_timeout': 5, 'match': 19850, 'mismatch': 24017}
+cross-check TS=1 & EX=0 (should be 0 when the original DB is in the suite): 0
+EX=1 & TS=0 (EX false positives caught by the test suite): 3599
+
+== TS accuracy per cell (model x arm x level x run), T1 ==
+M1 F0    O0     r0: n=1034 EX= 750/1034 = 0.7253  TS= 671/1034 = 0.6489  EX-TS=0.0764
+M1 F0    O0     r1: n= 200 EX= 144/200 = 0.7200  TS= 136/200 = 0.6800  EX-TS=0.0400
+M1 F0    O0     r2: n= 200 EX= 144/200 = 0.7200  TS= 136/200 = 0.6800  EX-TS=0.0400
+M1 F0    OFULL  r0: n=1034 EX= 643/1034 = 0.6219  TS= 566/1034 = 0.5474  EX-TS=0.0745
+M1 F0    OFULL  r1: n= 200 EX= 127/200 = 0.6350  TS= 116/200 = 0.5800  EX-TS=0.0550
+M1 F0    OFULL  r2: n= 200 EX= 127/200 = 0.6350  TS= 116/200 = 0.5800  EX-TS=0.0550
+M1 F0    OMIX25 r0: n=1034 EX= 687/1034 = 0.6644  TS= 616/1034 = 0.5957  EX-TS=0.0687
+M1 F0    OMIX50 r0: n=1034 EX= 673/1034 = 0.6509  TS= 599/1034 = 0.5793  EX-TS=0.0716
+M1 F0    OTONE  r0: n=1034 EX= 494/1034 = 0.4778  TS= 427/1034 = 0.4130  EX-TS=0.0648
+M1 F1a   O0     r0: n=1034 EX= 734/1034 = 0.7099  TS= 650/1034 = 0.6286  EX-TS=0.0812
+M1 F1a   OFULL  r0: n=1034 EX= 659/1034 = 0.6373  TS= 582/1034 = 0.5629  EX-TS=0.0745
+M1 F1b   OFULL  r0: n=1034 EX= 698/1034 = 0.6750  TS= 619/1034 = 0.5986  EX-TS=0.0764
+M1 F1bp  OFULL  r0: n=1034 EX= 704/1034 = 0.6809  TS= 621/1034 = 0.6006  EX-TS=0.0803
+M1 F1c   O0     r0: n=1034 EX= 621/1034 = 0.6006  TS= 529/1034 = 0.5116  EX-TS=0.0890
+M1 F1c   OFULL  r0: n=1034 EX=  67/1034 = 0.0648  TS=  32/1034 = 0.0309  EX-TS=0.0338
+M1 F2    O0     r0: n=1034 EX= 748/1034 = 0.7234  TS= 680/1034 = 0.6576  EX-TS=0.0658
+M1 F2    OFULL  r0: n=1034 EX= 648/1034 = 0.6267  TS= 573/1034 = 0.5542  EX-TS=0.0725
+M2 F0    O0     r0: n=1034 EX= 681/1034 = 0.6586  TS= 591/1034 = 0.5716  EX-TS=0.0870
+M2 F0    O0     r1: n= 200 EX= 132/200 = 0.6600  TS= 113/200 = 0.5650  EX-TS=0.0950
+M2 F0    O0     r2: n= 200 EX= 132/200 = 0.6600  TS= 113/200 = 0.5650  EX-TS=0.0950
+M2 F0    OFULL  r0: n=1034 EX= 559/1034 = 0.5406  TS= 474/1034 = 0.4584  EX-TS=0.0822
+M2 F0    OFULL  r1: n= 200 EX= 115/200 = 0.5750  TS= 100/200 = 0.5000  EX-TS=0.0750
+M2 F0    OFULL  r2: n= 200 EX= 115/200 = 0.5750  TS= 100/200 = 0.5000  EX-TS=0.0750
+M2 F0    OMIX50 r0: n=1034 EX= 613/1034 = 0.5928  TS= 519/1034 = 0.5019  EX-TS=0.0909
+M2 F0    OTONE  r0: n=1034 EX= 488/1034 = 0.4720  TS= 403/1034 = 0.3897  EX-TS=0.0822
+M2 F1b   OFULL  r0: n=1034 EX= 636/1034 = 0.6151  TS= 540/1034 = 0.5222  EX-TS=0.0928
+M2 F1bp  OFULL  r0: n=1034 EX= 639/1034 = 0.6180  TS= 544/1034 = 0.5261  EX-TS=0.0919
+M2 F1c   O0     r0: n=1034 EX= 524/1034 = 0.5068  TS= 436/1034 = 0.4217  EX-TS=0.0851
+M2 F1c   OFULL  r0: n=1034 EX=  55/1034 = 0.0532  TS=  21/1034 = 0.0203  EX-TS=0.0329
+M2 F2    O0     r0: n=1034 EX= 707/1034 = 0.6838  TS= 632/1034 = 0.6112  EX-TS=0.0725
+M2 F2    OFULL  r0: n=1034 EX= 577/1034 = 0.5580  TS= 491/1034 = 0.4749  EX-TS=0.0832
+M3 F0    O0     r0: n=1034 EX= 614/1034 = 0.5938  TS= 525/1034 = 0.5077  EX-TS=0.0861
+M3 F0    O0     r1: n= 200 EX= 121/200 = 0.6050  TS= 107/200 = 0.5350  EX-TS=0.0700
+M3 F0    O0     r2: n= 200 EX= 121/200 = 0.6050  TS= 107/200 = 0.5350  EX-TS=0.0700
+M3 F0    OFULL  r0: n=1034 EX= 506/1034 = 0.4894  TS= 411/1034 = 0.3975  EX-TS=0.0919
+M3 F0    OFULL  r1: n= 200 EX= 102/200 = 0.5100  TS=  84/200 = 0.4200  EX-TS=0.0900
+M3 F0    OFULL  r2: n= 200 EX= 102/200 = 0.5100  TS=  84/200 = 0.4200  EX-TS=0.0900
+M3 F0    OMIX50 r0: n=1034 EX= 549/1034 = 0.5309  TS= 451/1034 = 0.4362  EX-TS=0.0948
+M3 F0    OTONE  r0: n=1034 EX= 431/1034 = 0.4168  TS= 345/1034 = 0.3337  EX-TS=0.0832
+M3 F1b   OFULL  r0: n=1034 EX= 564/1034 = 0.5455  TS= 481/1034 = 0.4652  EX-TS=0.0803
+M3 F1bp  OFULL  r0: n=1034 EX= 571/1034 = 0.5522  TS= 479/1034 = 0.4632  EX-TS=0.0890
+M3 F1c   O0     r0: n=1034 EX= 490/1034 = 0.4739  TS= 399/1034 = 0.3859  EX-TS=0.0880
+M3 F1c   OFULL  r0: n=1034 EX=  50/1034 = 0.0484  TS=  21/1034 = 0.0203  EX-TS=0.0280
+M3 F2    O0     r0: n=1034 EX= 630/1034 = 0.6093  TS= 537/1034 = 0.5193  EX-TS=0.0899
+M3 F2    OFULL  r0: n=1034 EX= 515/1034 = 0.4981  TS= 422/1034 = 0.4081  EX-TS=0.0899
+M4 F0    O0     r0: n=1034 EX= 520/1034 = 0.5029  TS= 424/1034 = 0.4101  EX-TS=0.0928
+M4 F0    O0     r1: n= 200 EX= 109/200 = 0.5450  TS=  91/200 = 0.4550  EX-TS=0.0900
+M4 F0    O0     r2: n= 200 EX= 109/200 = 0.5450  TS=  91/200 = 0.4550  EX-TS=0.0900
+M4 F0    OFULL  r0: n=1034 EX= 137/1034 = 0.1325  TS=  81/1034 = 0.0783  EX-TS=0.0542
+M4 F0    OFULL  r1: n= 200 EX=  25/200 = 0.1250  TS=  15/200 = 0.0750  EX-TS=0.0500
+M4 F0    OFULL  r2: n= 200 EX=  25/200 = 0.1250  TS=  15/200 = 0.0750  EX-TS=0.0500
+M4 F0    OMIX50 r0: n=1034 EX= 265/1034 = 0.2563  TS= 193/1034 = 0.1867  EX-TS=0.0696
+M4 F0    OTONE  r0: n=1034 EX= 144/1034 = 0.1393  TS=  89/1034 = 0.0861  EX-TS=0.0532
+M4 F1b   OFULL  r0: n=1034 EX= 450/1034 = 0.4352  TS= 361/1034 = 0.3491  EX-TS=0.0861
+M4 F1bp  OFULL  r0: n=1034 EX= 478/1034 = 0.4623  TS= 385/1034 = 0.3723  EX-TS=0.0899
+M4 F1c   O0     r0: n=1034 EX= 458/1034 = 0.4429  TS= 360/1034 = 0.3482  EX-TS=0.0948
+M4 F1c   OFULL  r0: n=1034 EX=  46/1034 = 0.0445  TS=  16/1034 = 0.0155  EX-TS=0.0290
+M4 F2    O0     r0: n=1034 EX= 532/1034 = 0.5145  TS= 436/1034 = 0.4217  EX-TS=0.0928
+M4 F2    OFULL  r0: n=1034 EX= 144/1034 = 0.1393  TS=  94/1034 = 0.0909  EX-TS=0.0484
+
+== RQ1: F0, r0, O0 vs OFULL, paired on T1 items; drop = acc(O0) - acc(OFULL); exact McNemar two-sided ==
+M1 EX: n=1034 O0=750/1034=0.7253 OFULL=643/1034=0.6219 drop=0.1035 (107 items) discordant b(O0 only)=131 c(OFULL only)=24 p_exact=4.87e-19
+M1 TS: n=1034 O0=671/1034=0.6489 OFULL=566/1034=0.5474 drop=0.1015 (105 items) discordant b(O0 only)=133 c(OFULL only)=28 p_exact=1.44e-17
+M2 EX: n=1034 O0=681/1034=0.6586 OFULL=559/1034=0.5406 drop=0.1180 (122 items) discordant b(O0 only)=164 c(OFULL only)=42 p_exact=3.15e-18
+M2 TS: n=1034 O0=591/1034=0.5716 OFULL=474/1034=0.4584 drop=0.1132 (117 items) discordant b(O0 only)=170 c(OFULL only)=53 p_exact=1.72e-15
+M3 EX: n=1034 O0=614/1034=0.5938 OFULL=506/1034=0.4894 drop=0.1044 (108 items) discordant b(O0 only)=157 c(OFULL only)=49 p_exact=2.2e-14
+M3 TS: n=1034 O0=525/1034=0.5077 OFULL=411/1034=0.3975 drop=0.1103 (114 items) discordant b(O0 only)=149 c(OFULL only)=35 p_exact=6e-18
+M4 EX: n=1034 O0=520/1034=0.5029 OFULL=137/1034=0.1325 drop=0.3704 (383 items) discordant b(O0 only)=393 c(OFULL only)=10 p_exact=2.76e-102
+M4 TS: n=1034 O0=424/1034=0.4101 OFULL=81/1034=0.0783 drop=0.3317 (343 items) discordant b(O0 only)=349 c(OFULL only)=6 p_exact=7.39e-95
+
+WALL_CLOCK rescore_s=194.0 total_s=194.8 workers=4
+END 2026-12-02T07:12:08

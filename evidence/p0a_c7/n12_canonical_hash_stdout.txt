@@ -1,0 +1,2 @@
+CANONICAL_SHA256 p0a_items.json n 200 fields ['F1b_O0', 'F1b_O0_aligned', 'F1b_O
+CANONICAL_SHA256 p0a_c7_items.json n 200 fields ['F1b_D7_OFULL', 'F1b_D7_OFULL_r

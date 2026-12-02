@@ -1,0 +1,46 @@
+others [] compute_procs [] cpu_load [15.0, 28.0, 40.0]
+LOCK_ACQUIRED 2026-12-01 12:24:25+0700
+RUN_UTC 2026-12-01T05:24:26.200330+00:00 M2 ready 9072 done 0 todo 9072 chunk 500
+GGUF M2 qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db OK
+GGUF_EXTRA M2 qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf 539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M2\qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M2 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M2-000 n=500 mean_s_per_call=1.020 wall_s=515.4 utc=2026-12-01T05:33:22.898572+00:00
+CHUNK_DONE M2-001 n=500 mean_s_per_call=1.283 wall_s=642.3 utc=2026-12-01T05:44:05.231836+00:00
+CHUNK_DONE M2-002 n=250 mean_s_per_call=1.139 wall_s=285.6 utc=2026-12-01T05:48:50.863539+00:00
+CHUNK_DONE M2-003 n=500 mean_s_per_call=1.093 wall_s=553.0 utc=2026-12-01T05:58:03.829242+00:00
+CHUNK_DONE M2-004 n=318 mean_s_per_call=1.130 wall_s=361.0 utc=2026-12-01T06:04:04.857769+00:00
+CHUNK_DONE M2-005 n=432 mean_s_per_call=1.189 wall_s=515.1 utc=2026-12-01T06:12:39.909747+00:00
+CHUNK_DONE M2-006 n=500 mean_s_per_call=1.105 wall_s=555.9 utc=2026-12-01T06:21:55.786115+00:00
+CHUNK_DONE M2-007 n=250 mean_s_per_call=1.173 wall_s=295.4 utc=2026-12-01T06:26:51.207182+00:00
+CHUNK_DONE M2-008 n=500 mean_s_per_call=1.045 wall_s=524.3 utc=2026-12-01T06:35:35.482038+00:00
+CHUNK_DONE M2-009 n=386 mean_s_per_call=1.117 wall_s=432.7 utc=2026-12-01T06:42:48.221708+00:00
+CHUNK_DONE M2-010 n=364 mean_s_per_call=1.213 wall_s=442.9 utc=2026-12-01T06:50:11.130707+00:00
+CHUNK_DONE M2-011 n=500 mean_s_per_call=1.114 wall_s=558.1 utc=2026-12-01T06:59:29.208640+00:00
+others [] compute_procs [] cpu_load [20.0, 9.0, 14.0]
+LOCK_ACQUIRED 2026-12-01 18:01:13+0700
+RUN_UTC 2026-12-01T11:01:13.909870+00:00 M2 ready 11140 done 5026 todo 6114 chunk 500
+GGUF M2 qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db OK
+GGUF_EXTRA M2 qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf 539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a OK
+SERVER_EXE_SHA256 30abb7b698d7adf6d7f881a6ab04e1925507b9c8ece231ec045ea106073acecd
+SERVER_CMD D:/f16_tools/llama-b12843-cuda12.4/llama-server.exe -m D:\f16_models\gguf\M2\qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf --host 127.0.0.1 --port 8716 -c 4096 -np 1 -ngl 99 -t 4 -tb 4 -b 2048 -ub 512 --seed 20261128 -fa on -fit off -cram 0 --no-webui
+SERVER_UP M2 ngl 99 FA/offload lines in log: 0
+CHUNK_DONE M2-012 n=224 mean_s_per_call=1.560 wall_s=350.4 utc=2026-12-01T11:09:56.247944+00:00
+CHUNK_DONE M2-013 n=500 mean_s_per_call=1.223 wall_s=615.5 utc=2026-12-01T11:20:11.723939+00:00
+CHUNK_DONE M2-014 n=454 mean_s_per_call=1.999 wall_s=908.9 utc=2026-12-01T11:35:20.614580+00:00
+CHUNK_DONE M2-015 n=296 mean_s_per_call=1.857 wall_s=550.5 utc=2026-12-01T11:44:31.147125+00:00
+CHUNK_DONE M2-016 n=500 mean_s_per_call=1.486 wall_s=744.7 utc=2026-12-01T11:56:55.819092+00:00
+CHUNK_DONE M2-017 n=250 mean_s_per_call=1.757 wall_s=440.1 utc=2026-12-01T12:04:15.874408+00:00
+CHUNK_DONE M2-018 n=500 mean_s_per_call=1.720 wall_s=861.8 utc=2026-12-01T12:18:37.675774+00:00
+CHUNK_DONE M2-019 n=500 mean_s_per_call=1.797 wall_s=902.1 utc=2026-12-01T12:33:39.820550+00:00
+CHUNK_DONE M2-020 n=250 mean_s_per_call=1.613 wall_s=405.4 utc=2026-12-01T12:40:25.261196+00:00
+CHUNK_DONE M2-021 n=500 mean_s_per_call=1.086 wall_s=545.1 utc=2026-12-01T12:49:30.402933+00:00
+CHUNK_DONE M2-022 n=306 mean_s_per_call=1.019 wall_s=314.5 utc=2026-12-01T12:54:44.868581+00:00
+CHUNK_DONE M2-023 n=444 mean_s_per_call=1.034 wall_s=460.6 utc=2026-12-01T13:02:25.432098+00:00
+CHUNK_DONE M2-024 n=500 mean_s_per_call=1.054 wall_s=529.2 utc=2026-12-01T13:11:14.628765+00:00
+CHUNK_DONE M2-025 n=250 mean_s_per_call=1.301 wall_s=328.7 utc=2026-12-01T13:16:43.329105+00:00
+CHUNK_DONE M2-026 n=500 mean_s_per_call=1.450 wall_s=741.1 utc=2026-12-01T13:29:04.415120+00:00
+CHUNK_DONE M2-027 n=140 mean_s_per_call=1.452 wall_s=203.5 utc=2026-12-01T13:32:27.884710+00:00
+RUN_END 2026-12-01T13:32:27.884710+00:00 calls this run 6114
+LOCK_RELEASED 2026-12-01 20:32:30+0700

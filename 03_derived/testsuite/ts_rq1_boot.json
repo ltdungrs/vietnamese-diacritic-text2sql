@@ -1,0 +1,1027 @@
+{
+ "ts_ex0_ts1_calls": {
+  "value": 0,
+  "numerator": null,
+  "denominator": 47662,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "calls with EX=0 and TS=1 (M1-M4 + M1f1a, all runs)"
+ },
+ "ts_ex1_ts0_calls": {
+  "value": 3599,
+  "numerator": null,
+  "denominator": 47662,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "calls with EX=1 and TS=0 (M1-M4 + M1f1a, all runs)"
+ },
+ "ts_gap_max": {
+  "value": 0.09477756286266925,
+  "numerator": 98,
+  "denominator": 1034,
+  "cell": "M4|F1c|O0|r0",
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "max over 43 r0 cells of (EX k - TS k)/n"
+ },
+ "ts_gap_min": {
+  "value": 0.02804642166344294,
+  "numerator": 29,
+  "denominator": 1034,
+  "cell": "M3|F1c|OFULL|r0",
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "min over 43 r0 cells of (EX k - TS k)/n"
+ },
+ "ts_gap_n_cells": {
+  "value": 43,
+  "formula": "number of r0 cells (model x arm x level) in ts_flags_M1..M4 + M1f1a",
+  "numerator": null,
+  "denominator": null,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_m1_f0_o0": {
+  "value": 0.648936170212766,
+  "numerator": 671,
+  "denominator": 1034,
+  "ex_k": 750,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f0_ofull": {
+  "value": 0.5473887814313346,
+  "numerator": 566,
+  "denominator": 1034,
+  "ex_k": 643,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f0_omix25": {
+  "value": 0.5957446808510638,
+  "numerator": 616,
+  "denominator": 1034,
+  "ex_k": 687,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f0_omix50": {
+  "value": 0.5793036750483559,
+  "numerator": 599,
+  "denominator": 1034,
+  "ex_k": 673,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f0_otone": {
+  "value": 0.41295938104448743,
+  "numerator": 427,
+  "denominator": 1034,
+  "ex_k": 494,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f1a_o0": {
+  "value": 0.6286266924564797,
+  "numerator": 650,
+  "denominator": 1034,
+  "ex_k": 734,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f1a_ofull": {
+  "value": 0.562862669245648,
+  "numerator": 582,
+  "denominator": 1034,
+  "ex_k": 659,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f1b_ofull": {
+  "value": 0.5986460348162476,
+  "numerator": 619,
+  "denominator": 1034,
+  "ex_k": 698,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f1bp_ofull": {
+  "value": 0.6005802707930368,
+  "numerator": 621,
+  "denominator": 1034,
+  "ex_k": 704,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f1c_o0": {
+  "value": 0.511605415860735,
+  "numerator": 529,
+  "denominator": 1034,
+  "ex_k": 621,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f1c_ofull": {
+  "value": 0.030947775628626693,
+  "numerator": 32,
+  "denominator": 1034,
+  "ex_k": 67,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f2_o0": {
+  "value": 0.6576402321083172,
+  "numerator": 680,
+  "denominator": 1034,
+  "ex_k": 748,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m1_f2_ofull": {
+  "value": 0.5541586073500967,
+  "numerator": 573,
+  "denominator": 1034,
+  "ex_k": 648,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f0_o0": {
+  "value": 0.5715667311411993,
+  "numerator": 591,
+  "denominator": 1034,
+  "ex_k": 681,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f0_ofull": {
+  "value": 0.4584139264990329,
+  "numerator": 474,
+  "denominator": 1034,
+  "ex_k": 559,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f0_omix50": {
+  "value": 0.5019342359767892,
+  "numerator": 519,
+  "denominator": 1034,
+  "ex_k": 613,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f0_otone": {
+  "value": 0.3897485493230174,
+  "numerator": 403,
+  "denominator": 1034,
+  "ex_k": 488,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f1b_ofull": {
+  "value": 0.5222437137330754,
+  "numerator": 540,
+  "denominator": 1034,
+  "ex_k": 636,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f1bp_ofull": {
+  "value": 0.5261121856866537,
+  "numerator": 544,
+  "denominator": 1034,
+  "ex_k": 639,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f1c_o0": {
+  "value": 0.42166344294003866,
+  "numerator": 436,
+  "denominator": 1034,
+  "ex_k": 524,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f1c_ofull": {
+  "value": 0.020309477756286266,
+  "numerator": 21,
+  "denominator": 1034,
+  "ex_k": 55,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f2_o0": {
+  "value": 0.6112185686653772,
+  "numerator": 632,
+  "denominator": 1034,
+  "ex_k": 707,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m2_f2_ofull": {
+  "value": 0.4748549323017408,
+  "numerator": 491,
+  "denominator": 1034,
+  "ex_k": 577,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f0_o0": {
+  "value": 0.5077369439071566,
+  "numerator": 525,
+  "denominator": 1034,
+  "ex_k": 614,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f0_ofull": {
+  "value": 0.39748549323017407,
+  "numerator": 411,
+  "denominator": 1034,
+  "ex_k": 506,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f0_omix50": {
+  "value": 0.43617021276595747,
+  "numerator": 451,
+  "denominator": 1034,
+  "ex_k": 549,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f0_otone": {
+  "value": 0.33365570599613154,
+  "numerator": 345,
+  "denominator": 1034,
+  "ex_k": 431,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f1b_ofull": {
+  "value": 0.46518375241779497,
+  "numerator": 481,
+  "denominator": 1034,
+  "ex_k": 564,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f1bp_ofull": {
+  "value": 0.4632495164410058,
+  "numerator": 479,
+  "denominator": 1034,
+  "ex_k": 571,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f1c_o0": {
+  "value": 0.3858800773694391,
+  "numerator": 399,
+  "denominator": 1034,
+  "ex_k": 490,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f1c_ofull": {
+  "value": 0.020309477756286266,
+  "numerator": 21,
+  "denominator": 1034,
+  "ex_k": 50,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f2_o0": {
+  "value": 0.5193423597678917,
+  "numerator": 537,
+  "denominator": 1034,
+  "ex_k": 630,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m3_f2_ofull": {
+  "value": 0.4081237911025145,
+  "numerator": 422,
+  "denominator": 1034,
+  "ex_k": 515,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f0_o0": {
+  "value": 0.41005802707930367,
+  "numerator": 424,
+  "denominator": 1034,
+  "ex_k": 520,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f0_ofull": {
+  "value": 0.07833655705996131,
+  "numerator": 81,
+  "denominator": 1034,
+  "ex_k": 137,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f0_omix50": {
+  "value": 0.18665377176015474,
+  "numerator": 193,
+  "denominator": 1034,
+  "ex_k": 265,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f0_otone": {
+  "value": 0.086073500967118,
+  "numerator": 89,
+  "denominator": 1034,
+  "ex_k": 144,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f1b_ofull": {
+  "value": 0.3491295938104449,
+  "numerator": 361,
+  "denominator": 1034,
+  "ex_k": 450,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f1bp_ofull": {
+  "value": 0.3723404255319149,
+  "numerator": 385,
+  "denominator": 1034,
+  "ex_k": 478,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f1c_o0": {
+  "value": 0.3481624758220503,
+  "numerator": 360,
+  "denominator": 1034,
+  "ex_k": 458,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f1c_ofull": {
+  "value": 0.015473887814313346,
+  "numerator": 16,
+  "denominator": 1034,
+  "ex_k": 46,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f2_o0": {
+  "value": 0.42166344294003866,
+  "numerator": 436,
+  "denominator": 1034,
+  "ex_k": 532,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_m4_f2_ofull": {
+  "value": 0.09090909090909091,
+  "numerator": 94,
+  "denominator": 1034,
+  "ex_k": 144,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ],
+  "formula": "TS=1 calls / calls in cell (run r0, T1)"
+ },
+ "ts_rq1_m1_ex": {
+  "value": -0.10348162475822051,
+  "ci_lo": -0.12572533849129594,
+  "ci_hi": -0.08123791102514506,
+  "cidb_lo": -0.13840900893793043,
+  "cidb_hi": -0.06512556955640854,
+  "k_o0": 750,
+  "k_ofull": 643,
+  "n": 1034,
+  "n10": 131,
+  "n01": 24,
+  "p_exact": 4.865205287840847e-19,
+  "formula": "mean over T1 of EX(F0,OFULL,r0) - EX(F0,O0,r0); paired item bootstrap B=10000 seed 20261128 (g4p_analyze.py resampling matrix); DB-cluster bootstrap as sensitivity; exact McNemar two-sided",
+  "numerator": -107,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m1_ts": {
+  "value": -0.10154738878143134,
+  "ci_lo": -0.12572533849129594,
+  "ci_hi": -0.07833655705996131,
+  "cidb_lo": -0.13077682220736764,
+  "cidb_hi": -0.06889162008665009,
+  "k_o0": 671,
+  "k_ofull": 566,
+  "n": 1034,
+  "n10": 133,
+  "n01": 28,
+  "p_exact": 1.4437558217713244e-17,
+  "formula": "mean over T1 of TS(F0,OFULL,r0) - TS(F0,O0,r0); paired item bootstrap B=10000 seed 20261128 (g4p_analyze.py resampling matrix); DB-cluster bootstrap as sensitivity; exact McNemar two-sided",
+  "numerator": -105,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m1_ts_minus_ex": {
+  "value": 0.0019342359767891698,
+  "formula": "delta_TS - delta_EX (both OFULL - O0, F0 r0 T1)",
+  "numerator": 2,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m2_ex": {
+  "value": -0.11798839458413926,
+  "ci_lo": -0.14410058027079303,
+  "ci_hi": -0.09187620889748549,
+  "cidb_lo": -0.15139196904402427,
+  "cidb_hi": -0.086998976761794,
+  "k_o0": 681,
+  "k_ofull": 559,
+  "n": 1034,
+  "n10": 164,
+  "n01": 42,
+  "p_exact": 3.152460495199942e-18,
+  "formula": "mean over T1 of EX(F0,OFULL,r0) - EX(F0,O0,r0); paired item bootstrap B=10000 seed 20261128 (g4p_analyze.py resampling matrix); DB-cluster bootstrap as sensitivity; exact McNemar two-sided",
+  "numerator": -122,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m2_ts": {
+  "value": -0.11315280464216634,
+  "ci_lo": -0.14119922630560927,
+  "ci_hi": -0.0851063829787234,
+  "cidb_lo": -0.14213942001331106,
+  "cidb_hi": -0.08068441393350802,
+  "k_o0": 591,
+  "k_ofull": 474,
+  "n": 1034,
+  "n10": 170,
+  "n01": 53,
+  "p_exact": 1.7234363712801062e-15,
+  "formula": "mean over T1 of TS(F0,OFULL,r0) - TS(F0,O0,r0); paired item bootstrap B=10000 seed 20261128 (g4p_analyze.py resampling matrix); DB-cluster bootstrap as sensitivity; exact McNemar two-sided",
+  "numerator": -117,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m2_ts_minus_ex": {
+  "value": 0.004835589941972918,
+  "formula": "delta_TS - delta_EX (both OFULL - O0, F0 r0 T1)",
+  "numerator": 5,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m3_ex": {
+  "value": -0.10444874274661509,
+  "ci_lo": -0.13056092843326886,
+  "ci_hi": -0.07833655705996131,
+  "cidb_lo": -0.13165294389161158,
+  "cidb_hi": -0.0752211513533587,
+  "k_o0": 614,
+  "k_ofull": 506,
+  "n": 1034,
+  "n10": 157,
+  "n01": 49,
+  "p_exact": 2.201095863833506e-14,
+  "formula": "mean over T1 of EX(F0,OFULL,r0) - EX(F0,O0,r0); paired item bootstrap B=10000 seed 20261128 (g4p_analyze.py resampling matrix); DB-cluster bootstrap as sensitivity; exact McNemar two-sided",
+  "numerator": -108,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m3_ts": {
+  "value": -0.1102514506769826,
+  "ci_lo": -0.13445357833655705,
+  "ci_hi": -0.0851063829787234,
+  "cidb_lo": -0.1299540770609319,
+  "cidb_hi": -0.09044661390762845,
+  "k_o0": 525,
+  "k_ofull": 411,
+  "n": 1034,
+  "n10": 149,
+  "n01": 35,
+  "p_exact": 6.004763325070392e-18,
+  "formula": "mean over T1 of TS(F0,OFULL,r0) - TS(F0,O0,r0); paired item bootstrap B=10000 seed 20261128 (g4p_analyze.py resampling matrix); DB-cluster bootstrap as sensitivity; exact McNemar two-sided",
+  "numerator": -114,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m3_ts_minus_ex": {
+  "value": -0.005802707930367509,
+  "formula": "delta_TS - delta_EX (both OFULL - O0, F0 r0 T1)",
+  "numerator": -6,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m4_ex": {
+  "value": -0.3704061895551257,
+  "ci_lo": -0.40135396518375244,
+  "ci_hi": -0.3404255319148936,
+  "cidb_lo": -0.43218412656789473,
+  "cidb_hi": -0.3218745966006885,
+  "k_o0": 520,
+  "k_ofull": 137,
+  "n": 1034,
+  "n10": 393,
+  "n01": 10,
+  "p_exact": 2.7636573284846737e-102,
+  "formula": "mean over T1 of EX(F0,OFULL,r0) - EX(F0,O0,r0); paired item bootstrap B=10000 seed 20261128 (g4p_analyze.py resampling matrix); DB-cluster bootstrap as sensitivity; exact McNemar two-sided",
+  "numerator": -383,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m4_ts": {
+  "value": -0.3317214700193424,
+  "ci_lo": -0.3607350096711799,
+  "ci_hi": -0.3027079303675048,
+  "cidb_lo": -0.3945355191256831,
+  "cidb_hi": -0.2833333333333333,
+  "k_o0": 424,
+  "k_ofull": 81,
+  "n": 1034,
+  "n10": 349,
+  "n01": 6,
+  "p_exact": 7.386872218532588e-95,
+  "formula": "mean over T1 of TS(F0,OFULL,r0) - TS(F0,O0,r0); paired item bootstrap B=10000 seed 20261128 (g4p_analyze.py resampling matrix); DB-cluster bootstrap as sensitivity; exact McNemar two-sided",
+  "numerator": -343,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ },
+ "ts_rq1_m4_ts_minus_ex": {
+  "value": 0.03868471953578334,
+  "formula": "delta_TS - delta_EX (both OFULL - O0, F0 r0 T1)",
+  "numerator": 40,
+  "denominator": 1034,
+  "ddof": null,
+  "source_file": [
+   "03_derived/testsuite/ts_flags_M1.csv",
+   "03_derived/testsuite/ts_flags_M2.csv",
+   "03_derived/testsuite/ts_flags_M3.csv",
+   "03_derived/testsuite/ts_flags_M4.csv",
+   "03_derived/testsuite/ts_flags_M1f1a.csv",
+   "evidence/grid/g4p_manifest.csv"
+  ]
+ }
+}

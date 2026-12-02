@@ -1,0 +1,139 @@
+MODELS_SCORED ['M1', 'M2', 'M3', 'M4'] calls scored 47662
+gold_error calls (gold SQL fails to execute; scored 0): 0
+
+== EX per cell, T1 (r0; ex = DISTINCT-insensitive EX of D12(6); strict keeps DISTINCT) ==
+M1 F0   O0     r0: n=1034 EX= 750/1034 = 0.7253  strict=0.7157
+M1 F0   O0     r1: n= 200 EX= 144/200 = 0.7200  strict=0.7150
+M1 F0   O0     r2: n= 200 EX= 144/200 = 0.7200  strict=0.7150
+M1 F0   OFULL  r0: n=1034 EX= 643/1034 = 0.6219  strict=0.6103
+M1 F0   OFULL  r1: n= 200 EX= 127/200 = 0.6350  strict=0.6300
+M1 F0   OFULL  r2: n= 200 EX= 127/200 = 0.6350  strict=0.6300
+M1 F0   OMIX25 r0: n=1034 EX= 687/1034 = 0.6644  strict=0.6518
+M1 F0   OMIX50 r0: n=1034 EX= 673/1034 = 0.6509  strict=0.6373
+M1 F0   OTONE  r0: n=1034 EX= 494/1034 = 0.4778  strict=0.4768
+M1 F1a  O0     r0: n=1034 EX= 734/1034 = 0.7099  strict=0.7002
+M1 F1a  OFULL  r0: n=1034 EX= 659/1034 = 0.6373  strict=0.6257
+M1 F1b  OFULL  r0: n=1034 EX= 698/1034 = 0.6750  strict=0.6692
+M1 F1bp OFULL  r0: n=1034 EX= 704/1034 = 0.6809  strict=0.6741
+M1 F1c  O0     r0: n=1034 EX= 621/1034 = 0.6006  strict=0.5880
+M1 F1c  OFULL  r0: n=1034 EX=  67/1034 = 0.0648  strict=0.0590
+M1 F2   O0     r0: n=1034 EX= 748/1034 = 0.7234  strict=0.7070
+M1 F2   OFULL  r0: n=1034 EX= 648/1034 = 0.6267  strict=0.6199
+M2 F0   O0     r0: n=1034 EX= 681/1034 = 0.6586  strict=0.6489
+M2 F0   O0     r1: n= 200 EX= 132/200 = 0.6600  strict=0.6500
+M2 F0   O0     r2: n= 200 EX= 132/200 = 0.6600  strict=0.6500
+M2 F0   OFULL  r0: n=1034 EX= 559/1034 = 0.5406  strict=0.5300
+M2 F0   OFULL  r1: n= 200 EX= 115/200 = 0.5750  strict=0.5650
+M2 F0   OFULL  r2: n= 200 EX= 115/200 = 0.5750  strict=0.5650
+M2 F0   OMIX50 r0: n=1034 EX= 613/1034 = 0.5928  strict=0.5832
+M2 F0   OTONE  r0: n=1034 EX= 488/1034 = 0.4720  strict=0.4652
+M2 F1b  OFULL  r0: n=1034 EX= 636/1034 = 0.6151  strict=0.6054
+M2 F1bp OFULL  r0: n=1034 EX= 639/1034 = 0.6180  strict=0.6112
+M2 F1c  O0     r0: n=1034 EX= 524/1034 = 0.5068  strict=0.5000
+M2 F1c  OFULL  r0: n=1034 EX=  55/1034 = 0.0532  strict=0.0493
+M2 F2   O0     r0: n=1034 EX= 707/1034 = 0.6838  strict=0.6760
+M2 F2   OFULL  r0: n=1034 EX= 577/1034 = 0.5580  strict=0.5445
+M3 F0   O0     r0: n=1034 EX= 614/1034 = 0.5938  strict=0.5793
+M3 F0   O0     r1: n= 200 EX= 121/200 = 0.6050  strict=0.6050
+M3 F0   O0     r2: n= 200 EX= 121/200 = 0.6050  strict=0.6050
+M3 F0   OFULL  r0: n=1034 EX= 506/1034 = 0.4894  strict=0.4768
+M3 F0   OFULL  r1: n= 200 EX= 102/200 = 0.5100  strict=0.5100
+M3 F0   OFULL  r2: n= 200 EX= 102/200 = 0.5100  strict=0.5100
+M3 F0   OMIX50 r0: n=1034 EX= 549/1034 = 0.5309  strict=0.5251
+M3 F0   OTONE  r0: n=1034 EX= 431/1034 = 0.4168  strict=0.4110
+M3 F1b  OFULL  r0: n=1034 EX= 564/1034 = 0.5455  strict=0.5319
+M3 F1bp OFULL  r0: n=1034 EX= 571/1034 = 0.5522  strict=0.5397
+M3 F1c  O0     r0: n=1034 EX= 490/1034 = 0.4739  strict=0.4603
+M3 F1c  OFULL  r0: n=1034 EX=  50/1034 = 0.0484  strict=0.0455
+M3 F2   O0     r0: n=1034 EX= 630/1034 = 0.6093  strict=0.5967
+M3 F2   OFULL  r0: n=1034 EX= 515/1034 = 0.4981  strict=0.4865
+M4 F0   O0     r0: n=1034 EX= 520/1034 = 0.5029  strict=0.4942
+M4 F0   O0     r1: n= 200 EX= 109/200 = 0.5450  strict=0.5450
+M4 F0   O0     r2: n= 200 EX= 109/200 = 0.5450  strict=0.5450
+M4 F0   OFULL  r0: n=1034 EX= 137/1034 = 0.1325  strict=0.1267
+M4 F0   OFULL  r1: n= 200 EX=  25/200 = 0.1250  strict=0.1150
+M4 F0   OFULL  r2: n= 200 EX=  25/200 = 0.1250  strict=0.1150
+M4 F0   OMIX50 r0: n=1034 EX= 265/1034 = 0.2563  strict=0.2563
+M4 F0   OTONE  r0: n=1034 EX= 144/1034 = 0.1393  strict=0.1344
+M4 F1b  OFULL  r0: n=1034 EX= 450/1034 = 0.4352  strict=0.4236
+M4 F1bp OFULL  r0: n=1034 EX= 478/1034 = 0.4623  strict=0.4545
+M4 F1c  O0     r0: n=1034 EX= 458/1034 = 0.4429  strict=0.4333
+M4 F1c  OFULL  r0: n=1034 EX=  46/1034 = 0.0445  strict=0.0426
+M4 F2   O0     r0: n=1034 EX= 532/1034 = 0.5145  strict=0.5077
+M4 F2   OFULL  r0: n=1034 EX= 144/1034 = 0.1393  strict=0.1344
+
+== H1 (confirmatory): F0, OFULL vs O0, T1 n=1034, exact McNemar two-sided, Holm over 4 models ==
+M1: EX O0=0.7253 OFULL=0.6219 delta=-0.1035 (pp -10.3) 95%CI paired[-0.1257,-0.0812] DB-cluster[-0.1384,-0.0651] | discordant O0-only=131 OFULL-only=24 psi=0.1499 | p_exact=4.87e-19
+M2: EX O0=0.6586 OFULL=0.5406 delta=-0.1180 (pp -11.8) 95%CI paired[-0.1441,-0.0919] DB-cluster[-0.1514,-0.0870] | discordant O0-only=164 OFULL-only=42 psi=0.1992 | p_exact=3.15e-18
+M3: EX O0=0.5938 OFULL=0.4894 delta=-0.1044 (pp -10.4) 95%CI paired[-0.1306,-0.0783] DB-cluster[-0.1317,-0.0752] | discordant O0-only=157 OFULL-only=49 psi=0.1992 | p_exact=2.2e-14
+M4: EX O0=0.5029 OFULL=0.1325 delta=-0.3704 (pp -37.0) 95%CI paired[-0.4014,-0.3404] DB-cluster[-0.4322,-0.3219] | discordant O0-only=393 OFULL-only=10 psi=0.3897 | p_exact=2.76e-102
+H1 Holm-adjusted M1: 1.46e-18
+H1 Holm-adjusted M2: 6.3e-18
+H1 Holm-adjusted M3: 2.2e-14
+H1 Holm-adjusted M4: 1.11e-101
+
+== Noise floor: F0 repeats r0-r2 on the 200 pilot items ==
+M1 F0 O0: EX not constant over r0-r2 = 1/200 = 0.0050; dEX(run_i-run_j) {'r0-r1': '+0.0050', 'r0-r2': '+0.0050', 'r1-r2': '+0.0000'}
+M1 F0 OFULL: EX not constant over r0-r2 = 0/200 = 0.0000; dEX(run_i-run_j) {'r0-r1': '+0.0000', 'r0-r2': '+0.0000', 'r1-r2': '+0.0000'}
+M2 F0 O0: EX not constant over r0-r2 = 0/200 = 0.0000; dEX(run_i-run_j) {'r0-r1': '+0.0000', 'r0-r2': '+0.0000', 'r1-r2': '+0.0000'}
+M2 F0 OFULL: EX not constant over r0-r2 = 1/200 = 0.0050; dEX(run_i-run_j) {'r0-r1': '+0.0050', 'r0-r2': '+0.0050', 'r1-r2': '+0.0000'}
+M3 F0 O0: EX not constant over r0-r2 = 2/200 = 0.0100; dEX(run_i-run_j) {'r0-r1': '+0.0000', 'r0-r2': '+0.0000', 'r1-r2': '+0.0000'}
+M3 F0 OFULL: EX not constant over r0-r2 = 0/200 = 0.0000; dEX(run_i-run_j) {'r0-r1': '+0.0000', 'r0-r2': '+0.0000', 'r1-r2': '+0.0000'}
+M4 F0 O0: EX not constant over r0-r2 = 1/200 = 0.0050; dEX(run_i-run_j) {'r0-r1': '+0.0050', 'r0-r2': '+0.0050', 'r1-r2': '+0.0000'}
+M4 F0 OFULL: EX not constant over r0-r2 = 0/200 = 0.0000; dEX(run_i-run_j) {'r0-r1': '+0.0000', 'r0-r2': '+0.0000', 'r1-r2': '+0.0000'}
+
+== H4 (DiD, pooled over scored models): (F2-F0 @OFULL) - (F2-F0 @O0), T1 ==
+models ['M1', 'M2', 'M3', 'M4']: DiD=-0.0031 95%CI paired[-0.0162,+0.0102] DB-cluster[-0.0207,+0.0125] sign-flip p=0.6712 (B=10000)
+  M1: F2-F0 @O0=-0.0019 @OFULL=+0.0048 DiD=+0.0068; recovered share of OFULL loss = 0.047; McNemar F2 vs F0 @OFULL p=0.649
+  M2: F2-F0 @O0=+0.0251 @OFULL=+0.0174 DiD=-0.0077; recovered share of OFULL loss = 0.148; McNemar F2 vs F0 @OFULL p=0.2
+  M3: F2-F0 @O0=+0.0155 @OFULL=+0.0087 DiD=-0.0068; recovered share of OFULL loss = 0.083; McNemar F2 vs F0 @OFULL p=0.512
+  M4: F2-F0 @O0=+0.0116 @OFULL=+0.0068 DiD=-0.0048; recovered share of OFULL loss = 0.018; McNemar F2 vs F0 @OFULL p=0.53
+  NOTE: pooled over 4 of 4 models; the pre-registered pooled H4 needs all 4.
+
+== Restorer arms (D10: F1b and F1b' both confirmatory) on the items where they exist ==
+F1b / F1b' at O0 = copy of OFULL (D7 identity, D11a(2)); not generated, not tested, not counted in any Holm family
+M1 F1b: n=1034 EX=0.6750 | claim(iv) harm of strip-then-restore on intact input = EX(F1b@O0 copy) - EX(F0@O0) = -0.0503 CI[-0.0658,-0.0348] | recovery vs F0@OFULL +0.0532 | H5a F2-F1b @OFULL -0.0484 McNemar p=0.000379
+M1 F1bp: n=1034 EX=0.6809 | claim(iv) harm of strip-then-restore on intact input = EX(F1bp@O0 copy) - EX(F0@O0) = -0.0445 CI[-0.0600,-0.0290] | recovery vs F0@OFULL +0.0590 | H5a F2-F1bp @OFULL -0.0542 McNemar p=5.89e-05
+M2 F1b: n=1034 EX=0.6151 | claim(iv) harm of strip-then-restore on intact input = EX(F1b@O0 copy) - EX(F0@O0) = -0.0435 CI[-0.0619,-0.0261] | recovery vs F0@OFULL +0.0745 | H5a F2-F1b @OFULL -0.0571 McNemar p=0.000297
+M2 F1bp: n=1034 EX=0.6180 | claim(iv) harm of strip-then-restore on intact input = EX(F1bp@O0 copy) - EX(F0@O0) = -0.0406 CI[-0.0561,-0.0251] | recovery vs F0@OFULL +0.0774 | H5a F2-F1bp @OFULL -0.0600 McNemar p=0.000183
+M3 F1b: n=1034 EX=0.5455 | claim(iv) harm of strip-then-restore on intact input = EX(F1b@O0 copy) - EX(F0@O0) = -0.0484 CI[-0.0667,-0.0309] | recovery vs F0@OFULL +0.0561 | H5a F2-F1b @OFULL -0.0474 McNemar p=0.00161
+M3 F1bp: n=1034 EX=0.5522 | claim(iv) harm of strip-then-restore on intact input = EX(F1bp@O0 copy) - EX(F0@O0) = -0.0416 CI[-0.0580,-0.0261] | recovery vs F0@OFULL +0.0629 | H5a F2-F1bp @OFULL -0.0542 McNemar p=0.000305
+M4 F1b: n=1034 EX=0.4352 | claim(iv) harm of strip-then-restore on intact input = EX(F1b@O0 copy) - EX(F0@O0) = -0.0677 CI[-0.0880,-0.0474] | recovery vs F0@OFULL +0.3027 | H5a F2-F1b @OFULL -0.2959 McNemar p=3.95e-71
+M4 F1bp: n=1034 EX=0.4623 | claim(iv) harm of strip-then-restore on intact input = EX(F1bp@O0 copy) - EX(F0@O0) = -0.0406 CI[-0.0561,-0.0261] | recovery vs F0@OFULL +0.3298 | H5a F2-F1bp @OFULL -0.3230 McNemar p=8.37e-79
+
+== Orthography levels (H2 dose on M1; H3 OTONE vs OFULL) ==
+M1 F0 EX: {'O0': '0.7253', 'OTONE': '0.4778', 'OMIX25': '0.6644', 'OMIX50': '0.6509', 'OFULL': '0.6219'}
+  H3 M1: EX(OTONE)-EX(OFULL) = -0.1441 CI[-0.1712,-0.1161] McNemar p=1.91e-23 (OTONE-only 44, OFULL-only 193)
+  H2 M1: steps {'O0->OMIX25': '-0.0609', 'OMIX25->OMIX50': '-0.0135', 'OMIX50->OFULL': '-0.0290'}; monotone non-increasing: True; linear trend in omitted share (contrast weights centred 0/.25/.5/1) = -0.0514, sign-flip p=9.999e-05 [trend test: analysis choice made after D15, labelled]
+M2 F0 EX: {'O0': '0.6586', 'OTONE': '0.4720', 'OMIX50': '0.5928', 'OFULL': '0.5406'}
+  H3 M2: EX(OTONE)-EX(OFULL) = -0.0687 CI[-0.0967,-0.0406] McNemar p=1.84e-06 (OTONE-only 74, OFULL-only 145)
+M3 F0 EX: {'O0': '0.5938', 'OTONE': '0.4168', 'OMIX50': '0.5309', 'OFULL': '0.4894'}
+  H3 M3: EX(OTONE)-EX(OFULL) = -0.0725 CI[-0.0986,-0.0474] McNemar p=4.95e-08 (OTONE-only 57, OFULL-only 132)
+M4 F0 EX: {'O0': '0.5029', 'OTONE': '0.1393', 'OMIX50': '0.2563', 'OFULL': '0.1325'}
+  H3 M4: EX(OTONE)-EX(OFULL) = +0.0068 CI[-0.0135,+0.0271] McNemar p=0.573 (OTONE-only 60, OFULL-only 53)
+
+== F1c (D17, MT then SQL, English label) and H5b F2 vs F1c ==
+M1 F1c EX @O0=0.6006 @OFULL=0.0648 | F1c@O0-F0@O0=-0.1248 | F1c@OFULL-F0@OFULL=-0.5571 | H5b F2-F1c @OFULL=+0.5619 McNemar p=7.89e-164
+M2 F1c EX @O0=0.5068 @OFULL=0.0532 | F1c@O0-F0@O0=-0.1518 | F1c@OFULL-F0@OFULL=-0.4874 | H5b F2-F1c @OFULL=+0.5048 McNemar p=5.58e-152
+M3 F1c EX @O0=0.4739 @OFULL=0.0484 | F1c@O0-F0@O0=-0.1199 | F1c@OFULL-F0@OFULL=-0.4410 | H5b F2-F1c @OFULL=+0.4497 McNemar p=4.09e-132
+M4 F1c EX @O0=0.4429 @OFULL=0.0445 | F1c@O0-F0@O0=-0.0600 | F1c@OFULL-F0@OFULL=-0.0880 | H5b F2-F1c @OFULL=+0.0948 McNemar p=4.62e-19
+
+== F1a (D18-APPROVED, M1 only): same-model two-step restoration ==
+M1 F1a EX @O0=0.7099 @OFULL=0.6373 | harm on intact input EX(F1a@O0)-EX(F0@O0)=-0.0155 CI[-0.0242,-0.0068] | recovery @OFULL vs F0 +0.0155
+  H5c M1 F1b - F1a @OFULL = +0.0377 CI[+0.0145,+0.0609] McNemar p=0.00176 (F1b-only 94, F1a-only 55)
+  H5c M1 F1bp - F1a @OFULL = +0.0435 CI[+0.0213,+0.0667] McNemar p=0.000232 (F1bp-only 95, F1a-only 50)
+  H5c 2-test Holm here is DESCRIPTIVE ONLY (superseded); the confirmatory H5 family (5 tests, D10 per-restorer rule) and its Holm values are in 03_derived/analyze_extra.json: ['0.00176', '0.000465']
+  F2 - F1a @OFULL = -0.0106 McNemar p=0.45
+  F1a calls=4136 (2068 restore + 2068 SQL) sum=1.02 GPU-h
+
+== Timing (client wall s/call, all grid calls so far) ==
+M1: calls=12174 mean=1.156 median=0.921 p95=2.303 sum=3.91 GPU-h
+M2: calls=11140 mean=1.305 median=1.030 p95=2.835 sum=4.04 GPU-h
+M3: calls=11140 mean=0.758 median=0.597 p95=1.521 sum=2.35 GPU-h
+M4: calls=11140 mean=0.834 median=0.691 p95=1.715 sum=2.58 GPU-h
+TOTAL measured generation time = 12.88 GPU-h
+
+== Limitations fixed by deviations ==
+L-T2 (PREREG D19): T2 localized-value subset NOT run (no native-speaker value mapping / localized DB copies); value linking over localized values, R_val and H6 value-linking part untested; RQ2 answered on T1 only.
+F1a (PREREG D18-APPROVED): run on M1 only; flags in g4p_f1a_stdout.txt (word_drop, edit, empty) are reported, never used to exclude items.
+DONE

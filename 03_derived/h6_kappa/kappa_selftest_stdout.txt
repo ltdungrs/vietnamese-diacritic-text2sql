@@ -1,0 +1,1 @@
+SELFTEST PASS (SYNTHETIC fixtures only): fixture1 kappa=0.4000 p_o=0.70 p_e=0.50 boot95%CI[0.1408,0.6400] B_valid=10000; fixture2 kappa=1.0; fixture3 kappa=0.0000

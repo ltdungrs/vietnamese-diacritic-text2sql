@@ -1,0 +1,4 @@
+GOLD_VS_GOLD 200 / 200
+READ_ONLY_WRITE_ATTEMPT ('exception', "OperationalError('attempt to write a readonly database')")
+REMOVE_DISTINCT "SELECT  name FROM t WHERE x = 'distinct'"
+WRONG_PRED (0, 'mismatch')

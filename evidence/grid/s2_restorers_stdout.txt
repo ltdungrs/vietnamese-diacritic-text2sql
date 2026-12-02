@@ -1,0 +1,40 @@
+RUN_UTC 2026-12-01T01:29:47.384880+00:00
+python 3.11.9 torch 2.5.1+cpu torch.version.cuda None cuda_available False num_threads 4 OMP 4 MKL 4 CUDA_VISIBLE_DEVICES ''
+F1bp_FILE_SHA256 tf_model.h5 1f34e07565c85f60384eb1f7d62bb9322c05fe2d67d5e250f8ace6b2e56bef8c
+F1bp_FILE_SHA256 sentencepiece.bpe.model cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865
+F1bp_FILE_SHA256 dict.txt 4af19721ccc7a2bf2ef9fa63344377659e5b7a2652b764bc964edd8ed86827ae
+F1bp_FILE_SHA256 config.json 71f64e1074453946137c91e4d87ebee7493c1dea66a25c2d87ef230a707e2243
+F1bp_FILE_SHA256 generation_config.json 4881c9c972092992ee605617f0e4753e1c3127bb636e941f98721d5a5ef2aadf
+F1bp_FILE_SHA256 tokenizer_config.json 3dcef3c3e4b387eb2b59203b4c758a0975c7dd1991c390622dfe9ffa53d8d6f3
+TF->PT tensors 519 missing [] unexpected [] shape_mismatch []
+F1bp param_device cpu gen {'max_length': 20, 'max_new_tokens': None, 'min_length': 0, 'min_new_tokens': None, 'early_stopping': False, 'max_time': None, 'stop_strings': None, 'do_sample': False, 'num_beams': 1, 'num_beam_groups': 1, 'penalty_alpha': None, 'dola_layers': None, 'use_cache': True, 'cache_implementation': None, 'cache_config': None, 'return_legacy_cache': None, 'temperature': 1.0, 'top_k': 50, 'top_p': 1.0, 'min_p': None, 'typical_p': 1.0, 'epsilon_cutoff': 0.0, 'eta_cutoff': 0.0, 'diversity_penalty': 0.0, 'repetition_penalty': 1.0, 'encoder_repetition_penalty': 1.0, 'length_penalty': 1.0, 'no_repeat_ngram_size': 0, 'bad_words_ids': None, 'force_words_ids': None, 'renormalize_logits': False, 'constraints': None, 'forced_bos_token_id': None, 'forced_eos_token_id': 2, 'remove_invalid_values': False, 'exponential_decay_length_penalty': None, 'suppress_tokens': None, 'begin_suppress_tokens': None, 'forced_decoder_ids': None, 'sequence_bias': None, 'token_healing': False, 'guidance_scale': None, 'low_memory': None, 'watermarking_config': None, 'num_return_sequences': 1, 'output_attentions': False, 'output_hidden_states': False, 'output_scores': False, 'output_logits': None, 'return_dict_in_generate': False, 'pad_token_id': 1, 'bos_token_id': 0, 'eos_token_id': 2, 'encoder_no_repeat_ngram_size': 0, 'decoder_start_token_id': 2, 'is_assistant': False, 'num_assistant_tokens': 20, 'num_assistant_tokens_schedule': 'constant', 'assistant_confidence_threshold': 0.4, 'prompt_lookup_num_tokens': None, 'max_matching_ngram_size': None, 'generation_kwargs': {}, '_from_model_config': True, 'transformers_version': '4.46.3'}
+F1bp tokenizer BartphoTokenizer
+CARD_EXAMPLE toi dang xu ly mot bai toan them dau cho tieng Viet -> tôi đang xử lý một bài toán thêm dầu cho tiếng Việt | card says: tôi đang xử lý một bài toán thêm dấu cho tiếng Việt
+RUN_UTC 2026-12-01T01:30:34.181524+00:00
+python 3.11.9 torch 2.5.1+cpu torch.version.cuda None cuda_available False num_threads 4 OMP 4 MKL 4 CUDA_VISIBLE_DEVICES ''
+DATA_SHA256 with_original_value_dev_vi.json 91b0e02836c8c30726ebb7b6b61be46cba66a48fbf229625b84f9d4a7990633c
+DATA_SHA256 with_english_value_dev_en.json e0362e61db13bbd35297b8791f3db5a15535ef3fa2f24ffa17ad01261a9583e1
+DATA_SHA256 with_original_value_tables_vi.json 17593bba861ecc1286ab87a7090214b56d6c0f0126e4215b19f31ff092011e68
+T1_SAMPLE n 200 seed 20261128 dbs 20 quota {"battle_death": 3, "car_1": 18, "concert_singer": 9, "course_teach": 6, "cre_Doc_Template_Mgt": 16, "dog_kennels": 16, "employee_hire_evaluation": 7, "flight_2": 15, "museum_visit": 3, "network_1": 11, "orchestra": 8, "pets_1": 8, "poker_player": 8, "real_estate_properties": 1, "singer": 6, "student_transcripts_tracking": 15, "tvshow": 12, "voter_1": 3, "world_1": 23, "wta_1": 12}
+T1_SAMPLE idx_sha256 19cf5a058eb7006cbfaefdf7ece24fca0e0e499ef7b1d3efda25d9cd1d46243f
+F1b param_device cpu
+ITEMS total 1034 pilot 200 to restore 834
+resume: done 0
+progress 0 2026-12-01T01:32:18.813208+00:00
+progress 50 2026-12-01T01:33:21.802093+00:00
+progress 100 2026-12-01T01:34:23.901643+00:00
+progress 150 2026-12-01T01:35:29.006450+00:00
+progress 200 2026-12-01T01:36:25.794906+00:00
+progress 250 2026-12-01T01:37:26.046395+00:00
+progress 300 2026-12-01T01:38:27.064759+00:00
+progress 350 2026-12-01T01:39:26.637335+00:00
+progress 400 2026-12-01T01:40:28.627221+00:00
+progress 450 2026-12-01T01:41:38.310314+00:00
+progress 500 2026-12-01T01:42:49.844514+00:00
+progress 550 2026-12-01T01:43:59.555074+00:00
+progress 600 2026-12-01T01:45:00.897706+00:00
+progress 650 2026-12-01T01:46:16.124831+00:00
+progress 700 2026-12-01T01:47:25.795557+00:00
+progress 750 2026-12-01T01:48:26.935180+00:00
+progress 800 2026-12-01T01:49:43.317224+00:00
+DONE 2026-12-01T01:50:21.962691+00:00

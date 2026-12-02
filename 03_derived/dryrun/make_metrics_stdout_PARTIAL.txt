@@ -1,0 +1,13 @@
+STATUS PARTIAL | ids written 368 | planned ids missing 37
+NOTE analyze_extra.json is PARTIAL
+NOTE noise_m1_o0: taken from analyze_extra fallback (g4p_analyze.py noise block printed nothing)
+NOTE noise_m1_ofull: taken from analyze_extra fallback (g4p_analyze.py noise block printed nothing)
+NOTE noise_m2_o0: taken from analyze_extra fallback (g4p_analyze.py noise block printed nothing)
+NOTE noise_m2_ofull: taken from analyze_extra fallback (g4p_analyze.py noise block printed nothing)
+NOTE noise_m3_o0: taken from analyze_extra fallback (g4p_analyze.py noise block printed nothing)
+NOTE noise_m3_ofull: taken from analyze_extra fallback (g4p_analyze.py noise block printed nothing)
+NOTE noise_m4_o0: taken from analyze_extra fallback (g4p_analyze.py noise block printed nothing)
+NOTE noise_m4_ofull: taken from analyze_extra fallback (g4p_analyze.py noise block printed nothing)
+NOTE p0a_f1bp_*: C7 row F1bp_D7_OFULL predates the D10(ii) re-split; the re-split variant is in c7_posthoc_resplit_stdout.txt (P-Writer must say which one the prose means)
+MISSING ['ex_m1_f1a_o0', 'ex_m1_f1a_ofull', 'ex_m1_f1c_o0', 'ex_m1_f1c_ofull', 'ex_m4_f1c_o0', 'ex_m4_f1c_ofull', 'exk_m1_f1a_o0', 'exk_m1_f1a_ofull', 'exk_m1_f1c_o0', 'exk_m1_f1c_ofull', 'exk_m4_f1c_o0', 'exk_m4_f1c_ofull', 'exstrict_m1_f1a_o0', 'exstrict_m1_f1a_ofull', 'exstrict_m1_f1c_o0', 'exstrict_m1_f1c_ofull', 'exstrict_m4_f1c_o0', 'exstrict_m4_f1c_ofull', 'f1a_flag_edit_o0', 'f1a_flag_edit_ofull', 'f1a_flag_empty_o0', 'f1a_flag_empty_ofull', 'f1a_flag_worddrop_o0', 'f1a_flag_worddrop_ofull', 'f1a_m1_harm_pp', 'h5a_f1b_p_holm', 'h5a_f1bp_p_holm', 'h5b_diff_pp', 'h5b_p', 'h5b_p_holm', 'h5c_m1_f1b_diff_pp', 'h5c_m1_f1b_p', 'h5c_m1_f1b_p_holm', 'h5c_m1_f1bp_diff_pp', 'h5c_m1_f1bp_p', 'h5c_m1_f1bp_p_holm', 'h6_pooled_schema_share']
+DONE

@@ -1,0 +1,13 @@
+G4 calls=60980; D10 adds F1b' x 4 models x {O0,OFULL} x 1284 items = 10272; G4+D10 = 71252
+Note: under D7 the restorer input at O0 equals OFULL (asserted 200/200). If the O0 restorer cells reuse the OFULL generation (greedy, deterministic) for F1b and F1b', 10272 calls are saved -> 60980. This is an OPTION needing a logged deviation, not assumed.
+C6 measured mean prompt tokens (F0, OFULL, 1034 items, 4 tokenizers) = 854.5 vs round-3 assumption 554
+G4 (round 3): calls=60980 break-even=9.45 s/call | optimistic (round 3)=36.1h central (round 3)=60.6h pessimistic-cache (round 3)=112.8h pessimistic-nocache (round 3)=147.9h pessimistic-nocache, C6 prompt=168.2h(OVER)
+G4+D10: calls=71252 break-even=8.08 s/call | optimistic (round 3)=42.2h central (round 3)=70.9h pessimistic-cache (round 3)=131.8h pessimistic-nocache (round 3)=172.8h(OVER) pessimistic-nocache, C6 prompt=196.5h(OVER)
+G4+D10 dedup-O0 option: calls=60980 break-even=9.45 s/call | optimistic (round 3)=36.1h central (round 3)=60.6h pessimistic-cache (round 3)=112.8h pessimistic-nocache (round 3)=147.9h pessimistic-nocache, C6 prompt=168.2h(OVER)
+s/call optimistic (round 3) = 2.13
+s/call central (round 3) = 3.58
+s/call pessimistic-cache (round 3) = 6.66
+s/call pessimistic-nocache (round 3) = 8.73
+s/call pessimistic-nocache, C6 prompt = 9.93
+P0b pilot (M1,M4 x 200 T1 x {O0,OFULL} x {F0,F2,F1b,F1b'} + M1 k=3 at O0/F0) = 3800 calls: optimistic (round 3)=2.2h central (round 3)=3.8h pessimistic-cache (round 3)=7.0h pessimistic-nocache (round 3)=9.2h pessimistic-nocache, C6 prompt=10.5h
+CPU restorer passes for the grid input set: F1b 2568 + F1b' 2568 items; at P0a-measured mean wall F1b D7 0.894 s, F1b' D7 1.336 s -> 1.59 CPU-h (4 threads); F1c MT 2568 at 0.770 s -> 0.55 CPU-h

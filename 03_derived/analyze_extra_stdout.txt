@@ -1,0 +1,131 @@
+STATUS FINAL | run_utc 2026-12-02T00:08:21+00:00
+MODELS_SCORED ['M1', 'M2', 'M3', 'M4'] calls 47662 T1 items 1034 flag files ['evidence\\grid\\g4p_flags_M1.csv', 'evidence\\grid\\g4p_flags_M2.csv', 'evidence\\grid\\g4p_flags_M3.csv', 'evidence\\grid\\g4p_flags_M4.csv', 'evidence\\grid\\g4p_flags_M1f1a.csv']
+
+== H5 family (round 2 R.6 'Holm over 3' + D10(i) '+1 per restorer'; round 3: H5a/H5b pooled over 4 models, H5c M1-only) ==
+AMBIGUITY A-H5-1: Round 3 says H5a/H5b are 'pooled over 4 models at O0/OFULL'. It is not fixed whether this is one test per hypothesis at OFULL (F1b/F1b' at O0 are D11 copies of OFULL, so F2@O0 vs restorer@O0 compares an O0 linking arm with an OFULL-input restorer) or one test per level. Reading R1 (used): OFULL only, family = {H5a-F1b, H5a-F1bp, H5b, H5c-F1b, H5c-F1bp} = 5 tests. Reading R2: O0 and OFULL, family = 10 tests. Both printed.
+AMBIGUITY A-H5-2: The pooled test statistic is not named for H5 (H1 names exact McNemar; H4 names a GLMM, implemented in g4p_analyze.py as a sign-flip test on the per-item model-mean difference). Reading P1 (used, mirrors the H4 implementation): per-item mean over the 4 models of EX(a)-EX(b), two-sided sign-flip permutation, B=10000, seed 20261128. Reading P2: exact McNemar on discordant pairs summed over the 4 models (treats model-item pairs as independent). Both printed; no GLMM is fitted for H5 (none named).
+AMBIGUITY A-H5-3: H5c 'F1b vs F1a' level not stated; F1a has its own O0 and OFULL cells while F1b@O0 is a copy. Reading R1 uses OFULL; R2 adds O0.
+AMBIGUITY A-H5-4: Direction: all hypotheses are pre-registered two-sided (R.6); differences are reported as EX(first-named arm) - EX(second-named arm).
+h5a_f1b_ofull: EX(F2)-EX(F1b) = -0.1122 95%CI paired[-0.1291,-0.0950] DB-cluster[-0.1319,-0.0919] | P1 p=9.999e-05 P2 p=1.21e-48 | n10=285 n01=749 models=['M1', 'M2', 'M3', 'M4']
+h5a_f1bp_ofull: EX(F2)-EX(F1bp) = -0.1228 95%CI paired[-0.1407,-0.1049] DB-cluster[-0.1490,-0.1015] | P1 p=9.999e-05 P2 p=2.467e-56 | n10=281 n01=789 models=['M1', 'M2', 'M3', 'M4']
+h5b_ofull: EX(F2)-EX(F1c) = +0.4028 95%CI paired[+0.3827,+0.4224] DB-cluster[+0.3619,+0.4554] | P1 p=9.999e-05 P2 p=0 | n10=1698 n01=32 models=['M1', 'M2', 'M3', 'M4']
+h5c_f1b_ofull: EX(F1b)-EX(F1a) = +0.0377 95%CI paired[+0.0145,+0.0609] | P1 p=0.001757 P2 p=0.001757 | n10=94 n01=55 models=['M1']
+h5c_f1bp_ofull: EX(F1bp)-EX(F1a) = +0.0435 95%CI paired[+0.0213,+0.0667] | P1 p=0.0002325 P2 p=0.0002325 | n10=95 n01=50 models=['M1']
+h5a_f1b_o0: EX(F2)-EX(F1b) = +0.0650 95%CI paired[+0.0503,+0.0793] DB-cluster[+0.0477,+0.0849] | P1 p=9.999e-05 P2 p=2.255e-25 | n10=475 n01=206 models=['M1', 'M2', 'M3', 'M4'] (F2@O0 vs F1b@OFULL: restorer O0 cell = D11 copy of OFULL)
+h5a_f1bp_o0: EX(F2)-EX(F1bp) = +0.0544 95%CI paired[+0.0397,+0.0696] DB-cluster[+0.0437,+0.0674] | P1 p=9.999e-05 P2 p=1.772e-18 | n10=445 n01=220 models=['M1', 'M2', 'M3', 'M4'] (F2@O0 vs F1bp@OFULL: restorer O0 cell = D11 copy of OFULL)
+h5b_o0: EX(F2)-EX(F1c) = +0.1267 95%CI paired[+0.1059,+0.1475] DB-cluster[+0.0932,+0.1622] | P1 p=9.999e-05 P2 p=1.223e-59 | n10=800 n01=276 models=['M1', 'M2', 'M3', 'M4']
+h5c_f1b_o0: EX(F1b)-EX(F1a) = -0.0348 95%CI paired[-0.0522,-0.0174] | P1 p=0.0001571 P2 p=0.0001571 | n10=26 n01=62 models=['M1'] (F1b@OFULL vs F1a@O0: restorer O0 cell = D11 copy of OFULL)
+h5c_f1bp_o0: EX(F1bp)-EX(F1a) = -0.0290 95%CI paired[-0.0455,-0.0135] | P1 p=0.0006428 P2 p=0.0006428 | n10=22 n01=52 models=['M1'] (F1bp@OFULL vs F1a@O0: restorer O0 cell = D11 copy of OFULL)
+H5 Holm R1_OFULL_5 p_P1_signflip h5a_f1b_ofull: 0.0005
+H5 Holm R1_OFULL_5 p_P1_signflip h5a_f1bp_ofull: 0.0005
+H5 Holm R1_OFULL_5 p_P1_signflip h5b_ofull: 0.0005
+H5 Holm R1_OFULL_5 p_P1_signflip h5c_f1b_ofull: 0.001757
+H5 Holm R1_OFULL_5 p_P1_signflip h5c_f1bp_ofull: 0.0005
+H5 Holm R1_OFULL_5 p_P2_mcnemar_summed h5a_f1b_ofull: 3.63e-48
+H5 Holm R1_OFULL_5 p_P2_mcnemar_summed h5a_f1bp_ofull: 9.869e-56
+H5 Holm R1_OFULL_5 p_P2_mcnemar_summed h5b_ofull: 0
+H5 Holm R1_OFULL_5 p_P2_mcnemar_summed h5c_f1b_ofull: 0.001757
+H5 Holm R1_OFULL_5 p_P2_mcnemar_summed h5c_f1bp_ofull: 0.0004649
+H5 Holm R2_BOTH_10 p_P1_signflip h5a_f1b_ofull: 0.0009999
+H5 Holm R2_BOTH_10 p_P1_signflip h5a_f1bp_ofull: 0.0009999
+H5 Holm R2_BOTH_10 p_P1_signflip h5b_ofull: 0.0009999
+H5 Holm R2_BOTH_10 p_P1_signflip h5c_f1b_ofull: 0.001757
+H5 Holm R2_BOTH_10 p_P1_signflip h5c_f1bp_ofull: 0.0009999
+H5 Holm R2_BOTH_10 p_P1_signflip h5a_f1b_o0: 0.0009999
+H5 Holm R2_BOTH_10 p_P1_signflip h5a_f1bp_o0: 0.0009999
+H5 Holm R2_BOTH_10 p_P1_signflip h5b_o0: 0.0009999
+H5 Holm R2_BOTH_10 p_P1_signflip h5c_f1b_o0: 0.0009999
+H5 Holm R2_BOTH_10 p_P1_signflip h5c_f1bp_o0: 0.001286
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5a_f1b_ofull: 8.47e-48
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5a_f1bp_ofull: 1.974e-55
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5b_ofull: 0
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5c_f1b_ofull: 0.001757
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5c_f1bp_ofull: 0.0006974
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5a_f1b_o0: 1.353e-24
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5a_f1bp_o0: 8.862e-18
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5b_o0: 1.101e-58
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5c_f1b_o0: 0.0006286
+H5 Holm R2_BOTH_10 p_P2_mcnemar_summed h5c_f1bp_o0: 0.001286
+
+== F1a (D18): harm on intact input EX(F1a@O0) - EX(F0@O0), M1; restore flags (reported, never used to exclude) ==
+f1a_m1_harm: -0.0155 CI[-0.0242,-0.0068] McNemar p=0.0008554 (F1a-only 3, F0-only 19) [descriptive; D18 names no test]
+F1a restore flags O0: n=1034 {'worddrop': 26, 'edit': 113, 'empty': 0}
+  sensitivity (labelled, not confirmatory) EX(F1a@O0) excluding 113 flagged items = 0.7242
+F1a restore flags OFULL: n=1034 {'worddrop': 68, 'edit': 420, 'empty': 0}
+  sensitivity (labelled, not confirmatory) EX(F1a@OFULL) excluding 420 flagged items = 0.7117
+
+== Noise floor fallback: F0 r0-r2 on the items that have r1 in the manifest ==
+noise M1 O0: flips 1/200 = 0.0050; max |dEX| = 0.0050
+noise M1 OFULL: flips 0/200 = 0.0000; max |dEX| = 0.0000
+noise M2 O0: flips 0/200 = 0.0000; max |dEX| = 0.0000
+noise M2 OFULL: flips 1/200 = 0.0050; max |dEX| = 0.0050
+noise M3 O0: flips 2/200 = 0.0100; max |dEX| = 0.0000
+noise M3 OFULL: flips 0/200 = 0.0000; max |dEX| = 0.0000
+noise M4 O0: flips 1/200 = 0.0050; max |dEX| = 0.0050
+noise M4 OFULL: flips 0/200 = 0.0000; max |dEX| = 0.0000
+
+== Tokenizer fragmentation (round 1 §5.4; round 2 R.5): question tokens per level and model, ratio vs O0 ==
+AMBIGUITY A-FRAG-1: 'fragmentation ratio vs O0' is not defined as a ratio of totals or a mean of per-item ratios. Reading T (used): sum_items tok(level) / sum_items tok(O0). Reading I: mean over items of tok(level)/tok(O0). Both printed; tokens per whitespace word also printed.
+AMBIGUITY A-FRAG-2: Unit = the question string alone (round 1: 'tokens per question'), no chat template, no BOS (--no-bos / add_special_tokens=False). Level texts = s2_levels.json (D15(2) generator; O0 = NFC whitespace-collapsed question).
+AMBIGUITY A-FRAG-3: Pre-registered engine = llama.cpp llama-tokenize on the GGUF vocab (~1 s per call incl. vocab load, 20,680 calls for 4x5x1034). HF tokenizer.json of the D3 files is an alternative already on disk; it is used only if per-item token-id agreement with llama-tokenize is 100% on the checked items, and the agreement count is reported. Final numbers must come from the llama engine or carry that agreement as a declared deviation.
+ENGINE AGREEMENT M1: llama-tokenize vs HF tokenizer.json identical id sequences 5170/5170
+ENGINE AGREEMENT M2: llama-tokenize vs HF tokenizer.json identical id sequences 5170/5170
+ENGINE AGREEMENT M3: llama-tokenize vs HF tokenizer.json identical id sequences 5170/5170
+ENGINE AGREEMENT M4: llama-tokenize vs HF tokenizer.json identical id sequences 5170/5170
+FRAGMENTATION engine used for the table: llama
+frag M1 O0: tokens=21121 ratio_T=1.0000 ratio_I=1.0000 tok/word=1.1327 items=1034
+frag M1 OTONE: tokens=27404 ratio_T=1.2975 ratio_I=1.2898 tok/word=1.4696 items=1034
+frag M1 OMIX25: tokens=22503 ratio_T=1.0654 ratio_I=1.0653 tok/word=1.2068 items=1034
+frag M1 OMIX50: tokens=23861 ratio_T=1.1297 ratio_I=1.1299 tok/word=1.2796 items=1034
+frag M1 OFULL: tokens=26585 ratio_T=1.2587 ratio_I=1.2582 tok/word=1.4257 items=1034
+frag M2 O0: tokens=21121 ratio_T=1.0000 ratio_I=1.0000 tok/word=1.1327 items=1034
+frag M2 OTONE: tokens=27404 ratio_T=1.2975 ratio_I=1.2898 tok/word=1.4696 items=1034
+frag M2 OMIX25: tokens=22503 ratio_T=1.0654 ratio_I=1.0653 tok/word=1.2068 items=1034
+frag M2 OMIX50: tokens=23861 ratio_T=1.1297 ratio_I=1.1299 tok/word=1.2796 items=1034
+frag M2 OFULL: tokens=26585 ratio_T=1.2587 ratio_I=1.2582 tok/word=1.4257 items=1034
+frag M3 O0: tokens=21121 ratio_T=1.0000 ratio_I=1.0000 tok/word=1.1327 items=1034
+frag M3 OTONE: tokens=27404 ratio_T=1.2975 ratio_I=1.2898 tok/word=1.4696 items=1034
+frag M3 OMIX25: tokens=22503 ratio_T=1.0654 ratio_I=1.0653 tok/word=1.2068 items=1034
+frag M3 OMIX50: tokens=23861 ratio_T=1.1297 ratio_I=1.1299 tok/word=1.2796 items=1034
+frag M3 OFULL: tokens=26585 ratio_T=1.2587 ratio_I=1.2582 tok/word=1.4257 items=1034
+frag M4 O0: tokens=21114 ratio_T=1.0000 ratio_I=1.0000 tok/word=1.1323 items=1034
+frag M4 OTONE: tokens=26139 ratio_T=1.2380 ratio_I=1.2373 tok/word=1.4018 items=1034
+frag M4 OMIX25: tokens=21672 ratio_T=1.0264 ratio_I=1.0274 tok/word=1.1622 items=1034
+frag M4 OMIX50: tokens=22241 ratio_T=1.0534 ratio_I=1.0553 tok/word=1.1927 items=1034
+frag M4 OFULL: tokens=23470 ratio_T=1.1116 ratio_I=1.1141 tok/word=1.2586 items=1034
+
+== H6 (round 2 R.6; classes round 1 §5.4): omission-induced errors, schema vs value vs structure (sqlglot) ==
+AMBIGUITY A-H6-1: 'Omission-induced error' is not operationalised. Reading E1 (used): F0 items with EX=1 at O0 and EX=0 at OFULL (the H1 O0-only discordant items), class taken from the OFULL prediction. Reading E2: all OFULL errors vs all O0 errors (class-share shift). Both printed.
+AMBIGUITY A-H6-2: R.6 contrasts 'schema-class' with 'value/comprehension-class', but the round 1 §5.4 classes are schema / value / structure; 'comprehension' has no sqlglot class. Reported: shares of all three classes plus 'unparsable'; no class is relabelled as comprehension.
+AMBIGUITY A-H6-3: No null value or threshold is pre-registered for 'concentrated'. Reported: share of schema-class among omission-induced errors with item-bootstrap 95% CI (B=10000), per model and pooled; no verdict is printed.
+AMBIGUITY A-H6-4: Class rules need details not fixed: table set = lower-cased sqlglot Table names; column set = lower-cased unqualified Column names (aliases not resolved); literal multiset = sqlglot Literal values as text (strings case-sensitive, numbers as written); a prediction that sqlglot (read='sqlite') cannot parse, or an empty prediction, is class 'unparsable' (not one of the three).
+AMBIGUITY A-H6-5: The 200-error manual audit (two native-speaker co-authors, Cohen's kappa) is user-held. Sampling pool not fixed; this script writes a text-free list of 200 call_ids drawn with seed 20261128 from pooled E1 errors (or all if fewer).
+H6 E1 M1: n=131 schema=112 value=5 structure=14 unparsable=0 | E2 O0 errors {'schema': 221, 'value': 30, 'structure': 33} OFULL errors {'schema': 318, 'structure': 38, 'value': 35}
+  repaired by F2@OFULL (F0@OFULL error class): {'schema': 37, 'structure': 3, 'value': 1}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1b@OFULL (F0@OFULL error class): {'schema': 98, 'structure': 16, 'value': 6}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1bp@OFULL (F0@OFULL error class): {'schema': 104, 'structure': 11, 'value': 6}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1c@OFULL (F0@OFULL error class): {'schema': 7, 'structure': 1}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+H6 E1 M2: n=164 schema=136 value=8 structure=16 unparsable=4 | E2 O0 errors {'schema': 287, 'structure': 37, 'value': 24, 'unparsable': 5} OFULL errors {'schema': 401, 'structure': 41, 'value': 28, 'unparsable': 5}
+  repaired by F2@OFULL (F0@OFULL error class): {'schema': 86, 'structure': 5, 'unparsable': 2, 'value': 4}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1b@OFULL (F0@OFULL error class): {'schema': 119, 'value': 9, 'structure': 14, 'unparsable': 3}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1bp@OFULL (F0@OFULL error class): {'schema': 121, 'structure': 15, 'value': 8, 'unparsable': 4}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1c@OFULL (F0@OFULL error class): {'schema': 4}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+H6 E1 M3: n=157 schema=123 value=10 structure=21 unparsable=3 | E2 O0 errors {'schema': 318, 'structure': 65, 'value': 34, 'unparsable': 3} OFULL errors {'schema': 420, 'value': 36, 'structure': 65, 'unparsable': 7}
+  repaired by F2@OFULL (F0@OFULL error class): {'schema': 64, 'structure': 9, 'value': 4, 'unparsable': 2}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1b@OFULL (F0@OFULL error class): {'schema': 98, 'value': 11, 'structure': 20, 'unparsable': 3}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1bp@OFULL (F0@OFULL error class): {'schema': 110, 'value': 11, 'structure': 17, 'unparsable': 2}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1c@OFULL (F0@OFULL error class): {'schema': 6}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+H6 E1 M4: n=393 schema=369 value=10 structure=12 unparsable=2 | E2 O0 errors {'schema': 425, 'structure': 57, 'value': 32} OFULL errors {'schema': 860, 'structure': 15, 'unparsable': 4, 'value': 18}
+  repaired by F2@OFULL (F0@OFULL error class): {'schema': 45, 'value': 2, 'structure': 2}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1b@OFULL (F0@OFULL error class): {'schema': 307, 'structure': 9, 'unparsable': 2, 'value': 8}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1bp@OFULL (F0@OFULL error class): {'schema': 337, 'unparsable': 2, 'value': 10, 'structure': 8}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+  repaired by F1c@OFULL (F0@OFULL error class): {'schema': 14}  [C2 prediction: question-side vs linking-side arms differ; descriptive]
+H6 pooled E1 over ['M1', 'M2', 'M3', 'M4']: schema share = 740/845 = 0.8757 item-bootstrap 95%CI[0.8499,0.9005] (no verdict, A-H6-3)
+H6 manual-audit sample written: 03_derived\h6_manual_audit_sample.csv 200 rows (annotation is user-held)
+
+== Test-suite accuracy (round 1 §5.4, round 2 R.5): NOT computed (pending user decision) ==
+Needs: (1) the distilled test-suite databases of taoyds/test-suite-sql-eval (Google Drive 'testsuitedatabases', a download, not on disk); (2) running exec_eval.py's multi-DB comparison (plug_value=False, keep_distinct=False as D12(6)) per call over the extracted SQL already in gen_text, CPU only; (3) a new dated deviation fixing how gold_error/timeout per test DB is counted. Round 3 (DKE comparison) also asks for the RQ1 drop under both evaluators. If dropped, it must be declared as a deviation before Results are written.
+
+WROTE 03_derived\analyze_extra.json
+DONE
+WALL_CLOCK_S 37.95 (date +%s.%N around the run; interpreter D:\f16_tools\venv_prompts python, sqlglot 30.36.0; ended 2026-12-02 07:08:59 +0700)

@@ -1,0 +1,6 @@
+G4 round 3 (F1b only, no reuse) = 60980 -> matches recost_r3 60980
+G4+D10, no reuse: calls=71252 break-even=8.08 s/call
+G4'+D10 with O0-reuse (D11 choice): calls=60980 break-even=9.45 s/call
+G3' = G4' + F1a on M2-M4: calls=76388 break-even=7.54 s/call (round 3: 76388, 7.54)
+P0b pilot under D11: M1,M4 x 200 x [F0,F2 x {O0,OFULL} + F1b,F1b' x OFULL] + M1 k=3 O0/F0 = 3000; + reuse-verification M1 x F1b x O0 x 200 = 200; total 3200
+G2+/G1+ (exploratory expansions): every extra restorer cell they contain collapses under reuse and F1b' M1-only cells are subsumed by the all-model F1b' arm, so their call counts can only fall vs round 3 (101416, 123244) when F1b at OFULL is the shared generation; keeping the round-3 thresholds 5.68 / 4.67 s/call is therefore conservative.

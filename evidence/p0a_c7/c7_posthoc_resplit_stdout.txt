@@ -1,0 +1,13 @@
+POSTHOC F1b' card OFULL, re-split              realign=False tone_equiv=False Q_rel=32/200 R_rel=0.9280 R_sent=146/200 wordcount_mismatch=16
+POSTHOC F1b' card OFULL, re-split              realign=False tone_equiv=True  Q_rel=32/200 R_rel=0.9280 R_sent=146/200 wordcount_mismatch=16
+POSTHOC F1b' card OFULL, re-split              realign=True  tone_equiv=False Q_rel=31/200 R_rel=0.9653 R_sent=146/200 wordcount_mismatch=16
+POSTHOC F1b' card OFULL, re-split              realign=True  tone_equiv=True  Q_rel=31/200 R_rel=0.9653 R_sent=146/200 wordcount_mismatch=16
+POSTHOC F1b' D7 OFULL, re-split + re-case      realign=False tone_equiv=False Q_rel=40/200 R_rel=0.9106 R_sent=141/200 wordcount_mismatch=22
+POSTHOC F1b' D7 OFULL, re-split + re-case      realign=False tone_equiv=True  Q_rel=40/200 R_rel=0.9106 R_sent=141/200 wordcount_mismatch=22
+POSTHOC F1b' D7 OFULL, re-split + re-case      realign=True  tone_equiv=False Q_rel=40/200 R_rel=0.9462 R_sent=141/200 wordcount_mismatch=22
+POSTHOC F1b' D7 OFULL, re-split + re-case      realign=True  tone_equiv=True  Q_rel=40/200 R_rel=0.9462 R_sent=141/200 wordcount_mismatch=22
+POSTHOC F1b  D7 OFULL (reference, unchanged)   realign=False tone_equiv=False Q_rel=60/200 R_rel=0.9358 R_sent=98/200 wordcount_mismatch=0
+POSTHOC F1b  D7 OFULL (reference, unchanged)   realign=False tone_equiv=True  Q_rel=50/200 R_rel=0.9470 R_sent=98/200 wordcount_mismatch=0
+POSTHOC F1b  D7 OFULL (reference, unchanged)   realign=True  tone_equiv=False Q_rel=60/200 R_rel=0.9358 R_sent=98/200 wordcount_mismatch=0
+POSTHOC F1b  D7 OFULL (reference, unchanged)   realign=True  tone_equiv=True  Q_rel=50/200 R_rel=0.9470 R_sent=98/200 wordcount_mismatch=0
+F1b' card OFULL items still SHORTER than input after re-split (dropped words): 16 / 200

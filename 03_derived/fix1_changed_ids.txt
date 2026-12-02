@@ -1,0 +1,8 @@
+metrics.json formatted-value changes, HEAD -> working tree (S2 r2 fix 1, double rounding): 7 changed; added []; removed []
+ex_m4_f1c_ofull: 4.5 -> 4.4
+ex_m4_f2_o0: 51.4 -> 51.5
+h3_m3_delta_pp: -7.2 -> -7.3
+h4_cidb_hi: +1.2 -> +1.3
+h4_m3_gain_o0_pp: +1.6 -> +1.5
+rest_m1_f1bp_harm_pp: -4.5 -> -4.4
+rest_m2_f1b_harm_pp: -4.3 -> -4.4

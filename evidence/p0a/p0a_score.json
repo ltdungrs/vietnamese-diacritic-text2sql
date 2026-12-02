@@ -1,0 +1,43 @@
+{
+ "res": {
+  "O0": {
+   "R_sent": 0.735,
+   "R_rel": 0.9774305555555556,
+   "R_rel_casefold": 0.9774305555555556,
+   "Q_rel_items": 21,
+   "Q_rel": 0.105,
+   "Q_rel_casefold_items": 21,
+   "Q_rel_casefold": 0.105,
+   "rel_tokens": 1152,
+   "misaligned_items": 0,
+   "wrong_rel_tokens_by_source": {
+    "quote": 0,
+    "literal": 0,
+    "gloss": 26
+   }
+  },
+  "OFULL": {
+   "R_sent": 0.335,
+   "R_rel": 0.921875,
+   "R_rel_casefold": 0.921875,
+   "Q_rel_items": 68,
+   "Q_rel": 0.34,
+   "Q_rel_casefold_items": 68,
+   "Q_rel_casefold": 0.34,
+   "rel_tokens": 1152,
+   "misaligned_items": 0,
+   "wrong_rel_tokens_by_source": {
+    "quote": 13,
+    "literal": 0,
+    "gloss": 77
+   }
+  }
+ },
+ "C1": true,
+ "R_HIGH_OFULL": false,
+ "chrF": {
+  "O0": 49.507539662367066,
+  "OFULL": 14.84028022158881
+ },
+ "K4_holds": false
+}
