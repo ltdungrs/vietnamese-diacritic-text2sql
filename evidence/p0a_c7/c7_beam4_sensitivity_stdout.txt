@@ -1,0 +1,40 @@
+RUN_UTC 2026-12-02T09:48:36.564750+00:00
+python 3.11.9 torch 2.5.1+cpu torch.version.cuda None cuda_available False num_threads 4 OMP 4 MKL 4 CUDA_VISIBLE_DEVICES ''
+FREE_RAM_GB start 13.68
+F1bp_FILE_SHA256 tf_model.h5 1f34e07565c85f60384eb1f7d62bb9322c05fe2d67d5e250f8ace6b2e56bef8c
+F1bp_FILE_SHA256 sentencepiece.bpe.model cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865
+F1bp_FILE_SHA256 dict.txt 4af19721ccc7a2bf2ef9fa63344377659e5b7a2652b764bc964edd8ed86827ae
+F1bp_FILE_SHA256 config.json 71f64e1074453946137c91e4d87ebee7493c1dea66a25c2d87ef230a707e2243
+F1bp_FILE_SHA256 generation_config.json 4881c9c972092992ee605617f0e4753e1c3127bb636e941f98721d5a5ef2aadf
+F1bp_FILE_SHA256 tokenizer_config.json 3dcef3c3e4b387eb2b59203b4c758a0975c7dd1991c390622dfe9ffa53d8d6f3
+TF->PT tensors 519 missing [] unexpected [] shape_mismatch []
+F1bp param_device cpu gen {'max_length': 20, 'max_new_tokens': None, 'min_length': 0, 'min_new_tokens': None, 'early_stopping': False, 'max_time': None, 'stop_strings': None, 'do_sample': False, 'num_beams': 1, 'num_beam_groups': 1, 'penalty_alpha': None, 'dola_layers': None, 'use_cache': True, 'cache_implementation': None, 'cache_config': None, 'return_legacy_cache': None, 'temperature': 1.0, 'top_k': 50, 'top_p': 1.0, 'min_p': None, 'typical_p': 1.0, 'epsilon_cutoff': 0.0, 'eta_cutoff': 0.0, 'diversity_penalty': 0.0, 'repetition_penalty': 1.0, 'encoder_repetition_penalty': 1.0, 'length_penalty': 1.0, 'no_repeat_ngram_size': 0, 'bad_words_ids': None, 'force_words_ids': None, 'renormalize_logits': False, 'constraints': None, 'forced_bos_token_id': None, 'forced_eos_token_id': 2, 'remove_invalid_values': False, 'exponential_decay_length_penalty': None, 'suppress_tokens': None, 'begin_suppress_tokens': None, 'forced_decoder_ids': None, 'sequence_bias': None, 'token_healing': False, 'guidance_scale': None, 'low_memory': None, 'watermarking_config': None, 'num_return_sequences': 1, 'output_attentions': False, 'output_hidden_states': False, 'output_scores': False, 'output_logits': None, 'return_dict_in_generate': False, 'pad_token_id': 1, 'bos_token_id': 0, 'eos_token_id': 2, 'encoder_no_repeat_ngram_size': 0, 'decoder_start_token_id': 2, 'is_assistant': False, 'num_assistant_tokens': 20, 'num_assistant_tokens_schedule': 'constant', 'assistant_confidence_threshold': 0.4, 'prompt_lookup_num_tokens': None, 'max_matching_ngram_size': None, 'generation_kwargs': {}, '_from_model_config': True, 'transformers_version': '4.46.3'}
+F1bp tokenizer BartphoTokenizer
+FREE_RAM_GB after model load 9.66
+CARD_EXAMPLE greedy (existing output, c7_run_restorers_stdout.txt, not regenerated): CARD_EXAMPLE toi dang xu ly mot bai toan them dau cho tieng Viet -> tôi đang xử lý một bài toán thêm dầu cho tiếng Việt | card says: tôi đang xử lý một bài toán thêm dấu cho tiếng Việt
+CARD_EXAMPLE num_beams=4 toi dang xu ly mot bai toan them dau cho tieng Viet -> tôi đang xử lý một bài toán thêm dầu cho tiếng Việt | contains 'dấu'=False | contains 'dầu'=True | exact_card_match=False
+ITEMS_LOG_C7 (greedy source, read-only) sha256 ccc416381354a9295fbbdfbf3484182d2ddd7279c50ed040a0a73b9687c0a21d
+GREEDY_CROSSCHECK (must equal c7_posthoc_resplit_stdout 'F1b\' D7 OFULL, re-split + re-case' realign=False): {'n': 200, 'R_sent': 0.705, 'sent': 141, 'R_rel': 0.9105902777777778, 'rel_ok': 1049, 'rel_tot': 1152, 'Q': 40, 'Q_rel': 0.2, 'wordcount_mismatch': 22}
+progress 0 2026-12-02T09:50:54.813203+00:00 free_gb 9.4
+progress 25 2026-12-02T09:51:30.856013+00:00 free_gb 8.91
+progress 50 2026-12-02T09:52:10.254171+00:00 free_gb 8.46
+progress 75 2026-12-02T09:52:46.027277+00:00 free_gb 7.65
+progress 100 2026-12-02T09:53:19.859625+00:00 free_gb 7.97
+progress 125 2026-12-02T09:54:02.214669+00:00 free_gb 7.54
+progress 150 2026-12-02T09:54:43.111357+00:00 free_gb 7.25
+progress 175 2026-12-02T09:55:21.691319+00:00 free_gb 7.25
+BEAM4_WALL_TOTAL_S 309.2
+ITEMS_LOG_BEAM4 (gitignored text) D:\CODE\odoo-ltdungrs\specs_learning\f16_text_to_sql_q2\evidence\p0a\items_text\p0a_c7_beam4_items.jsonl sha256 2b575fb43857c92c6c0774d82ebe4fd0b6bafc9e37fe2e4634afc7d62f253d72
+RESULT greedy__positional_confirmatory               n=200 R_sent=0.7050 (141/200) R_rel=0.9106 (1049/1152) Q_rel=0.2000 (40/200) wordcount_mismatch=22
+RESULT greedy__difflib_realign_sensitivity           n=200 R_sent=0.7050 (141/200) R_rel=0.9462 (1090/1152) Q_rel=0.2000 (40/200) wordcount_mismatch=22
+RESULT beam4__positional_confirmatory                n=200 R_sent=0.7100 (142/200) R_rel=0.9123 (1051/1152) Q_rel=0.1950 (39/200) wordcount_mismatch=22
+RESULT beam4__difflib_realign_sensitivity            n=200 R_sent=0.7100 (142/200) R_rel=0.9479 (1092/1152) Q_rel=0.1950 (39/200) wordcount_mismatch=22
+WORD_DROP items (re-split output shorter than input): {'greedy': 22, 'beam4': 22}
+IDENTICAL final text greedy vs beam4: 198 / 200
+Q_DISCORDANT {'wrong_greedy_only': 1, 'wrong_beam4_only': 0, 'wrong_both': 39} SENT_DISCORDANT {'ok_greedy_only': 0, 'ok_beam4_only': 1, 'ok_both': 141}
+RECASE F1bp_D7_OFULL_beam4 {'none': 191, 'char': 9}
+TIME beam4 wall_ms mean=1544.4 median=1453.7 p95=2407.6 | greedy mean=1335.6
+ITEM_FLAGS (text-free) D:\CODE\odoo-ltdungrs\specs_learning\f16_text_to_sql_q2\evidence\p0a_c7\c7_beam4_item_flags.csv sha256 bd7629f72c4c8243e876a17f7c330342303896f74cbe58e7799ce05c5545c30e
+SUMMARY_JSON D:\CODE\odoo-ltdungrs\specs_learning\f16_text_to_sql_q2\evidence\p0a_c7\c7_beam4_summary.json sha256 fffefded9faefb7489b735b5f0ba95393b3704387c54d4d9e6b4ba525760b377
+FREE_RAM_GB end 6.82
+DONE 2026-12-02T09:56:04.352459+00:00

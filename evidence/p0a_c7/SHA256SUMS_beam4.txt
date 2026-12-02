@@ -1,0 +1,7 @@
+# F16 D10(iv) beam-4 sensitivity 2026-12-02; sha256 of LF bytes; last entry is gitignored (local text, not committed)
+694491f204d45e3aff5adbba676526154cb81a209ebf90da514de1603be6764a *c7_beam4_sensitivity.py
+4e359df2c3ede73debf6ff2eb8afd190a6fbc6c0e779b12cb4b5beaacb6274ae *c7_beam4_sensitivity_stdout.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 *c7_beam4_sensitivity_stderr.txt
+bd7629f72c4c8243e876a17f7c330342303896f74cbe58e7799ce05c5545c30e *c7_beam4_item_flags.csv
+fffefded9faefb7489b735b5f0ba95393b3704387c54d4d9e6b4ba525760b377 *c7_beam4_summary.json
+2b575fb43857c92c6c0774d82ebe4fd0b6bafc9e37fe2e4634afc7d62f253d72 *../p0a/items_text/p0a_c7_beam4_items.jsonl

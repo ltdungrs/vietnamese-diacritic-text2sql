@@ -1,0 +1,9 @@
+H6 CLASSIFIER VALIDATION (single human rater vs automatic sqlglot class; NOT inter-rater reliability)
+n=200 cohen_kappa=0.7111 raw_agreement=90.5% p_e=0.6712 item-boot95%CI[0.5820,0.8221] (B=10000, valid 10000)
+confusion matrix (rows = user_class, cols = auto_class):
+                    schema       value   structure  unparsable   total
+  schema               154           0           0           0     154
+  value                  8           5           0           0      13
+  structure              7           3          19           0      29
+  unparsable             1           0           0           3       4
+  total                170           8          19           3     200

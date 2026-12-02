@@ -1,22 +1,29 @@
+CHECK Dung Le Trung              dunglt25ms23335@fpt.edu.vn       0009-0001-4897-829X OK
+CHECK Dat Lam Quoc               lamquocdat@gmail.com             0009-0004-5432-9343 OK
+CHECK Truong Nguyen Xuan         truongnx25ms23320@fpt.edu.vn     0009-0004-0779-3610 OK
+CHECK Quang Le Nhut Thanh        quang25ms23318@fpt.edu.vn        0009-0000-2356-7753 OK
+CHECK Trung Lam Van              lvtrung1080890@gmail.com         0009-0004-7231-9704 OK
+CHECK Loi Truong Nguyen Thang    truongthangloi2003@gmail.com     0009-0002-9967-1340 OK
+TITLE_PAGE pages=2 authors=6 checked=RESEARCH_AUTHORS.md+ORCID-checksum
 {
- "abstract_words": 239,
+ "abstract_words": 229,
  "keywords_items": 5,
  "keywords_words": 5,
- "body_words_total": 5975,
- "body_words_incl_meta_insertions": 6048,
+ "body_words_total": 6106,
+ "body_words_incl_meta_insertions": 6179,
  "per_section": {
-  "01_introduction": 748,
-  "02_related_work": 556,
-  "03_testbeds": 374,
+  "01_introduction": 745,
+  "02_related_work": 659,
+  "03_testbeds": 406,
   "04_perturbation_and_dfl": 588,
   "05_setup": 649,
-  "06_results_rq1": 898,
-  "07_results_rq2": 897,
-  "08_discussion": 636,
-  "09_threats_to_validity": 445,
-  "10_conclusion": 184
+  "06_results_rq1": 900,
+  "07_results_rq2": 884,
+  "08_discussion": 639,
+  "09_threats_to_validity": 447,
+  "10_conclusion": 189
  },
- "pages": 21,
+ "pages": 22,
  "floats": [
   "fig:ex_by_arm",
   "fig:ex_by_level",
@@ -26,8 +33,8 @@
   "tab:repair"
  ],
  "n_floats": 6,
- "cited_keys": 32,
- "bib_entries": 32
+ "cited_keys": 36,
+ "bib_entries": 36
 }
 MODE final
 PENDING 0

@@ -1,0 +1,71 @@
+{
+ "note": "PREREG D10(iv) pre-declared restoration-metric sensitivity; greedy stays confirmatory; not a SQL arm",
+ "procedure": "D7 strip->lower->restore->NFC -> D10(ii) re-split -> re-case; input OFULL; max_new_tokens 256; CPU 4 threads",
+ "O0": "not run separately: D7 strips the input first and strip_full(O0)==OFULL asserted 200/200, so D7(O0) input is byte-identical to D7(OFULL)",
+ "metrics": {
+  "greedy__positional_confirmatory": {
+   "n": 200,
+   "R_sent": 0.705,
+   "sent": 141,
+   "R_rel": 0.9105902777777778,
+   "rel_ok": 1049,
+   "rel_tot": 1152,
+   "Q": 40,
+   "Q_rel": 0.2,
+   "wordcount_mismatch": 22
+  },
+  "greedy__difflib_realign_sensitivity": {
+   "n": 200,
+   "R_sent": 0.705,
+   "sent": 141,
+   "R_rel": 0.9461805555555556,
+   "rel_ok": 1090,
+   "rel_tot": 1152,
+   "Q": 40,
+   "Q_rel": 0.2,
+   "wordcount_mismatch": 22
+  },
+  "beam4__positional_confirmatory": {
+   "n": 200,
+   "R_sent": 0.71,
+   "sent": 142,
+   "R_rel": 0.9123263888888888,
+   "rel_ok": 1051,
+   "rel_tot": 1152,
+   "Q": 39,
+   "Q_rel": 0.195,
+   "wordcount_mismatch": 22
+  },
+  "beam4__difflib_realign_sensitivity": {
+   "n": 200,
+   "R_sent": 0.71,
+   "sent": 142,
+   "R_rel": 0.9479166666666666,
+   "rel_ok": 1092,
+   "rel_tot": 1152,
+   "Q": 39,
+   "Q_rel": 0.195,
+   "wordcount_mismatch": 22
+  }
+ },
+ "word_drop_items_D10iii": {
+  "greedy": 22,
+  "beam4": 22
+ },
+ "identical_final_text_items": 198,
+ "Q_discordant": {
+  "wrong_greedy_only": 1,
+  "wrong_beam4_only": 0,
+  "wrong_both": 39
+ },
+ "sent_discordant": {
+  "ok_greedy_only": 0,
+  "ok_beam4_only": 1,
+  "ok_both": 141
+ },
+ "time_wall_ms": {
+  "beam4_mean": 1544.36405,
+  "beam4_median": 1453.6599999999999,
+  "greedy_mean": 1335.6381
+ }
+}

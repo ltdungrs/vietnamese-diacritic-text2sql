@@ -1,0 +1,7 @@
+file=private/annotation_user_le_trung_dung.csv columns=['call_id', 'user_class', 'user_note', None]
+rows=200 unique_call_ids=200
+call_ids == sample_200_call_ids.txt (order): True ; == private/annotation_user.csv (order): True
+annotation_user.csv sha256 == committed annotation_user.csv.sha256 (blind file untouched): True
+user_class exact-valid=200 blank=0 case/space-variant=0 other-invalid=0
+class counts (exact): schema=154, value=13, structure=29, unparsable=4
+RESULT PASS

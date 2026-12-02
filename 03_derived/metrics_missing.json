@@ -1,13 +1,9 @@
 {
  "missing": [],
- "pending_human": {
-  "h6_classifier_agreement_kappa": "PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels 03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02",
-  "h6_classifier_agreement_kappa_ci_hi": "PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels 03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02",
-  "h6_classifier_agreement_kappa_ci_lo": "PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels 03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02",
-  "h6_classifier_agreement_pct": "PENDING-HUMAN (PREREG D24): validation of the H6 automatic classifier, NOT inter-rater reliability; the user (sole rater) labels 03_derived/h6_kappa/private/annotation_user.csv (gitignored) blind to the automatic class; 03_derived/h6_kappa/kappa_compute.py computes Cohen's kappa (user vs automatic sqlglot class), item-bootstrap CI, raw agreement and confusion matrix; no labels exist on 2026-12-02"
- },
+ "pending_human": {},
  "deferred": {},
  "notes": [
+  "h6 classifier validation from private/annotation_user_le_trung_dung.csv",
   "p0a_f1bp_*: C7 row F1bp_D7_OFULL predates the D10(ii) re-split; the re-split variant is in c7_posthoc_resplit_stdout.txt (P-Writer must say which one the prose means)"
  ]
 }

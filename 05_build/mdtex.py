@@ -43,7 +43,7 @@ def inline(s, C):
             v = str(C.num[k])
             sm = re.match(r'^([-+<])(\d[\d.,]*)$', v)
             if sm:  # S2 r2 fix 6: math sign glued to the number (no line break between sign and digits), as in the tables
-                return stash({'-': '$-$', '+': '$+$', '<': '$<$'}[sm.group(1)] + r'\nobreak{}' + sm.group(2))
+                return stash({'-': '$-$' + r'\nobreak{}', '+': '$+$' + r'\nobreak{}', '<': '$<$~'}[sm.group(1)] + sm.group(2))  # review 2026-12-02: 'p < 0.001' spaced
             return stash(re.sub(r'(?<!\\)_', r'\\_', v))
         if C.draft: C.pending.add('m:' + k); return stash(r'\fbox{\scriptsize m:%s}' % tex_escape(k))
         C.errors.append('unresolved number token ' + k); return stash('??' + k + '??')
@@ -143,7 +143,7 @@ def plain(md, num=None, meta=None, keep_meta=True):
     num = num or {}
     md = '\n'.join(l for l in md.split('\n') if not l.strip().startswith('<!--') and not re.match(r'^\s*@ref\((tab|fig):[a-z0-9_]+\)\s*$', l))
     md = re.sub(r'\$([^$]+)\$', lambda m: m.group(1).replace('\\', ''), md)
-    s = re.sub(r'\{\{m:([A-Za-z0-9_]+)\}\}', lambda m: str(num.get(m.group(1), '[m:%s]' % m.group(1))).replace('$-$', '-').replace('\\_', '_'), md)
+    s = re.sub(r'\{\{m:([A-Za-z0-9_]+)\}\}', lambda m: re.sub(r'^<(?=\d)', '< ', str(num.get(m.group(1), '[m:%s]' % m.group(1)))).replace('$-$', '-').replace('\\_', '_'), md)
     if keep_meta and meta is not None:
         s = re.sub(r'\{\{meta:([A-Za-z0-9_]+)\}\}', lambda m: str(meta_get(meta, m.group(1))), s)
     else:

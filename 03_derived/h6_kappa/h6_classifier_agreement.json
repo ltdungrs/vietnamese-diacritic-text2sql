@@ -1,0 +1,39 @@
+{
+ "h6_classifier_agreement_kappa": 0.7110925264198283,
+ "h6_classifier_agreement_kappa_ci_lo": 0.5820120469890021,
+ "h6_classifier_agreement_kappa_ci_hi": 0.8221324618084315,
+ "h6_classifier_agreement_pct": 90.5,
+ "n": 200,
+ "p_e": 0.671175,
+ "bootstrap_B": 10000,
+ "bootstrap_valid": 10000,
+ "seed": 20261128,
+ "confusion_rows_user_cols_auto": {
+  "schema": {
+   "schema": 154,
+   "value": 0,
+   "structure": 0,
+   "unparsable": 0
+  },
+  "value": {
+   "schema": 8,
+   "value": 5,
+   "structure": 0,
+   "unparsable": 0
+  },
+  "structure": {
+   "schema": 7,
+   "value": 3,
+   "structure": 19,
+   "unparsable": 0
+  },
+  "unparsable": {
+   "schema": 1,
+   "value": 0,
+   "structure": 0,
+   "unparsable": 3
+  }
+ },
+ "source_labels": "private/annotation_user_le_trung_dung.csv",
+ "note": "validation of the H6 automatic classifier against one human rater (PREREG D24); not inter-rater reliability"
+}

@@ -576,6 +576,99 @@ def add_abs():
                 None if PROV[i]["numerator"] is None else abs(PROV[i]["numerator"]), PROV[i]["denominator"])
 
 
+def parse_h6_validation(p):
+    # PREREG D24: single-rater validation of the H6 automatic classifier (user labels vs hidden sqlglot class), NOT inter-rater reliability.
+    # Source: 03_derived/h6_kappa/h6_classifier_agreement.json written by h6_kappa/kappa_compute.py from the user's label file
+    # (private/, gitignored; its name is recorded in the json as source_labels). Shares are exact ratios of integer counts.
+    if not os.path.exists(p):
+        NOTES.append(f"h6 classifier validation json missing: {rel(p)} (PENDING-HUMAN)")
+        return
+    X = json.load(open(p, encoding="utf-8"))
+    src = rel(p)
+    cm = X["confusion_rows_user_cols_auto"]
+    C4 = ("schema", "value", "structure", "unparsable")
+    n = sum(cm[u][a] for u in C4 for a in C4)
+    agree = sum(cm[c][c] for c in C4)
+    assert n == X["n"] == 200 and abs(100 * agree / n - X["h6_classifier_agreement_pct"]) < 1e-9
+    f2 = lambda x: f"{x:.2f}"
+    put("h6_classifier_agreement_kappa", f2(X["h6_classifier_agreement_kappa"]), X["h6_classifier_agreement_kappa"], src + "#h6_classifier_agreement_kappa",
+        "unweighted Cohen kappa, user_class vs auto_class (PREREG D24)", None, n)
+    for b in ("lo", "hi"):
+        k = f"h6_classifier_agreement_kappa_ci_{b}"
+        put(k, f2(X[k]), X[k], src + "#" + k, f"item bootstrap 95% CI {b}, B={X['bootstrap_B']}, seed {X['seed']}")
+    put("h6_classifier_agreement_pct", pct(agree / n), agree / n, src + "#confusion_rows_user_cols_auto", "diagonal / n", agree, n)
+    put("h6_classifier_agreement_n", str(n), n, src + "#n", "labelled errors (A-H6-5 sample)")
+    user_s = sum(cm["schema"][a] for a in C4)
+    auto_s = sum(cm[u]["schema"] for u in C4)
+    both_s = cm["schema"]["schema"]
+    put("h6_val_user_schema_n", str(user_s), user_s, src, "rows the user labelled schema")
+    put("h6_val_auto_schema_n", str(auto_s), auto_s, src, "rows the classifier labelled schema")
+    put("h6_val_both_schema_n", str(both_s), both_s, src, "rows both labelled schema")
+    put("h6_val_user_schema_share", pct(user_s / n), user_s / n, src, "user schema / n", user_s, n)
+    put("h6_val_auto_schema_share", pct(auto_s / n), auto_s / n, src, "auto schema / n", auto_s, n)
+    put("h6_val_auto_schema_confirmed", pct(both_s / auto_s), both_s / auto_s, src, "both schema / auto schema", both_s, auto_s)
+    put("h6_val_user_schema_confirmed", pct(both_s / user_s), both_s / user_s, src, "both schema / user schema", both_s, user_s)
+    put("h6_val_auto_schema_disagree_n", str(auto_s - both_s), auto_s - both_s, src, "auto schema rows the user put in another class")
+    NOTES.append("h6 classifier validation from " + str(X.get("source_labels")))
+
+
+def parse_review_20261202(analyze):
+    # External pre-submission review 2026-12-02: (6) exact definition of the GPU-time figure, (7a) strict-EX gap, (7c) C8 feasibility count.
+    # No new data: every id is parsed from existing stdout or computed from ids already written above.
+    src = rel(analyze)
+    L = lines(analyze)
+    calls = {}
+    for ln in L:
+        m = re.match(r"(M\d): calls=(\d+) mean=([\d.]+) median=[\d.]+ p95=[\d.]+ sum=([\d.]+) GPU-h", ln)
+        if m: calls[m.group(1)] = int(m.group(2))
+        m = re.match(r"\s*F1a calls=(\d+) \((\d+) restore \+ (\d+) SQL\) sum=([\d.]+) GPU-h", ln)
+        if m:
+            put("gpu_hours_f1a", m.group(4), float(m.group(4)), src, "sum of client wall s / 3600 over the F1a calls (restore + SQL), as printed")
+            put("calls_f1a", f"{int(m.group(1)):,}", int(m.group(1)), src, "F1a calls (restore + SQL)")
+    assert sorted(calls) == list(MODELS), calls
+    n = sum(calls.values())
+    put("calls_timed_grid", f"{n:,}", n, src, "calls in the per-model timing block (M1-M4, all non-F1a grid calls incl. noise repeats); gpu_hours_total sums these", n, None)
+    gaps = []
+    for k in NUM:
+        if k.startswith("exstrict_"):
+            c = k[len("exstrict_"):]
+            e, st = PROV["ex_" + c], PROV[k]
+            nn = e["denominator"]; assert st["denominator"] == nn
+            ks = round(st["value"] * nn)
+            assert abs(ks / nn - st["value"]) < 1e-9, (k, st["value"])
+            gaps.append(((e["numerator"] - ks) / nn, c))
+    lo, hi = min(gaps), max(gaps)
+    assert lo[0] >= 0
+    put("exstrict_gap_min_pp", f"{100 * lo[0]:.1f}", lo[0], src, "min over cells of EX - strict EX (exact counts)", None, None)
+    put("exstrict_gap_max_pp", f"{100 * hi[0]:.1f}", hi[0], src, "max over cells of EX - strict EX (exact counts), cell " + hi[1], None, None)
+    put("exstrict_n_cells", str(len(gaps)), len(gaps), src, "cells with a strict EX value")
+    c8 = os.path.join(EV, "adm_q2_c8", "c8_score_stdout_2026-11-30.txt")
+    m = re.search(r"strict item-level: (\d+)/(\d+)", open(c8, encoding="utf-8").read())
+    put("c8_items_ok", m.group(1), int(m.group(1)), rel(c8), "C8 strict item-level: native-speaker-confirmed localized items", int(m.group(1)), int(m.group(2)))
+    put("c8_items_n", m.group(2), int(m.group(2)), rel(c8), "C8 items checked (first 50 T2 candidates)")
+
+
+def parse_beam4():
+    # PREREG D10(iv)/N-14: beam-4 restoration-metric sensitivity of F1b' (CPU, OFULL, n=200; evidence/p0a_c7/c7_beam4_sensitivity.py).
+    # Text-free counts from c7_beam4_summary.json; the card-example check is parsed from the stdout (boolean only, no text copied).
+    pj = os.path.join(EV, "p0a_c7", "c7_beam4_summary.json")
+    ps = os.path.join(EV, "p0a_c7", "c7_beam4_sensitivity_stdout.txt")
+    if not os.path.exists(pj):
+        NOTES.append("beam4 summary missing"); return
+    X = json.load(open(pj, encoding="utf-8")); src = rel(pj)
+    for arm, key in (("greedy", "greedy__positional_confirmatory"), ("beam4", "beam4__positional_confirmatory")):
+        r = X["metrics"][key]; n = r["n"]
+        put(f"b4_f1bp_{arm}_sent", str(r["sent"]), r["sent"], src + "#" + key, "sentences restored exactly (R_sent numerator)", r["sent"], n)
+        put(f"b4_f1bp_{arm}_rrel", f"{r['rel_ok'] / r['rel_tot']:.3f}", r["rel_ok"] / r["rel_tot"], src + "#" + key, "R_rel = rel_ok / rel_tot", r["rel_ok"], r["rel_tot"])
+        put(f"b4_f1bp_{arm}_q", str(r["Q"]), r["Q"], src + "#" + key, "items with >= 1 SQL-relevant token wrong (Q_rel numerator)", r["Q"], n)
+        put(f"b4_f1bp_{arm}_worddrop", str(X["word_drop_items_D10iii"][arm]), X["word_drop_items_D10iii"][arm], src, "D10(iii) word-drop items")
+    put("b4_n", str(X["metrics"]["beam4__positional_confirmatory"]["n"]), X["metrics"]["beam4__positional_confirmatory"]["n"], src, "pilot items")
+    put("b4_identical", str(X["identical_final_text_items"]), X["identical_final_text_items"], src, "items with identical final restored text, greedy vs beam-4")
+    card = [l for l in lines(ps) if l.startswith("CARD_EXAMPLE num_beams=4")]
+    assert len(card) == 1 and "contains 'dấu'=False" in card[0]
+    put("b4_card_fixed", "no", False, rel(ps), "beam-4 output of the model-card example contains the card's word (boolean)")
+
+
 def planned_missing():
     want = set()
     cells = [(m, "F0", l) for m in MODELS for l in ("O0", "OTONE", "OMIX50", "OFULL")] + [("M1", "F0", "OMIX25")]
@@ -644,6 +737,9 @@ def main():
     parse_extra(a.extra)
     parse_h4glmm(a.glmm)
     parse_ts(a.ts, a.ts_stdout)
+    parse_h6_validation(os.path.join(HERE, "h6_kappa", "h6_classifier_agreement.json"))
+    parse_review_20261202(a.analyze)
+    parse_beam4()
     parse_pregrid()
     parse_worddrop()
     parse_hw()
@@ -655,7 +751,7 @@ def main():
     for i, r in PROV.items():
         if i.startswith(("h4_glmm_", "h6_", "ts_", "tsk_")) and not i.endswith("_abs") and i != "ts_wall_s":  # ts_wall_s = clock reading as printed (0.1 s)
             v = r["value"]
-            assert isinstance(v, (int, bool)) or (isinstance(v, float) and "e" not in repr(v) and len(repr(v).split(".")[1]) >= 6) or                 (isinstance(v, float) and "e" in repr(v)), (i, v)
+            assert isinstance(v, (int, bool)) or (isinstance(v, float) and "e" not in repr(v) and len(repr(v).split(".")[1]) >= 6) or                 (isinstance(v, float) and "e" in repr(v)) or                 (isinstance(v, float) and r["numerator"] is not None and r["denominator"] and v == r["numerator"] / r["denominator"]), (i, v)
             if i.startswith("tsk_") or i.endswith(("_n10", "_n01", "_n", "_calls")) or re.search(r"_e[12]_(o0_|ofull_)?(schema|value|structure|unparsable)$", i):
                 assert isinstance(v, int) and not isinstance(v, bool) and str(v) == r["formatted"], (i, v)
     miss_all = planned_missing()

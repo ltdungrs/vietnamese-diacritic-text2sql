@@ -80,7 +80,7 @@ def tab_ex_cells():
             rows.append(r"\addlinespace")
     notes = (r"EX over the $n=%s$ development questions (%s databases), primary generation run. "
              r"$^{\dagger}$Copy of the OFULL cell: the restorer output does not depend on the input orthography, so this cell is not generated and not tested. "
-             r"-- = cell not in the design." % (v("n_t1"), v("n_t1_dbs")))
+             r"-- = cell not in the design. Differences in the text are computed from exact counts before rounding." % (v("n_t1"), v("n_t1_dbs")))
     return table("ex_cells", "llccccc", r"Model & Arm & O0 & OTONE & OMIX25 & OMIX50 & OFULL", rows, notes)
 
 
@@ -93,7 +93,7 @@ def tab_h1():
                                 "%s / %s" % (v("noise_%s_o0_flip" % m), v("noise_%s_ofull_flip" % m))]) + r"\\")
     head = (r"& \multicolumn{2}{c}{EX (\%%)} & $\Delta$ (pp) & DB-cluster & & & Flip (\%%)\\ \cmidrule(lr){2-3}"
             r"Model & O0 & OFULL & [paired %s\%% CI] & %s\%% CI & $n_{10}$ / $n_{01}$ & $p_{\mathrm{Holm}}$ & O0 / OFULL" % (v("ci_level"), v("ci_level")))
-    notes = (r"$\Delta$ = EX(OFULL) $-$ EX(O0); intervals from %s bootstrap resamples over questions (paired) or over databases (DB-cluster). "
+    notes = (r"$\Delta$ = EX(OFULL) $-$ EX(O0), computed with its interval from exact counts before rounding; intervals from %s bootstrap resamples over questions (paired) or over databases (DB-cluster). "
              r"$n_{10}$ / $n_{01}$: questions correct only at O0 / only at OFULL; $p_{\mathrm{Holm}}$: exact two-sided McNemar test, Holm-adjusted over the four models. "
              r"Flip: noise floor, share of the $n=%s$ repeat questions whose EX is not constant over %s runs."
              % (v("bootstrap_b"), v("n_pilot"), v("n_repeats")))
@@ -122,7 +122,7 @@ def tab_repair():
     head = (r" & \multicolumn{2}{c}{F2 (DFL)} & \multicolumn{2}{c}{F1b} & \multicolumn{2}{c}{F1b$'$} & \multicolumn{2}{c}{F2 $-$ rest.}\\"
             r"\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}"
             r"Model & Gain & DiD & Recov. & Harm O0 [CI] & Recov. & Harm O0 [CI] & F1b & F1b$'$")
-    notes = (r"Gain = EX(F2) $-$ EX(F0) at OFULL; DiD = Gain at OFULL $-$ Gain at O0. Recov. = EX(restorer) $-$ EX(F0) at OFULL. "
+    notes = (r"Differences and intervals are computed from exact counts before rounding. Gain = EX(F2) $-$ EX(F0) at OFULL; DiD = Gain at OFULL $-$ Gain at O0. Recov. = EX(restorer) $-$ EX(F0) at OFULL. "
              r"Harm O0 = EX(restorer cell at O0) $-$ EX(F0 at O0), the harm of the strip-then-restore pipeline applied to intact input. "
              r"$^{\ast}$H4 sensitivity: DiD pooled over the four models, sign-flip permutation test over questions, chosen after the data; "
              r"the confirmatory H4 test is the pre-specified binomial mixed model (log odds ratio of the orthography-by-DFL interaction %s, %s\%% CI [%s, %s], $p$ = %s). "

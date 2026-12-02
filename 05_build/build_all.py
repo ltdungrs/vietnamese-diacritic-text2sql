@@ -104,11 +104,19 @@ auth = '\n'.join(r'\author%s[1]{\fnm{%s} \sur{%s}}\email{%s}' % ('*' if x['corre
 affil = r'\affil*[1]{\orgdiv{%s}, \orgname{%s}, \orgaddress{\city{%s}, \country{%s}}}' % tuple(T(p) for p in aff_parts)
 decl_items = [('Funding', mv('funding')), ('Competing interests', coi), ('Ethics approval', mv('ethics_approval')), ('Consent', mv('consent')),
               ('Data availability', mv('data_availability')), ('Code availability', mv('code_availability')),
-              ('Author contributions', mv('author_contributions')), ('Use of generative AI', ai),
+              ('Author contributions', mv('author_contributions')),
+              # external review 2026-12-02 item 3: the full AI statement stays in Methods (JIIS guide: 'Use of an LLM should be properly documented in
+              # the Methods section'); Declarations carries a pointer instead of a second copy
+              ('Use of generative AI', 'Described in the Methods section of the manuscript (Experimental setup), as the journal guide requires.'),
               ('ORCID iDs', '; '.join('%s: %s' % (x['full'], x['orcid']) for x in au) + '.')]
 decl_tex = '\n\n'.join(r'\bmhead{%s} %s' % (h, T(v)) for h, v in decl_items[:-1])
 decl_tex += '\n\n' + r'\bmhead{ORCID iDs} ' + '; '.join(r'%s: \mbox{%s}' % (T(x['full']), x['orcid']) for x in au) + '.'  # \mbox: no line break inside an ORCID
 heading = PC['declarations']['heading']
+# external review 2026-12-02 MINOR: avoid the orphan last title word; non-breaking spaces from submission_meta.yaml title_tex_ties (LaTeX title only)
+title_tex = T(title)
+for tie in META.get('title_tex_ties') or []:
+    assert title_tex.count(tie) == 1, tie
+    title_tex = title_tex.replace(tie, tie.replace(' ', '~'))
 tex = r'''\pdfinfoomitdate=1
 \pdftrailerid{}
 \pdfsuppressptexinfo=-1
@@ -132,7 +140,7 @@ tex = r'''\pdfinfoomitdate=1
 %s
 \bibliography{refs}
 \end{document}
-''' % (PREAMBLE_FIX, T(running), T(title), auth, affil, abstract_tex, T(', '.join(kw)) if kw else r'\fbox{\scriptsize PENDING keywords}', body_tex, heading, decl_tex)
+''' % (PREAMBLE_FIX, T(running), title_tex, auth, affil, abstract_tex, T(', '.join(kw)) if kw else r'\fbox{\scriptsize PENDING keywords}', body_tex, heading, decl_tex)
 open(os.path.join(B, 'main.tex'), 'w', encoding='utf-8', newline='\n').write(tex)
 
 
@@ -179,6 +187,7 @@ VL = json.load(open(os.path.join(R, '00_meta', 'venue_lock.json'), encoding='utf
 tp = ['# Title page - %s' % VL['venue'], '', '**Title:** %s' % title, '', '**Running title:** %s' % running, '', '**Authors (in print order):**', '']
 tp += ['%d. %s%s - %s - %s - ORCID %s' % (i, x['full'], ' (corresponding author)' if x['corresponding'] else '', aff, x['email'], x['orcid']) for i, x in enumerate(au, 1)]
 tp += ['', '**Keywords:** %s' % ', '.join(kw)]
+tp += ['', '**Acknowledgments:** %s' % mv('acknowledgments'), '', '**Statements and Declarations**']
 for h, v in decl_items[:-1]: tp += ['', '**%s:** %s' % (h, v)]
 open(os.path.join(MS, 'title_page.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(tp) + '\n')
 LETTER = r'''\pdfinfoomitdate=1
@@ -214,7 +223,7 @@ tpt = r'''\begin{center}{\Large\bfseries %s\par}\end{center}
 
 %s''' % (T(title), T(running), '\n'.join(r'\item %s%s, ORCID \mbox{%s}, \href{mailto:%s}{%s}' % (x['full'], ' (corresponding author)' if x['corresponding'] else '', x['orcid'], x['email'], x['email']) for x in au),
          T(aff), ca['full'], ca['email'], ca['email'], T(', '.join(kw)), '\n\n'.join(r'\textbf{%s.} %s' % (h, T(v)) for h, v in decl_items[:-1]))
-for name, body in (('title_page', tpt), ('cover_letter', None)):
+for name, body in (('cover_letter', None),):  # title page: make_title_page.py (sn-jnl, from main.tex, JIIS guide 2026-12-02)
     d = os.path.join(B, name); os.makedirs(d)
     if body is None:
         cl_md = open(os.path.join(MS, 'cover_letter.md'), encoding='utf-8').read().strip()
@@ -238,6 +247,11 @@ ORCID: %s''' % (T(title), paras, ca['full'], T(aff), ca['email'], ca['email'], c
     latex(d, name, bib=False)
     if os.path.exists(os.path.join(d, name + '.pdf')): shutil.copy(os.path.join(d, name + '.pdf'), os.path.join(MS, name + '.pdf'))
     else: C.errors.append('no %s PDF' % name)
+
+if not C.errors:
+    r = subprocess.run([sys.executable, '-I', os.path.join(H, 'make_title_page.py')], capture_output=True, text=True, errors='replace')
+    print(r.stdout.strip())
+    if r.returncode != 0: C.errors.append('title page: ' + (r.stderr or r.stdout)[-300:])
 
 # ---- counts (the single committed rule in mdtex.words) ----
 per = {os.path.basename(f)[:-3]: words(plain(open(f, encoding='utf-8').read(), NUM, META, keep_meta=False)) for f in secs}

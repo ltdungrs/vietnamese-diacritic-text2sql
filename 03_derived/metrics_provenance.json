@@ -1,4 +1,103 @@
 {
+ "b4_card_fixed": {
+  "value": false,
+  "formatted": "no",
+  "formula": "beam-4 output of the model-card example contains the card's word (boolean)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "evidence/p0a_c7/c7_beam4_sensitivity_stdout.txt",
+  "ddof": null
+ },
+ "b4_f1bp_beam4_q": {
+  "value": 39,
+  "formatted": "39",
+  "formula": "items with >= 1 SQL-relevant token wrong (Q_rel numerator)",
+  "numerator": 39,
+  "denominator": 200,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json#beam4__positional_confirmatory",
+  "ddof": null
+ },
+ "b4_f1bp_beam4_rrel": {
+  "value": 0.9123263888888888,
+  "formatted": "0.912",
+  "formula": "R_rel = rel_ok / rel_tot",
+  "numerator": 1051,
+  "denominator": 1152,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json#beam4__positional_confirmatory",
+  "ddof": null
+ },
+ "b4_f1bp_beam4_sent": {
+  "value": 142,
+  "formatted": "142",
+  "formula": "sentences restored exactly (R_sent numerator)",
+  "numerator": 142,
+  "denominator": 200,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json#beam4__positional_confirmatory",
+  "ddof": null
+ },
+ "b4_f1bp_beam4_worddrop": {
+  "value": 22,
+  "formatted": "22",
+  "formula": "D10(iii) word-drop items",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json",
+  "ddof": null
+ },
+ "b4_f1bp_greedy_q": {
+  "value": 40,
+  "formatted": "40",
+  "formula": "items with >= 1 SQL-relevant token wrong (Q_rel numerator)",
+  "numerator": 40,
+  "denominator": 200,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json#greedy__positional_confirmatory",
+  "ddof": null
+ },
+ "b4_f1bp_greedy_rrel": {
+  "value": 0.9105902777777778,
+  "formatted": "0.911",
+  "formula": "R_rel = rel_ok / rel_tot",
+  "numerator": 1049,
+  "denominator": 1152,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json#greedy__positional_confirmatory",
+  "ddof": null
+ },
+ "b4_f1bp_greedy_sent": {
+  "value": 141,
+  "formatted": "141",
+  "formula": "sentences restored exactly (R_sent numerator)",
+  "numerator": 141,
+  "denominator": 200,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json#greedy__positional_confirmatory",
+  "ddof": null
+ },
+ "b4_f1bp_greedy_worddrop": {
+  "value": 22,
+  "formatted": "22",
+  "formula": "D10(iii) word-drop items",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json",
+  "ddof": null
+ },
+ "b4_identical": {
+  "value": 198,
+  "formatted": "198",
+  "formula": "items with identical final restored text, greedy vs beam-4",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json",
+  "ddof": null
+ },
+ "b4_n": {
+  "value": 200,
+  "formatted": "200",
+  "formula": "pilot items",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "evidence/p0a_c7/c7_beam4_summary.json",
+  "ddof": null
+ },
  "bootstrap_b": {
   "value": 10000,
   "formatted": "10,000",
@@ -8,11 +107,47 @@
   "source_file": "evidence/grid/g4p_analyze.py",
   "ddof": null
  },
+ "c8_items_n": {
+  "value": 50,
+  "formatted": "50",
+  "formula": "C8 items checked (first 50 T2 candidates)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "evidence/adm_q2_c8/c8_score_stdout_2026-11-30.txt",
+  "ddof": null
+ },
+ "c8_items_ok": {
+  "value": 39,
+  "formatted": "39",
+  "formula": "C8 strict item-level: native-speaker-confirmed localized items",
+  "numerator": 39,
+  "denominator": 50,
+  "source_file": "evidence/adm_q2_c8/c8_score_stdout_2026-11-30.txt",
+  "ddof": null
+ },
+ "calls_f1a": {
+  "value": 4136,
+  "formatted": "4,136",
+  "formula": "F1a calls (restore + SQL)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
+  "ddof": null
+ },
  "calls_scored": {
   "value": 47662,
   "formatted": "47662",
   "formula": "count of scored calls",
   "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
+  "ddof": null
+ },
+ "calls_timed_grid": {
+  "value": 45594,
+  "formatted": "45,594",
+  "formula": "calls in the per-model timing block (M1-M4, all non-F1a grid calls incl. noise repeats); gpu_hours_total sums these",
+  "numerator": 45594,
   "denominator": null,
   "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
   "ddof": null
@@ -836,6 +971,24 @@
   "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
   "ddof": null
  },
+ "exstrict_gap_max_pp": {
+  "value": 0.01644100580270793,
+  "formatted": "1.6",
+  "formula": "max over cells of EX - strict EX (exact counts), cell m1_f2_o0",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
+  "ddof": null
+ },
+ "exstrict_gap_min_pp": {
+  "value": 0.0,
+  "formatted": "0.0",
+  "formula": "min over cells of EX - strict EX (exact counts)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
+  "ddof": null
+ },
  "exstrict_m1_f0_o0": {
   "value": 0.7156673114,
   "formatted": "71.6",
@@ -1223,6 +1376,15 @@
   "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
   "ddof": null
  },
+ "exstrict_n_cells": {
+  "value": 43,
+  "formatted": "43",
+  "formula": "cells with a strict EX value",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
+  "ddof": null
+ },
  "f1a_flag_edit_o0": {
   "value": 113,
   "formatted": "113",
@@ -1479,6 +1641,15 @@
   "value": 0,
   "formatted": "0",
   "formula": "calls whose gold SQL fails to execute",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
+  "ddof": null
+ },
+ "gpu_hours_f1a": {
+  "value": 1.02,
+  "formatted": "1.02",
+  "formula": "sum of client wall s / 3600 over the F1a calls (restore + SQL), as printed",
   "numerator": null,
   "denominator": null,
   "source_file": "03_derived/g4p_analyze_hiprec_stdout.txt",
@@ -3356,6 +3527,51 @@
   "source_file": "03_derived/analyze_extra.json#h5c_f1bp_ofull",
   "ddof": null
  },
+ "h6_classifier_agreement_kappa": {
+  "value": 0.7110925264198283,
+  "formatted": "0.71",
+  "formula": "unweighted Cohen kappa, user_class vs auto_class (PREREG D24)",
+  "numerator": null,
+  "denominator": 200,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json#h6_classifier_agreement_kappa",
+  "ddof": null
+ },
+ "h6_classifier_agreement_kappa_ci_hi": {
+  "value": 0.8221324618084315,
+  "formatted": "0.82",
+  "formula": "item bootstrap 95% CI hi, B=10000, seed 20261128",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json#h6_classifier_agreement_kappa_ci_hi",
+  "ddof": null
+ },
+ "h6_classifier_agreement_kappa_ci_lo": {
+  "value": 0.5820120469890021,
+  "formatted": "0.58",
+  "formula": "item bootstrap 95% CI lo, B=10000, seed 20261128",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json#h6_classifier_agreement_kappa_ci_lo",
+  "ddof": null
+ },
+ "h6_classifier_agreement_n": {
+  "value": 200,
+  "formatted": "200",
+  "formula": "labelled errors (A-H6-5 sample)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json#n",
+  "ddof": null
+ },
+ "h6_classifier_agreement_pct": {
+  "value": 0.905,
+  "formatted": "90.5",
+  "formula": "diagonal / n",
+  "numerator": 181,
+  "denominator": 200,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json#confusion_rows_user_cols_auto",
+  "ddof": null
+ },
  "h6_m1_e1_n": {
   "value": 131,
   "formatted": "131",
@@ -3930,6 +4146,78 @@
   "numerator": 740,
   "denominator": 845,
   "source_file": "03_derived/analyze_extra.json#h6_pooled_schema_share",
+  "ddof": null
+ },
+ "h6_val_auto_schema_confirmed": {
+  "value": 0.9058823529411765,
+  "formatted": "90.6",
+  "formula": "both schema / auto schema",
+  "numerator": 154,
+  "denominator": 170,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json",
+  "ddof": null
+ },
+ "h6_val_auto_schema_disagree_n": {
+  "value": 16,
+  "formatted": "16",
+  "formula": "auto schema rows the user put in another class",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json",
+  "ddof": null
+ },
+ "h6_val_auto_schema_n": {
+  "value": 170,
+  "formatted": "170",
+  "formula": "rows the classifier labelled schema",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json",
+  "ddof": null
+ },
+ "h6_val_auto_schema_share": {
+  "value": 0.85,
+  "formatted": "85.0",
+  "formula": "auto schema / n",
+  "numerator": 170,
+  "denominator": 200,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json",
+  "ddof": null
+ },
+ "h6_val_both_schema_n": {
+  "value": 154,
+  "formatted": "154",
+  "formula": "rows both labelled schema",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json",
+  "ddof": null
+ },
+ "h6_val_user_schema_confirmed": {
+  "value": 1.0,
+  "formatted": "100.0",
+  "formula": "both schema / user schema",
+  "numerator": 154,
+  "denominator": 154,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json",
+  "ddof": null
+ },
+ "h6_val_user_schema_n": {
+  "value": 154,
+  "formatted": "154",
+  "formula": "rows the user labelled schema",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json",
+  "ddof": null
+ },
+ "h6_val_user_schema_share": {
+  "value": 0.77,
+  "formatted": "77.0",
+  "formula": "user schema / n",
+  "numerator": 154,
+  "denominator": 200,
+  "source_file": "03_derived/h6_kappa/h6_classifier_agreement.json",
   "ddof": null
  },
  "hw_ram_gb": {
